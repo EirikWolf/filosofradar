@@ -70,5 +70,10 @@ export default defineConfig({
     globals: true,
     environment: 'node',
     pool: 'forks',
+    // Komponenttestene som rendrer hele appen med alle filosofene, bruker 1–4 s i jsdom
+    // (målt 2026-11-28). Med standardgrensen på 5 s feilet tre av dem av og til når
+    // maskinen var opptatt med annet, uten at noe var galt. 15 s gir god margin og
+    // stopper fortsatt en test som henger.
+    testTimeout: 15_000,
   },
 });
