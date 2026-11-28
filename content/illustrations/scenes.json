@@ -692,6 +692,18 @@
       "philosopherId": "bentham",
       "experiment": "Lykkekalkulatoren",
       "prompt": "A teenager in modern clothes stands at a crossroads in a twilight city: one path leads to a warmly lit house with a party and friends silhouetted in the windows, the other to a desk with books under a reading lamp. Above the crossroads floats a large antique brass balance scale weighing small glowing orbs of light against dark grey stones. Thoughtful, slightly whimsical mood."
+    },
+    {
+      "file": "logstrup-hilsenen",
+      "philosopherId": "logstrup",
+      "experiment": "Hilsenen som ikke ble besvart",
+      "prompt": "A school corridor with lockers in soft afternoon light. A teenage boy raises his hand with a hopeful smile to greet a girl walking past, but she looks away at her phone and keeps walking. His smile is just beginning to fade. Quiet, tender, slightly melancholic mood, seen from a short distance."
+    },
+    {
+      "file": "logstrup-vennen",
+      "philosopherId": "logstrup",
+      "experiment": "Vennen som ber om hjelp til å lyve",
+      "prompt": "Two teenage girls sit close together on a park bench at dusk. One leans in, pleading earnestly with clasped hands; the other listens, torn and thoughtful, looking down at her own hands. Behind them, warm lights in the windows of a family house across the street. Intimate, serious mood about trust and friendship."
     }
   ]
 }

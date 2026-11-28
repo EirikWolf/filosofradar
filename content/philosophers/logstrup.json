@@ -1,0 +1,65 @@
+{
+  "id": "logstrup",
+  "name": "K.E. Løgstrup",
+  "nameOriginal": "Knud Ejler Løgstrup",
+  "born": {
+    "year": 1905,
+    "approx": false
+  },
+  "died": {
+    "year": 1981,
+    "approx": false
+  },
+  "tradition": "nordic",
+  "schools": [
+    "fenomenologi",
+    "kristen etikk",
+    "skapelsesteologi"
+  ],
+  "themes": {
+    "ethics": 5,
+    "metaphysics": 3,
+    "knowledge": 2,
+    "politics": 2,
+    "logic": 2,
+    "mind": 2,
+    "meaning": 4,
+    "beauty": 2
+  },
+  "themeNotes": "Løgstrup var mest opptatt av hva vi skylder hverandre (etikk), og av hvordan livet er gitt oss og ikke noe vi selv rår over (mening og det hellige). I den siste store bokserien skrev han om språk, sansning og kunst.",
+  "keyIdeas": [
+    {
+      "title": "Den etiske fordring",
+      "text": "Hver gang du møter et annet menneske, har du litt av den andres liv i dine hender. Et blikk eller et ord kan gjøre dagen bedre eller verre for den andre. Ut av dette vokser et krav om å ta vare på den andre, selv om ingen sier det høyt."
+    },
+    {
+      "title": "Tillit kommer først",
+      "text": "Vanligvis møter vi hverandre med tillit, og mistillit er noe vi må ha en grunn til. Tillit, barmhjertighet, åpenhet og håp kalte Løgstrup spontane livsytringer: de kommer av seg selv og gjør det mulig å leve sammen."
+    },
+    {
+      "title": "For den andres skyld",
+      "text": "Kravet er ensidig: du skal handle for den andres skyld, ikke for å få noe tilbake. Det betyr ikke å gjøre alt den andre ber om. Ingen regel sier hva som er best for den andre, så du må selv tenke deg om."
+    }
+  ],
+  "thinkAbout": "Tenk på en gang noen sa noe som gjorde dagen din bedre eller verre. Visste de hvor mye det betydde for deg?",
+  "influencedBy": [
+    "kierkegaard"
+  ],
+  "wikidata": "Q638594",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Knud_Ejler_L%C3%B8gstrup"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Knud_Ejler_L%C3%B8gstrup"
+    },
+    {
+      "label": "Den Store Danske",
+      "url": "https://denstoredanske.lex.dk/K.E._L%C3%B8gstrup"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}
