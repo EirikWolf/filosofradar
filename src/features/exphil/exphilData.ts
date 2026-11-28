@@ -226,6 +226,21 @@ export const EXPHIL_PROFILES: Record<string, ExphilProfile> = {
       'Gjør rede for Rousseaus begrep om allmennviljen og forklar hvordan det skiller seg fra summen av enkeltinteresser.',
     ],
   },
+  russell: {
+    philosopherId: 'russell',
+    pillar: 'erkjennelse',
+    pillarLabel: 'Erkjennelsesteori & Logikk',
+    subPillar: 'Analytisk filosofi: sansedata, kjennskap og beskrivelse',
+    coreTakeaway:
+      'Vi har direkte kjennskap bare til sansedata, ikke til tingene selv; tingene kjenner vi gjennom beskrivelser. Russell ville løse filosofiske problemer med logisk analyse av språket, og mente at filosofiens verdi i stor grad ligger i usikkerheten den gir oss.',
+    examKeywords: ['Utseende og virkelighet', 'Sansedata', 'Kunnskap ved kjennskap og ved beskrivelse', 'Induksjonsproblemet (kyllingen)', 'Beskrivelsesteorien', 'Filosofiens verdi'],
+    commonPitfall:
+      'Å tro at Russell mente at tingene ikke finnes fordi vi bare har sansedata. Han kalte troen på en ytre verden instinktiv, og mente vi har god grunn til å beholde den fordi den gjør erfaringene våre enklere å forklare, selv om den ikke kan bevises.',
+    typicalQuestions: [
+      'Gjør rede for Russells skille mellom kunnskap ved kjennskap og kunnskap ved beskrivelse.',
+      'Hva er induksjonsproblemet slik Russell framstiller det med kyllingen, og hva betyr det for vitenskapelig kunnskap?',
+    ],
+  },
   wittgenstein: {
     philosopherId: 'wittgenstein',
     pillar: 'erkjennelse',

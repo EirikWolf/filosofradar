@@ -27,6 +27,12 @@ describe('Examen Philosophicum (Ex.phil) Modul', () => {
       }
     });
 
+    // Mistanke 4 i arkitekturrevisjonen 17.11: Russell sto på pensum uten profil, så
+    // kortet viste ingen eksamensboks og huben viste themeNotes i stedet for kjernepoeng.
+    it('har en profil for hver tenker på pensum, og ingen profil utenfor pensum', () => {
+      expect(Object.keys(EXPHIL_PROFILES).sort()).toEqual([...EXPHIL_PHILOSOPHER_IDS].sort());
+    });
+
     it('dekker de tre klassiske pilarene: etikk, erkjennelse og menneskesyn', () => {
       const pillars = new Set(Object.values(EXPHIL_PROFILES).map((p) => p.pillar));
       expect(pillars.has('etikk')).toBe(true);
