@@ -25,6 +25,7 @@ export const EXPHIL_PHILOSOPHER_IDS = new Set<string>([
   'de-beauvoir',
   'arendt',
   'arne-naess',
+  'logstrup',
   'foucault',
   'anscombe',
   'hobbes',

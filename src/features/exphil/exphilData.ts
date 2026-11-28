@@ -183,6 +183,21 @@ export const EXPHIL_PROFILES: Record<string, ExphilProfile> = {
       'Forklar begrepet «ond tro» (mauvaise foi) med et konkret eksempel.',
     ],
   },
+  logstrup: {
+    philosopherId: 'logstrup',
+    pillar: 'etikk',
+    pillarLabel: 'Normativ etikk & Nestekjærlighetsetikk',
+    subPillar: 'Den etiske fordring & Tillit',
+    coreTakeaway:
+      'Mennesker er gjensidig avhengige av hverandre, og vi møter hverandre med tillit. Dermed holder vi alltid noe av den andres liv i våre hender. Av dette følger et uuttalt, ensidig krav om å ta vare på den andre for hans eller hennes skyld.',
+    examKeywords: ['Den etiske fordring', 'Tillit som grunnleggende', 'Spontane livsytringer', 'Gjensidig avhengighet (interdependens)', 'Det uuttalte og ensidige kravet', 'Kravet som ikke kan oppfylles'],
+    commonPitfall:
+      'Å tro at fordringen betyr å gjøre det den andre ber om. Kravet er å handle til den andres beste, og hva det er, må den som handler, selv vurdere. Fordringen gir ingen ferdige regler.',
+    typicalQuestions: [
+      'Gjør rede for Løgstrups etiske fordring og den rollen tilliten spiller i den.',
+      'Sammenlign Løgstrups etikk med Kants pliktetikk eller med utilitarismen. Hva er styrker og svakheter?',
+    ],
+  },
   kierkegaard: {
     philosopherId: 'kierkegaard',
     pillar: 'menneskesyn',

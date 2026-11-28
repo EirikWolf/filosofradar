@@ -10,7 +10,6 @@ const PHILOSOPHER_IDS = new Set((philosophersData as { id: string }[]).map((p) =
 export const NOT_IN_RADAR: Record<string, string> = {
   foot: 'Philippa Foot',
   singer: 'Peter Singer',
-  logstrup: 'K.E. Løgstrup',
   hippokrates: 'Hippokrates',
   jonas: 'Hans Jonas',
 };

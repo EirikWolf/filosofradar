@@ -1237,6 +1237,49 @@ export const PHILOSOPHER_DEEP_DIVES: Record<string, PhilosopherDeepDive> = {
       'Fascinert og formet både den unge Nietzsche, Sigmund Freud (det ubevisste og driftene) og Leo Tolstoj. Kritisert for overdreven pessimisme og for at hans livsførsel (god mat og luksus) ikke helt matchet hans asketiske buddhisme-ideal.',
   },
 
+  logstrup: {
+    philosopherId: 'logstrup',
+    historicalContext:
+      'Født i København i 1905. Han studerte teologi og hadde studieopphold ved flere tyske universiteter, blant annet hos Martin Heidegger i Freiburg. Fra 1936 til 1943 var han prest på Vest-Fyn, og under den tyske okkupasjonen deltok han i motstandsbevegelsen. Fra 1943 til 1976 var han professor i etikk ved Aarhus Universitet. Boka om den etiske fordring fra 1956 fikk stor innflytelse.',
+    majorWorks: [
+      {
+        title: 'Den etiske fordring',
+        year: 1956,
+        description: 'Hovedverket om tilliten vi møter hverandre med, og det uuttalte kravet om å ta vare på den andre som følger av den. Skrevet i et allment språk, ikke bare for kristne.',
+        url: 'https://www.nb.no/items/URN:NBN:no-nb_digibok_2010071508075',
+        urlLabel: 'Les på norsk hos Nasjonalbiblioteket (nb.no)',
+      },
+      {
+        title: 'Norm og spontanitet',
+        year: 1972,
+        description: 'Videreutvikler tanken om de spontane livsytringene, som tillit og barmhjertighet, og knytter dem til politikk og økonomi.',
+      },
+      {
+        title: 'Metafysik I–IV',
+        year: 1976,
+        description: 'Bokserien om det vi alle er avhengige av, men ikke rår over: språket, sansningen, livsytringene og døden. De to siste bindene kom ut etter hans død.',
+      },
+    ],
+    thoughtExperiments: [
+      {
+        title: 'Hilsenen som ikke ble besvart',
+        icon: '👋',
+        image: '/images/hooks/logstrup-hilsenen.webp',
+        description: 'Du smiler og hilser på en klassekamerat i gangen, men hun ser bort og går forbi. Det er bare et øyeblikk, men det henger i resten av dagen. Hvorfor kan noe så lite bety så mye?',
+        takeaway: 'Løgstrup mente at vi alltid møter hverandre med litt tillit, og at vi dermed legger noe av livet vårt i den andres hender. Holdningen vår gjør den andres verden større eller mindre, lysere eller mørkere.',
+      },
+      {
+        title: 'Vennen som ber om hjelp til å lyve',
+        icon: '🤝',
+        image: '/images/hooks/logstrup-vennen.webp',
+        description: 'En venn ber deg dekke over at hun skulket, og si til foreldrene hennes at hun var hos deg. Hun stoler på deg. Tar du vare på henne best ved å gjøre som hun ber om?',
+        takeaway: 'Den etiske fordring sier at du skal handle for den andres skyld, ikke for din egen. Men den sier ikke hva du skal gjøre, og det er ikke alltid det samme som det den andre ønsker. Det må du vurdere selv.',
+      },
+    ],
+    receptionAndCritique:
+      'Regnes som en av de viktigste nordiske etikerne i det 20. århundret. Sammen med den svenske teologen Gustaf Wingren hørte han til den skandinaviske skapelsesteologien. Den etiske fordring brukes mye i undervisning i etikk og omsorgsfag. Kritikere har spurt om et krav som ikke sier hva vi skal gjøre, kan veilede oss, og om etikken hans forutsetter en kristen skapertro.',
+  },
+
   zapffe: {
     philosopherId: 'zapffe',
     historicalContext:
