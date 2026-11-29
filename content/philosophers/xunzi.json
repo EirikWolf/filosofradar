@@ -1,0 +1,72 @@
+{
+  "id": "xunzi",
+  "name": "Xunzi",
+  "nameOriginal": "荀子",
+  "born": {
+    "year": -310,
+    "approx": true
+  },
+  "died": {
+    "year": -235,
+    "approx": true
+  },
+  "tradition": "chinese",
+  "schools": [
+    "konfucianisme"
+  ],
+  "themes": {
+    "ethics": 5,
+    "metaphysics": 3,
+    "knowledge": 4,
+    "politics": 5,
+    "logic": 4,
+    "mind": 4,
+    "meaning": 3,
+    "beauty": 3
+  },
+  "themeNotes": "Kjernen hos Xunzi er hvordan mennesker kan bli gode gjennom læring og ritualer (etikk), og hvordan en stat styres godt (politikk). Han skrev også om hjertet og sinnet som styrer kroppen, om hvordan ord må passe med virkeligheten, og om musikk og seremonier.",
+  "keyIdeas": [
+    {
+      "title": "Det gode er noe vi lager",
+      "text": "Alle blir født med lyster og vil ha mest mulig for seg selv. Følger vi dem uten å tenke, blir det krangel og tyveri. Xunzi kalte derfor menneskenaturen ond, men mente noe nærmere rå og uferdig. Det gode kommer ikke av seg selv. Vi lager det med vilje, gjennom læring, øving og gode lærere."
+    },
+    {
+      "title": "Ritualer og musikk former oss",
+      "text": "Vi ønsker de samme tingene, og det finnes ikke nok til alle. Derfor laget de vise kongene i gammel tid ritualer: regler for høflighet, roller, fester og sorg. Ritualene hindrer krangel, men lærer oss også å vise følelser på en god måte. Musikk gjør det samme med følelsene, og derfor forsvarte Xunzi musikken mot Mozi, som mente den var sløsing."
+    },
+    {
+      "title": "Himmelen griper ikke inn",
+      "text": "Himmelen, altså naturen, følger faste mønstre og bryr seg ikke om hva menneskene gjør. Stjerneskudd og formørkelser er ingen varsler. Går det dårlig med et land, skyldes det dårlig styre, dårlig jordbruk og dårlige valg. Vi skal lære oss naturens mønstre og bruke dem, ikke frykte dem."
+    }
+  ],
+  "quote": {
+    "text": "Menneskenaturen er ond; det som er godt, er menneskeverk.",
+    "work": "Xunzi 23.1a, kapittelet «Menneskenaturen er ond» (Xing'e)",
+    "source": "https://plato.stanford.edu/entries/xunzi/",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Tenk på noe du er flink til i dag. Kunne du det da du ble født, eller lærte noen deg det? Gjelder det samme for å være snill og rettferdig?",
+  "influencedBy": [
+    "konfucius",
+    "mengzi",
+    "mozi",
+    "zhuangzi"
+  ],
+  "wikidata": "Q216072",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Xun_Zi"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Xun_Zi"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/xunzi/"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": false
+}

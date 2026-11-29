@@ -1529,6 +1529,221 @@ export const PHILOSOPHER_DEEP_DIVES: Record<string, PhilosopherDeepDive> = {
       "Ble stående i historien som antikkens fremste kvinnelige vitenskapskvinne og et tragisk symbol på opplysningens undergang i overgangen til middelalderen. Voltaire, opplysningstidens tenkere og moderne feminister har hyllet henne som en martyr for intellektuell frihet og vitenskapelig nysgjerrighet.",
   },
 
+  xunzi: {
+    philosopherId: "xunzi",
+    historicalContext: "Het egentlig Xun Kuang, og Xunzi betyr Mester Xun. Han ble født i staten Zhao rundt 310 f.Kr., midt i De stridende staters tid, da kinesiske stater kriget mot hverandre i over hundre år. Som ung dro han til staten Qi, der Jixia-akademiet var det viktigste møtestedet for filosofer, og der lærte han alle de store retningene i sin tid å kjenne. Senere reiste han mellom statene og prøvde å få herskere til å styre etter hans ideer, blant annet i Qin. Til slutt fikk han et embete i Lanling i staten Chu, men mistet det da beskytteren hans, Lord Chunshen, ble myrdet i 238 f.Kr.",
+    majorWorks: [
+      {
+        title: "Xunzi",
+        description: "Samling av Xunzis skrifter i 32 kapitler. De fleste er sammenhengende essays, ikke samtaler eller fabler, og samlingen er den største fra det tidlige Kina som kan knyttes til én forfatter. Den ble satt sammen av bibliotekaren Liu Xiang i det første århundret f.Kr.",
+        url: "https://ctext.org/xunzi",
+        urlLabel: "Les på Chinese Text Project (ctext.org)"
+      },
+      {
+        title: "Menneskenaturen er ond (Xing'e)",
+        description: "Kapittel 23, det mest siterte i boka. Xunzi argumenterer mot Mengzi og hevder at vi fødes med lyster som fører til strid, og at alt godt i oss kommer fra læring og bevisst innsats."
+      },
+      {
+        title: "Om himmelen (Tianlun)",
+        description: "Kapittel 17. Himmelen følger faste mønstre og griper ikke inn i menneskenes liv. Rare ting på himmelen er ingen varsler, og seremonier har ingen magisk virkning."
+      },
+      {
+        title: "Å rette opp navnene (Zhengming)",
+        description: "Kapittel 22, om språk. Ord får betydningen sin ved avtale, men de må passe med virkeligheten. Xunzi angriper ordkløverier som påstanden om at en hvit hest ikke er en hest."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Det krokete treet",
+        icon: "🪵",
+        image: "/images/hooks/xunzi-det-krokete-treet.webp",
+        description: "En snekker har et krokete trestykke. Det blir ikke rett av seg selv, uansett hvor lenge han venter. Det må spennes fast i en ramme som retter det ut. En klump leire blir heller aldri en krukke uten en pottemaker. Tenk på noe du kan i dag, som å sykle, skrive eller spille et instrument. Kunne du det da du ble født?",
+        takeaway: "Xunzi mente at mennesket er som det krokete treet: Det gode kommer ikke av seg selv, men gjennom læring, øving og gode forbilder. Derfor er lærere og ritualer så viktige for ham. Samtidig var han optimist, for han mente at alle kan bli gode, også de som starter krokete."
+      },
+      {
+        title: "Regnofferet",
+        icon: "🌧️",
+        image: "/images/hooks/xunzi-regnofferet.webp",
+        description: "Det har vært tørke lenge, og folk holder en stor seremoni der de ber om regn. Dagen etter regner det. Virket seremonien? Kanskje kjenner du igjen tanken fra lykkesokker før en kamp, eller en bestemt penn som du alltid bruker på prøver.",
+        takeaway: "Xunzi svarte at det ville ha regnet uansett. Himmelen følger faste mønstre og svarer ikke på bønner. Likevel mente han at seremonier er verdt å holde, fordi de er vakre og binder folk sammen. Feilen er å tro at de har magisk kraft."
+      }
+    ],
+    receptionAndCritique: "Mot slutten av livet var Xunzi den mest kjente læreren i Kina, og flere av elevene hans fikk stor makt, blant dem Han Fei og Li Si i staten Qin. Senere fikk han skylden for det harde styret i Qin-dynastiet, og etter at Zhu Xi tok avstand fra ham på 1100-tallet, ble Mengzi i stedet regnet som Konfucius' rette arvtaker. Kritikere har ment at når moralen må komme utenfra, blir den lett et redskap for strenge herskere, og noen kinesiske tenkere rundt 1900 ga ham skylden for lang tids autoritært styre. I dag regnes han som en av Kinas største tenkere, og mange forskere mener at han og Mengzi sto nærmere hverandre enn det ser ut, fordi begge mente at alle mennesker kan bli gode."
+  },
+
+  'zhu-xi': {
+    philosopherId: "zhu-xi",
+    historicalContext: "Født i 1130 i Fujian i Sør-Kina, under Det sørlige Song-dynastiet, som lå i strid med jurchenernes Jin-rike i nord. Faren mistet embetet sitt fordi han var imot at regjeringen ga etter for jurchenerne. Som femåring skal Zhu Xi ha spurt hva som lå bortenfor himmelen. I ungdommen studerte han både daoisme og chan-buddhisme, og han besto den høyeste embetseksamenen allerede som 19-åring, før læreren Li Tong overbeviste ham om at den konfucianske veien var den rette. Han holdt seg helst unna hoffpolitikken og tok stillinger som tempelvokter, så han fikk tid til å studere, skrive og undervise hundrevis av elever. I 1196 ble læren hans stemplet som falsk av motstandere ved hoffet, og han mistet stillingene sine, men nesten tusen mennesker kom likevel i begravelsen hans i 1200.",
+    majorWorks: [
+      {
+        title: "Kommentarer til de fire bøkene (Sishu zhangju jizhu)",
+        description: "Zhu Xi valgte ut fire tekster, Konfucius’ Samtaler, Mengzi, Den store lærdom og Læren om midten, som en samlet inngang til konfucianismen, og skrev kommentarer til dem. Fra 1313 til 1905 var de grunnlaget for de keiserlige embetseksamenene i Kina.",
+        url: "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB",
+        urlLabel: "Les på klassisk kinesisk hos Wikisource"
+      },
+      {
+        title: "Jinsilu (Refleksjoner over det som er nær)",
+        year: 1175,
+        description: "En lesebok satt sammen med vennen Lü Zuqian, med utvalgte tekster av de nykonfucianske tenkerne før dem, blant andre Zhou Dunyi, brødrene Cheng og Zhang Zai. Den skulle hjelpe nybegynnere å finne fram i en stor og vanskelig litteratur.",
+        url: "https://zh.wikisource.org/wiki/%E8%BF%91%E6%80%9D%E9%8C%84",
+        urlLabel: "Les på klassisk kinesisk hos Wikisource"
+      },
+      {
+        title: "Renshuo (Avhandling om menneskelighet)",
+        description: "Et kort skrift der menneskelighet (ren) knyttes til naturens egen trang til å skape og la ting vokse. Hos mennesket blir denne trangen til omsorg og ansvar for andre. Definisjonen hans av ren ble stående i tradisjonen etter ham."
+      },
+      {
+        title: "Zhuzi yulei (Mester Zhus samtaler, ordnet etter emne)",
+        year: 1270,
+        description: "Elevene skrev ned tusenvis av samtaler med Zhu Xi. Notatene ble samlet og ordnet etter emne av Li Jingde i 1270, sytti år etter Zhu Xis død. Her ser vi ham forklare, svare på spørsmål og tenke høyt.",
+        url: "https://zh.wikisource.org/wiki/%E6%9C%B1%E5%AD%90%E8%AA%9E%E9%A1%9E",
+        urlLabel: "Les på klassisk kinesisk hos Wikisource"
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Skjellene i fjellet",
+        icon: "🐚",
+        image: "/images/hooks/zhu-xi-skjellene-i-fjellet.webp",
+        description: "Du er på tur høyt oppe i fjellet, langt fra havet, og finner små skjell som sitter fast i steinen. Hvordan kan skjell havne på en fjelltopp? Zhu Xi fant slike skjell og tenkte seg at stedet en gang hadde vært havbunn, og at havbunnen senere ble løftet opp og ble til fjell.",
+        takeaway: "For Zhu Xi var dette å undersøke ting: å se nøye på noe konkret med et spørsmål i tankene, og lete etter mønsteret bak. Forklaringen hans var ikke vitenskap slik vi kjenner den i dag, men han forklarte det han så, bare med naturlige årsaker."
+      },
+      {
+        title: "Oksekjerra og regelen",
+        icon: "🐂",
+        image: "/images/hooks/zhu-xi-oksekjerra.webp",
+        description: "Du har lært at man aldri skal dytte gamle mennesker. Så ser du en eldre kvinne som står midt i veien, og en okse som har slitt seg, kommer løpende med kjerra bak seg. Skal du følge regelen, eller dytte henne unna?",
+        takeaway: "Zhu Xi mente at regler og skikker fungerer godt i vanlige situasjoner, men at noen situasjoner krever at man veier saken selv (quan). Bruddet på regelen må da tjene en dypere verdi, som menneskelighet. Han advarte også: Bare den som har øvd lenge og kjenner situasjonen godt, bør stole på sin egen vurdering framfor regelen."
+      }
+    ],
+    receptionAndCritique: "Zhu Xi regnes som den viktigste nykonfucianske tenkeren, og Store norske leksikon skriver at han fikk nesten like stor innflytelse på Kinas åndsliv som Konfucius selv. Kommentarene hans var grunnlaget for embetseksamenene i Kina fra 1313 til 1905, og skolen hans fikk stor makt også i Korea, Japan og Vietnam. Den største kritikeren, Wang Yangming, prøvde i ungdommen å undersøke bambusen utenfor porten sin i flere dager uten å bli klokere, og mente at metoden var for utadvendt: det gode måtte søkes i ens eget sinn. Senere tenkere som Wang Fuzhi og Dai Zhen mente at Zhu Xi leste sin egen lære om mønster og qi inn i de gamle klassikerne, og andre har ment at læren ble stiv og pugge-preget da den ble eksamenspensum, selv om Stanford-leksikonet mener at Zhu Xis egne skrifter og samtaler er langt mer nyanserte enn eksamensutgaven."
+  },
+
+  'wang-yangming': {
+    philosopherId: "wang-yangming",
+    historicalContext: "Født i 1472 i Yuyao i Zhejiang, under Ming-dynastiet, som sønn av en høy embedsmann. Egentlig het han Wang Shouren; navnet Yangming tok han etter Yangming-grotten på Kuaiji-fjellet, der han bodde en tid. Som ung pugget han Zhu Xis tolkning av de konfucianske klassikerne, for den var grunnlaget for statseksamenene, men han var også lenge dratt mot daoisme og buddhisme. Etter eksamen i 1499 ble han embedsmann, men i 1506 forsvarte han kolleger som en mektig evnukk ved hoffet hadde fått fengslet. Han fikk 40 slag og ble sendt i eksil til fjellene i Guizhou, og der kom han i 1508 fram til kjernen i sin egen filosofi. Senere ble han guvernør og general, slo ned flere opprør, bygde skoler og samlet hundrevis av elever, før han døde i 1529 på vei hjem fra et felttog.",
+    majorWorks: [
+      {
+        title: "Chuanxilu (Instruksjoner for praktisk liv)",
+        description: "Samtaler og brev der Wang forklarer læren sin for elevene. Elevene hans samlet og ga ut tekstene i tre deler. Her står blant annet læren om at kunnskap og handling er ett, og fortellingen om bambusen.",
+        url: "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84",
+        urlLabel: "Les originalteksten på kinesisk (Wikisource)"
+      },
+      {
+        title: "Daxue wen (Spørsmål om Den store lærdom)",
+        year: 1527,
+        description: "En kort innføring for nye elever, skrevet ned av en elev kvelden før Wang dro for å slå ned et opprør. Den åpner med tanken om at det gode mennesket er én kropp med himmel, jord og alle ting, og gir en annen tolkning av klassikeren Den store lærdom enn den Zhu Xi hadde gitt.",
+        url: "https://zh.wikisource.org/wiki/%E5%A4%A7%E5%AD%B8%E5%95%8F",
+        urlLabel: "Les originalteksten på kinesisk (Wikisource)"
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Sju dager foran bambusen",
+        icon: "🎋",
+        image: "/images/hooks/wang-yangming-bambusen.webp",
+        description: "Som ung ville Wang følge det han trodde var Zhu Xis råd: Gransk tingene i verden, så finner du mønsteret som forteller hvordan alt henger sammen, også hva som er rett. Han og en venn som het Qian, satte seg foran bambusen i hagen. Qian stirret på den dag og natt, og etter tre dager ble han syk. Wang holdt ut i sju dager, og så ble også han syk. Hvis du ville finne ut hvordan du skal være et godt menneske, hvor ville du lett?",
+        takeaway: "Mange år senere, i eksilet i Guizhou, mente Wang at han hadde lett på feil sted. Det rette finnes ikke ute i tingene, men i ens eget sinn. Det er likevel ikke sikkert at Wang forsto Zhu Xi riktig: Zhu Xi la mest vekt på å studere klassikerne, ikke på å stirre på planter."
+      },
+      {
+        title: "Den tette nesen",
+        icon: "👃",
+        image: "/images/hooks/wang-yangming-den-tette-nesen.webp",
+        description: "Du har såret en venn, og du sier til deg selv at du vet at du burde si unnskyld. Men dagene går, og du gjør det aldri. Wang ville spurt: Visste du det egentlig? Han sammenlignet med en vond lukt. Når du kjenner stanken, misliker du den med en gang. Du bestemmer deg ikke for å mislike den etterpå. Men den som er tett i nesen, kjenner ikke lukten og bryr seg ikke om den.",
+        takeaway: "For Wang er det å kjenne det gode og det å bli dratt mot det én og samme ting. Når kunnskap ikke blir til handling, er det fordi egoistiske ønsker står i veien, som en tett nese. En innvending er at man godt kan forstå at noe er galt uten å få lyst til å gjøre noe med det."
+      }
+    ],
+    receptionAndCritique: "Sammen med Lu Xiangshan regnes Wang som en av grunnleggerne av sinnets skole, den ene av nykonfucianismens to hovedretninger, og etter hans død ble den svært utbredt i Kina. I Japan ble læren kalt Yōmeigaku, og den inspirerte tenkere som Nakae Tōju og noen av lederne bak Meiji-restaurasjonen i 1868. Kritikerne var mange: Luo Qinshun fryktet at læren gjorde moralen vilkårlig og subjektiv, og på 1700-tallet mente Dai Zhen at nykonfucianere som Wang fikk folk til å ta sine egne meninger for en ufeilbarlig moralsk sans, og at de overså verdien av vanlige kroppslige behov. I dag mener mange nye konfucianere, som Mou Zongsan, at Wang forsto konfucianismen bedre enn Zhu Xi."
+  },
+
+  'yi-hwang': {
+    philosopherId: "yi-hwang",
+    historicalContext: "Yi Hwang, ofte kalt Toegye, ble født i 1501 i landsbyen Ongye-ri ved Andong i provinsen Gyeongsang, som den yngste av åtte barn. Landet ble da styrt av Joseon-dynastiet, som helt fra starten i 1392 hadde gjort nykonfucianismen til offisiell lære. Han studerte ved det statlige akademiet Sungkyunkwan i Seoul, besto embetseksamen med topp resultat i 1534 og tjente fire konger gjennom rundt førti år. Han ble lei av maktkampene ved hoffet og trakk seg flere ganger tilbake til hjemtraktene, og i 1560 grunnla han en liten skole der han studerte og underviste. Etter hans død gjorde elevene skolen om til akademiet Dosan seowon i 1574.",
+    majorWorks: [
+      {
+        title: "Ti diagrammer om vismannslæren (Seonghak sipdo)",
+        year: 1568,
+        description: "Yi Hwangs siste store verk, skrevet til den unge kongen Seonjo da han selv var for gammel og syk til å undervise ham. Ti kapitler som hvert begynner med et diagram, og som til sammen viser hele nykonfucianismen, fra synet på universet til hvordan man lever et godt liv. Det er hans mest kjente verk.",
+        url: "https://faculty.washington.edu/mkalton/",
+        urlLabel: "Les på engelsk i Michael Kaltons oversettelse (faculty.washington.edu)"
+      },
+      {
+        title: "Brevvekslingen med Ki Daeseung om de fire og de sju",
+        year: 1559,
+        description: "Lange brev mellom Yi Hwang og den 26 år yngre Ki Daeseung fra 1559 til 1566, om hvordan Mengzis fire gode spirer henger sammen med de sju vanlige følelsene. Regnes som den viktigste filosofiske debatten i Koreas historie."
+      },
+      {
+        title: "Tolv sanger fra Dosan (Dosan sibigok)",
+        description: "En samling sijo, en kort koreansk diktform på tre linjer som var populær blant de lærde. Diktene handler blant annet om å følge veien de gamle vismennene gikk, og om grønne fjell og vann som renner dag og natt."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Brevet fra den unge lærde",
+        icon: "✉️",
+        image: "/images/hooks/yi-hwang-brevet-fra-kobong.webp",
+        description: "Tenk deg at du er den mest kjente læreren i landet. En dag får du høre at en ung lærd, 26 år yngre enn deg, mener at noe du har skrevet, er feil. Dette skjedde med Yi Hwang i 1559, da Ki Daeseung begynte å stille spørsmål ved hvordan han forklarte de fire spirene og de sju følelsene. Yi Hwang kunne ha avfeid ham. Hva ville du ha gjort?",
+        takeaway: "Yi Hwang skrev tilbake, og de to brevvekslet i sju år. Han gikk gjennom kritikken punkt for punkt og skrev ned hvor han hadde misforstått Ki, hvor han selv hadde tatt feil, hvor de var enige, og hvor de fortsatt var uenige. Han presset ikke på for at de skulle bli helt enige. Debatten tvang ham til å tenke skarpere, og den ble den mest berømte i Koreas filosofihistorie."
+      },
+      {
+        title: "Ti bilder på en skjerm",
+        icon: "🖼️",
+        image: "/images/hooks/yi-hwang-ti-bilder.webp",
+        description: "Da Yi Hwang var gammel og syk og ikke lenger kunne undervise den unge kongen, laget han ti diagrammer med korte tekster om hvordan man blir et klokt og godt menneske. Han ønsket at de skulle settes opp på en skjerm med ti paneler i kongens rom, så blikket hele tiden kunne falle på dem. Tenk på det du ser hver dag, på veggen på rommet ditt eller på mobilen. Former det deg?",
+        takeaway: "Yi Hwang mente at man ikke blir vis av å lese noe én gang. Det man ser og tenker over igjen og igjen, blir til slutt en del av en selv. Han mente også at det ikke var noen grunnleggende forskjell på kongen og alle andre når det gjaldt å lære å bli et godt menneske."
+      }
+    ],
+    receptionAndCritique: "Yi Hwang regnes ofte som Koreas viktigste filosof, og portrettet hans står på den sørkoreanske 1000-wonseddelen, med Dosan seowon på baksiden. Elevene hans førte tenkningen videre i Yeongnam-skolen, og tolkningen hans av nykonfucianismen ble også lest i Japan. Ki Daeseung og senere Yi I (Yulgok) kritiserte ham for å skille for skarpt mellom de to slagene følelser, og for å la prinsippet sette ting i gang selv, noe tradisjonen vanligvis ikke hadde gjort. Striden mellom de to retningene varte helt inn på 1900-tallet, og på 1700-tallet avviste tenkerne i bevegelsen for praktisk lærdom (silhak) hele dette metafysiske rammeverket fordi de ville ha en filosofi som var nærmere samfunnets virkelige problemer."
+  },
+
+  nishida: {
+    philosopherId: "nishida",
+    historicalContext: "Nishida Kitarō ble født i 1870 i landsbyen Unoke ved Japanhavet, nord for byen Kanazawa. Han vokste opp i Meiji-tiden, da Japan åpnet seg etter rundt 250 år med nesten stengte grenser og raskt tok inn vestlige skoler, vitenskap og filosofi. Ved universitetet i Tokyo studerte han Kant, Hegel og Schopenhauer, og i nesten ti år etterpå drev han hard zenmeditasjon ved siden av jobben som lærer. I 1910 kom han til universitetet i Kyoto, der han ble professor i filosofi i 1914 og samlet elever og kolleger som senere ble kalt Kyoto-skolen; en kanalsti i byen heter i dag Filosofens vei fordi han ifølge tradisjonen gikk tur der. Livet hans var preget av sorg, for han mistet sin første kone og fire av sine åtte barn. Han døde i Kamakura i juni 1945, to måneder etter at han hadde fullført sitt siste store essay.",
+    majorWorks: [
+      {
+        title: "Zen no kenkyū (En undersøkelse av det gode)",
+        year: 1911,
+        description: "Den første boka hans, om ren erfaring, om hva virkeligheten er, om det gode og om religion. Den ble hans mest leste bok og ga ham jobben ved universitetet i Kyoto.",
+        url: "https://www.aozora.gr.jp/cards/000182/card946.html",
+        urlLabel: "Les originalteksten på japansk (Aozora Bunko)"
+      },
+      {
+        title: "Basho (Stedet)",
+        year: 1926,
+        description: "Essayet der han første gang la fram logikken om stedet: tanken om at alt som finnes, finnes i noe, og at det siste stedet er det absolutte intet."
+      },
+      {
+        title: "Zettai mujunteki jiko dōitsu (De absolutte motsetningenes selvidentitet)",
+        year: 1939,
+        description: "Et sent essay om hvordan motsetninger som jeg og verden, én og mange, holdes sammen uten å bli det samme. Nishida skrev selv at han her hadde gjort grunntanken sin tydelig.",
+        url: "https://www.aozora.gr.jp/cards/000182/card1755.html",
+        urlLabel: "Les originalteksten på japansk (Aozora Bunko)"
+      },
+      {
+        title: "Bashoteki ronri to shūkyōteki sekaikan (Stedets logikk og det religiøse verdensbildet)",
+        year: 1945,
+        description: "Det siste essayet han fullførte, våren 1945. Her skriver han at religion springer ut av at et menneske blir klar over sin egen død, og han legger kjernen i religionen hos den enkelte, ikke hos staten."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Klatreren og musikeren",
+        icon: "🧗",
+        image: "/images/hooks/nishida-klatreren-og-musikeren.webp",
+        description: "Tenk deg at du klatrer opp en bratt fjellvegg og må konsentrere deg om hvert eneste grep. Eller at du spiller en sang du kan så godt at fingrene går av seg selv. Akkurat da tenker du ikke at det er du som klatrer eller spiller. Det finnes bare klatringen og musikken. Nishida brukte selv disse to eksemplene.",
+        takeaway: "Nishida kalte slike øyeblikk ren erfaring. Her er det ennå ikke noe skille mellom et jeg og en verden. Skillet kommer først når vi stopper opp og tenker over det som skjedde. Derfor mente han at erfaringen kommer før jeget, og at jeget vokser fram av den."
+      },
+      {
+        title: "Hvor er du egentlig?",
+        icon: "🌌",
+        image: "/images/hooks/nishida-hvor-er-du-egentlig.webp",
+        description: "Du skriver adressen din på en konvolutt: navnet, gata, byen, Norge. Så fortsetter du: Jorda, solsystemet, Melkeveien, universet. Alt ligger inne i noe som er større. Men hva ligger universet i? Og hvor er tankene dine mens du skriver?",
+        takeaway: "Nishida mente at det å være alltid vil si å være i noe, i et sted (basho). Han tenkte ikke bare på rom, men også på bevissthet: en tanke er i bevisstheten, og bevisstheten er i verden. Det siste stedet, som rommer alt, kan ikke selv ligge i noe annet. Det kalte han det absolutte intet."
+      }
+    ],
+    receptionAndCritique: "Nishida regnes som den viktigste japanske filosofen i det 20. århundre, og som den første japaneren som skapte et eget filosofisk system ved å forene vestlig filosofi med zen og andre asiatiske tradisjoner. Tankene hans har inspirert alt fra samtaler mellom buddhister og kristne til arkitekten Andō Tadao og fysikeren Yukawa Hideki, som fikk Nobelprisen. Mange mener likevel at tekstene hans er tunge, svært abstrakte og fulle av gjentakelser. Mest omstridt er det han skrev under krigen etter oppfordring fra regjeringen, om Japans ledende rolle i Asia og om keiseren: noen leser det som støtte til japansk nasjonalisme og ekspansjon, mens andre peker på at han i en tale for keiseren advarte mot totalitært styre og ble angrepet av ytterliggående nasjonalister for å være for lite opptatt av Japan."
+  },
+
   konfucius: {
     philosopherId: 'konfucius',
     historicalContext:
@@ -1649,7 +1864,7 @@ export const PHILOSOPHER_DEEP_DIVES: Record<string, PhilosopherDeepDive> = {
       },
     ],
     receptionAndCritique:
-      "Kåret til konfucianismens «andre vismann» (etter Konfucius selv). Hans tese om at en hersker som mister folkets støtte har mistet «Himmelens mandat» (og derfor rettmessig kan avsettes), ble et mektig vern mot tyranni. Kritisert av den samtidige filosofen Xunzi, som tvert imot hevdet at menneskenaturen opprinnelig er rå og ond, og krever streng disiplin.",
+      "Kåret til konfucianismens «andre vismann» (etter Konfucius selv). Hans tese om at en hersker som mister folkets støtte har mistet «Himmelens mandat» (og derfor rettmessig kan avsettes), ble et mektig vern mot tyranni. Kritisert av den senere filosofen Xunzi, som tvert imot hevdet at menneskenaturen opprinnelig er rå og ond, og krever streng disiplin.",
   },
 
   mozi: {
