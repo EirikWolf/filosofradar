@@ -121,6 +121,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://filosofradar.web.app/?f=demokrit</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://filosofradar.web.app/?f=descartes</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -162,6 +167,11 @@
   </url>
   <url>
     <loc>https://filosofradar.web.app/?f=foucault</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filosofradar.web.app/?f=gandhi</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -341,6 +351,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://filosofradar.web.app/?f=plotin</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://filosofradar.web.app/?f=popper</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -417,6 +432,16 @@
   </url>
   <url>
     <loc>https://filosofradar.web.app/?f=spinoza</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filosofradar.web.app/?f=tagore</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filosofradar.web.app/?f=thales</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
