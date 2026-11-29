@@ -1,0 +1,66 @@
+{
+  "id": "thales",
+  "name": "Thales fra Milet",
+  "nameOriginal": "Θαλῆς ὁ Μιλήσιος",
+  "born": {
+    "year": -624,
+    "approx": true
+  },
+  "died": {
+    "year": -546,
+    "approx": true
+  },
+  "tradition": "greek-roman",
+  "schools": [
+    "førsokratisk naturfilosofi",
+    "den milesiske skolen"
+  ],
+  "themes": {
+    "ethics": 1,
+    "metaphysics": 5,
+    "knowledge": 3,
+    "politics": 2,
+    "logic": 2,
+    "mind": 2,
+    "meaning": 2,
+    "beauty": 0
+  },
+  "themeNotes": "Kjernen hos Thales er spørsmålet om hva alt er laget av, og svaret vann (metafysikk), og han lette etter naturlige forklaringer på jordskjelv og himmelfenomener (erkjennelse). Vi kjenner tankene hans bare gjennom forfattere som levde lenge etter ham, så profilen er usikker.",
+  "keyIdeas": [
+    {
+      "title": "Hva er alt laget av?",
+      "text": "Thales stilte et nytt spørsmål: Finnes det ett stoff som alt annet kommer fra? Svaret hans var vann. Han mente også at jorda flyter på vann, omtrent som en trestokk. Hvorfor han valgte vann, vet vi ikke. Aristoteles gjettet senere at det var fordi all næring og alle frø er fuktige."
+    },
+    {
+      "title": "Naturen forklart med naturen",
+      "text": "Før Thales ble jordskjelv og uvær ofte forklart med gudenes vilje. Thales skal i stedet ha ment at jorda rister når vannet den flyter på, kommer i bevegelse. Forklaringen var feil, men den kunne diskuteres og prøves. Han avviste likevel ikke det guddommelige: Aristoteles forteller at han mente en magnetstein har sjel, fordi den kan bevege jern."
+    },
+    {
+      "title": "Er filosofi til nytte?",
+      "text": "To historier svarer hver sin vei. Platon forteller at Thales falt i en brønn mens han så på stjernene, og at en tjenestejente lo av ham. Aristoteles forteller at han forutså en stor olivenhøst, leide alle olivenpressene og ble rik, for å vise at filosofer kan tjene penger hvis de vil. Begge ble skrevet ned over 150 år etter hans død og er trolig anekdoter."
+    }
+  ],
+  "thinkAbout": "Thales gjettet at alt egentlig er laget av vann. Hvis du skulle velge ett stoff som alt rundt deg kunne være laget av, hva ville du valgt, og hvordan kunne du finne ut om du tok feil?",
+  "influencedBy": [],
+  "wikidata": "Q36303",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Thales_fra_Milet"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Tales_fra_Milet"
+    },
+    {
+      "label": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/thales/"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy (førsokratisk filosofi)",
+      "url": "https://plato.stanford.edu/entries/presocratics/"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": false
+}

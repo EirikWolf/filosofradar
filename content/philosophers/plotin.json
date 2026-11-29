@@ -1,0 +1,71 @@
+{
+  "id": "plotin",
+  "name": "Plotin",
+  "nameOriginal": "Πλωτῖνος",
+  "born": {
+    "year": 205,
+    "approx": true
+  },
+  "died": {
+    "year": 270,
+    "approx": false
+  },
+  "tradition": "greek-roman",
+  "schools": [
+    "nyplatonisme",
+    "platonisme"
+  ],
+  "themes": {
+    "ethics": 3,
+    "metaphysics": 5,
+    "knowledge": 3,
+    "politics": 1,
+    "logic": 2,
+    "mind": 4,
+    "meaning": 5,
+    "beauty": 5
+  },
+  "themeNotes": "Plotin var mest opptatt av hva som finnes helt i bunnen (metafysikk), og av hvordan sjelen kan vende tilbake til opphavet sitt, det Ene (mening og det hellige). Skjønnhet så han som et spor av dette opphavet, og den første avhandlingen han skrev, handlet om det skjønne.",
+  "keyIdeas": [
+    {
+      "title": "Det Ene",
+      "text": "Plotin mente at alt som finnes, kommer fra én kilde, som han kalte det Ene. Det Ene er helt enkelt, uten deler, og så opphøyd at ingen ord passer på det, ikke engang navnet. Det er ikke en ting blant andre ting, men grunnen til at noe i det hele tatt finnes."
+    },
+    {
+      "title": "Utstrømning",
+      "text": "Fra det Ene strømmer virkeligheten ut i trinn, slik lys stråler ut fra sola uten at sola forandres. Først kommer fornuften (nous), så sjelen, og ytterst materien, der lyset er svakest. Sjelen kan gå veien tilbake, og Plotin mente at et menneske i korte glimt kan oppleve å bli ett med det Ene."
+    },
+    {
+      "title": "Skjønnhet er mer enn symmetri",
+      "text": "I avhandlingen Om det skjønne (Enneade I.6) spurte Plotin hvorfor gull, lyn og stjerner er vakre, når de ikke har deler som kan stå i riktig forhold til hverandre. Han mente at skjønnhet ikke bare er gode proporsjoner, men et glimt av form og enhet som sjelen kjenner seg igjen i og blir glad av."
+    }
+  ],
+  "quote": {
+    "text": "Trekk deg inn i deg selv og se. Og finner du ikke at du er vakker ennå, så gjør som billedhuggeren med en statue som skal bli vakker: Han hogger bort her og glatter der, gjør én linje lettere og en annen renere, til et vakkert ansikt har vokst fram i verket hans.",
+    "work": "Enneadene I.6.9 (Om det skjønne)",
+    "source": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_1/Ennead_1.6",
+    "translator": "egen oversettelse fra gresk via engelsk (Stephen MacKenna)"
+  },
+  "thinkAbout": "Har du sett noe du syntes var vakkert selv om det ikke var symmetrisk eller perfekt, som et lyn, en stjernehimmel eller én klar tone? Hva var det som gjorde det vakkert?",
+  "influencedBy": [
+    "platon",
+    "aristoteles"
+  ],
+  "wikidata": "Q134189",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Plotin"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Plotin"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/plotinus/"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": false
+}

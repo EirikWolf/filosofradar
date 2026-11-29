@@ -1,0 +1,71 @@
+{
+  "id": "gandhi",
+  "name": "Mahatma Gandhi",
+  "nameOriginal": "Mohandas Karamchand Gandhi",
+  "born": {
+    "year": 1869,
+    "approx": false
+  },
+  "died": {
+    "year": 1948,
+    "approx": false
+  },
+  "tradition": "indian",
+  "schools": [
+    "ikkevold",
+    "pasifisme",
+    "antikolonialisme"
+  ],
+  "themes": {
+    "ethics": 5,
+    "metaphysics": 2,
+    "knowledge": 2,
+    "politics": 5,
+    "logic": 1,
+    "mind": 3,
+    "meaning": 5,
+    "beauty": 1
+  },
+  "themeNotes": "Gandhi var mest opptatt av hvordan man kan kjempe mot urett uten vold (etikk og politikk). For ham var dette også religion: Sannheten var det samme som Gud, og selvkontroll og et enkelt liv var veien dit (mening, sinn).",
+  "keyIdeas": [
+    {
+      "title": "Sannhetskraft (satyagraha)",
+      "text": "Satyagraha betyr å holde fast ved sannheten. Gandhi mente at man kan kjempe mot urett uten å skade motstanderen: Man nekter å adlyde en urettferdig lov og tar imot straffen. Målet er ikke å knuse motstanderen, men å få ham til å se uretten selv."
+    },
+    {
+      "title": "Ikke skade noe levende (ahimsa)",
+      "text": "Ahimsa er en gammel idé i indisk tenkning, særlig i jainismen, som sto sterkt der Gandhi vokste opp. Gandhi gjorde den til et politisk verktøy for millioner av mennesker. Han mente likevel at feighet var verre enn vold: Ikkevold skal velges av mot, ikke av frykt."
+    },
+    {
+      "title": "Midlene former målet",
+      "text": "Gandhi sammenlignet midler og mål med et frø og et tre: Av et dårlig frø vokser det ikke et godt tre. Et fritt India kunne derfor ikke bygges med vold og hat. Ekte selvstyre (swaraj) handlet for ham ikke bare om å bli kvitt britene, men om at hver enkelt lærer å styre seg selv."
+    }
+  ],
+  "quote": {
+    "text": "Passiv motstand er en måte å sikre seg rettigheter på ved selv å lide; det er det motsatte av motstand med våpen.",
+    "work": "Hind Swaraj (1909), kapittel 17",
+    "source": "https://en.wikisource.org/wiki/Indian_Home_Rule_(5th_edition)/Passive_Resistance",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Er det noen gang riktig å bryte en regel du mener er urettferdig? Og bør du i så fall godta straffen for det?",
+  "influencedBy": [
+    "thoreau"
+  ],
+  "wikidata": "Q1001",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Mahatma_Gandhi"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Mahatma_Gandhi"
+    },
+    {
+      "label": "Wikipedia (nynorsk)",
+      "url": "https://nn.wikipedia.org/wiki/Mahatma_Gandhi"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": false
+}
