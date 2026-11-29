@@ -321,6 +321,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://filosofradar.web.app/?f=nishida</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://filosofradar.web.app/?f=parmenides</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -421,6 +426,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://filosofradar.web.app/?f=wang-yangming</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://filosofradar.web.app/?f=william-james</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -441,6 +451,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://filosofradar.web.app/?f=xunzi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filosofradar.web.app/?f=yi-hwang</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://filosofradar.web.app/?f=zapffe</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -452,6 +472,11 @@
   </url>
   <url>
     <loc>https://filosofradar.web.app/?f=zeami</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filosofradar.web.app/?f=zhu-xi</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

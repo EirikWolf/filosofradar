@@ -716,6 +716,68 @@
       "philosopherId": "skjervheim",
       "experiment": "Overtale eller overbevise",
       "prompt": "A bright Norwegian classroom divided in two halves. On the left, a teacher holds up a shiny prize and the students lean forward eagerly with glazed eyes. On the right, a teacher sits among students in a circle, listening as a student raises a hand to object, everyone engaged in lively discussion. Warm daylight from large windows."
+    },
+    {
+      "file": "xunzi-det-krokete-treet",
+      "philosopherId": "xunzi",
+      "experiment": "Det krokete treet",
+      "prompt": "A carpenter's workshop in ancient China during the Warring States period. An elderly carpenter in a plain hemp robe, his hair tied in a topknot, fastens a crooked length of wood into a sturdy wooden straightening frame, tightening it with cords. A young apprentice kneels beside him and watches closely. On a low shelf, rough lumps of clay sit next to finished, elegant clay pots. Timber beams, a packed earth floor, soft light falling through a wooden lattice window."
+    },
+    {
+      "file": "xunzi-regnofferet",
+      "philosopherId": "xunzi",
+      "experiment": "Regnofferet",
+      "prompt": "A farming village in ancient China during the Warring States period, after a long drought. Villagers in simple hemp clothing gather around a low earthen altar with bronze ritual vessels, while a robed official leads a ceremony to pray for rain. Dark rain clouds gather over cracked, dry fields and thatched-roof houses, and the first raindrops begin to fall. At the edge of the crowd, a calm older scholar in a long robe watches thoughtfully."
+    },
+    {
+      "file": "zhu-xi-skjellene-i-fjellet",
+      "philosopherId": "zhu-xi",
+      "experiment": "Skjellene i fjellet",
+      "prompt": "A Song dynasty Chinese scholar in a simple dark robe and black scholar's cap kneels on a rocky ledge high in the mountains, far above misty valleys and twisted pine trees. He studies a layer of grey rock in which small fossil seashells are embedded, holding one loose shell up to the light with quiet curiosity. Far below, rolling banks of cloud fill the valleys like the waves of an ancient sea."
+    },
+    {
+      "file": "zhu-xi-oksekjerra",
+      "philosopherId": "zhu-xi",
+      "experiment": "Oksekjerra og regelen",
+      "prompt": "A dusty village street in Song dynasty China lined with wooden houses with grey tiled roofs. A startled ox, broken loose, charges down the street pulling a rattling wooden cart. At the last moment a young man in a plain hemp robe pushes an elderly woman in layered robes aside to the safety of a doorway; both are unharmed. Villagers in the background look on in surprise. Morning light and swirling dust."
+    },
+    {
+      "file": "wang-yangming-bambusen",
+      "philosopherId": "wang-yangming",
+      "experiment": "Sju dager foran bambusen",
+      "prompt": "A young Ming dynasty Chinese scholar in a dark blue scholar's robe and a black gauze cap sits upright on the wooden floor of an open garden pavilion, staring intently at a tall grove of green bamboo just outside. Beside him a second young scholar rests his head wearily on a low lacquered table, exhausted. Curved grey tiled roof, red wooden pillars, a stone path and early morning mist among the bamboo stalks. Patient, stubborn, slightly melancholy mood."
+    },
+    {
+      "file": "wang-yangming-den-tette-nesen",
+      "philosopherId": "wang-yangming",
+      "experiment": "Den tette nesen",
+      "prompt": "A narrow Ming dynasty Chinese market lane with wooden shopfronts and hanging paper lanterns. In the foreground lies a heap of clearly rotting refuse: wilted brown vegetables, mouldy cabbages and old fish in a broken basket, with a few flies above it. On the left, a young man in a plain hemp robe grimaces in disgust and turns his head sharply away, pressing his sleeve over his nose. On the right, a second man with a heavy cold, his natural nose only slightly pink at the tip and his eyes a little watery, strolls past the same heap smiling cheerfully, both hands relaxed at his sides holding a folded handkerchief, completely unaware of any smell. Warm afternoon light, gently humorous mood.",
+      "seed": 6233
+    },
+    {
+      "file": "yi-hwang-brevet-fra-kobong",
+      "philosopherId": "yi-hwang",
+      "experiment": "Brevet fra den unge lærde",
+      "prompt": "A Korean Confucian scholar in his late fifties from the sixteenth-century Joseon dynasty, with a grey beard, wearing a plain white scholar's robe and a simple black horsehair indoor cap, sits cross-legged at a low wooden writing desk in a modest study with a wooden floor, paper-covered lattice doors and a tiled roof edge visible outside. He reads a long unrolled letter on pale mulberry paper by the warm light of an oil lamp, his expression thoughtful and attentive. An ink stone, brushes and stacks of thread-bound books lie beside him. Through the open door, a misty river valley with pine trees at dusk. The brushwork on the letter is blurred and illegible."
+    },
+    {
+      "file": "yi-hwang-ti-bilder",
+      "philosopherId": "yi-hwang",
+      "experiment": "Ti bilder på en skjerm",
+      "prompt": "A tall ten-panel folding screen stands in a quiet sixteenth-century Joseon-dynasty royal chamber with polished wooden floors, paper lattice windows and painted wooden beams. Each panel shows a simple abstract ink diagram made only of circles, squares and connecting lines in black and soft red, with no writing. A young Korean king in a red royal robe embroidered with a golden dragon roundel and a black winged cap sits on a floor cushion before the screen in calm contemplation, while lamplight glows softly on the panels."
+    },
+    {
+      "file": "nishida-klatreren-og-musikeren",
+      "philosopherId": "nishida",
+      "experiment": "Klatreren og musikeren",
+      "prompt": "Two scenes side by side in early 20th-century Japan. On the left, a young man in simple traditional work clothes climbs a steep rocky cliff above pine-covered mountains, fully absorbed, hands gripping the stone. On the right, inside a wooden house with open paper screens, a woman in a kimono plays a koto with eyes half closed, lost in the music. Mist drifts between the two scenes. Calm, focused, wordless concentration."
+    },
+    {
+      "file": "nishida-hvor-er-du-egentlig",
+      "philosopherId": "nishida",
+      "experiment": "Hvor er du egentlig?",
+      "prompt": "A symbolic painting seen from high above: an elderly Japanese scholar in a dark kimono stands small at the very centre of a stone garden path in Kyoto. Around him the world opens outward in clear concentric rings: first his garden and wooden house, then the tiled roofs of Kyoto, then forested mountains, then the curved blue horizon of the Earth, and at the outer edge the starry cosmos with spiral galaxies that fades into a soft, open, formless darkness. Contemplative, wondering mood.",
+      "seed": 7409
     }
   ]
 }

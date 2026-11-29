@@ -1,0 +1,72 @@
+{
+  "id": "yi-hwang",
+  "name": "Yi Hwang",
+  "nameOriginal": "李滉",
+  "born": {
+    "year": 1501,
+    "approx": false
+  },
+  "died": {
+    "year": 1570,
+    "approx": false
+  },
+  "tradition": "japanese-korean",
+  "schools": [
+    "nykonfucianisme",
+    "koreansk konfucianisme"
+  ],
+  "themes": {
+    "ethics": 5,
+    "metaphysics": 4,
+    "knowledge": 3,
+    "politics": 2,
+    "logic": 2,
+    "mind": 5,
+    "meaning": 3,
+    "beauty": 2
+  },
+  "themeNotes": "Yi Hwang var mest opptatt av følelsene og sinnet, og av hvordan et menneske kan øve seg til å bli godt og klokt (sinn og etikk). Han bygde dette på Zhu Xis lære om prinsipp og livskraft (metafysikk), og han skrev også dikt (kunst).",
+  "keyIdeas": [
+    {
+      "title": "Fire spirer og sju følelser",
+      "text": "Mengzi mente at alle mennesker har fire gode spirer i seg, som medfølelse og skam over å gjøre urett. I tillegg har vi sju vanlige følelser, som glede, sinne og frykt. Yi Hwang mente at de fire springer ut av det gode i menneskenaturen, mens de sju oppstår når kroppen møter verden, og derfor kan bli både gode og dårlige."
+    },
+    {
+      "title": "Rytteren og hesten",
+      "text": "Nykonfucianerne mente at alt består av i, et prinsipp eller mønster for hvordan ting skal være, og gi, en livskraft som alt er laget av. Yi Hwang la mer vekt på prinsippet enn de fleste og mente at det kan sette noe i gang selv. For å forklare hvordan de to virker sammen, brukte han bildet av en rytter på en hest."
+    },
+    {
+      "title": "Ærbødig årvåkenhet",
+      "text": "Yi Hwang mente at alle kan lære å bli vise, ikke bare konger. Nøkkelen er gyeong, en rolig og ærbødig oppmerksomhet der man samler seg om én ting om gangen og holder orden både på oppførselen og på tankene. Veien dit går gjennom det vanlige hverdagslivet, ikke gjennom noe mystisk."
+    }
+  ],
+  "quote": {
+    "text": "Den konfucianske veien til lærdom er at den som vil stige til store høyder, må begynne med det lave, og den som vil reise langt, må begynne med det som er nær.",
+    "work": "Brev til Hwang Chunggŏ, gjengitt i Michael C. Kalton: To Become a Sage (1988), kap. 3",
+    "source": "https://faculty.washington.edu/mkalton/10dia%20ch%203%20web.htm",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Når du blir sint på noen, hvordan kan du vite om sinnet er rettferdig, eller om det bare er et innfall?",
+  "influencedBy": [
+    "zhu-xi",
+    "mengzi",
+    "konfucius"
+  ],
+  "wikidata": "Q486291",
+  "links": [
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/I_Hwang"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/korean-philosophy/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yi_Hwang"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}

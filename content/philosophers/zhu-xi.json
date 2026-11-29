@@ -1,0 +1,75 @@
+{
+  "id": "zhu-xi",
+  "name": "Zhu Xi",
+  "nameOriginal": "朱熹",
+  "born": {
+    "year": 1130,
+    "approx": false
+  },
+  "died": {
+    "year": 1200,
+    "approx": false
+  },
+  "tradition": "chinese",
+  "schools": [
+    "nykonfucianisme",
+    "konfucianisme"
+  ],
+  "themes": {
+    "ethics": 5,
+    "metaphysics": 5,
+    "knowledge": 4,
+    "politics": 3,
+    "logic": 2,
+    "mind": 4,
+    "meaning": 3,
+    "beauty": 2
+  },
+  "themeNotes": "Zhu Xi bygde et helt system der etikk og metafysikk henger sammen: det samme mønsteret (li) som ordner naturen, er grunnen til at mennesket er godt. Han la også stor vekt på læring og undersøkelse (erkjennelse) og på hvordan sinnet kan øves opp (sinn).",
+  "keyIdeas": [
+    {
+      "title": "Mønsteret i alle ting",
+      "text": "Alt i verden er laget av qi, et livsstoff som kan være tynt og luftig eller tett og fast. Men alt har også li, et mønster som gjør en ting til det den er, slik som årene i et trestykke eller nervene i et blad. Zhu Xi mente at også mennesket har et slikt mønster i seg, og at det er godt."
+    },
+    {
+      "title": "Undersøk tingene",
+      "text": "For å handle klokt holder det ikke å stole på magefølelsen. Zhu Xi mente vi må undersøke ting: lese de gamle tekstene, se nøye på naturen og legge merke til detaljene i situasjoner med andre mennesker. Jo mer vi forstår av mønstrene i verden, desto bedre forstår vi oss selv."
+    },
+    {
+      "title": "God kjerne, ulikt utgangspunkt",
+      "text": "Som Mengzi mente Zhu Xi at alle mennesker er gode innerst inne. Men vi får ulike utgangspunkt: noen er født med et vanskeligere anlegg, får dårlige venner eller vokser opp i et hardt miljø. Derfor trenger alle å øve, med oppmerksomhet, ærbødighet og læring. Den som virkelig prøver, kan bli bedre."
+    }
+  ],
+  "quote": {
+    "text": "Om man bare virkelig kunne praktisere kjærlighet og holde fast ved den, ville man ha kilden til alle dyder og roten til alle gode gjerninger.",
+    "work": "Renshuo (Avhandling om menneskelighet)",
+    "source": "https://plato.stanford.edu/entries/zhu-xi/",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Er det best å stole på magefølelsen når du skal gjøre det rette, eller må du lære og undersøke saken først?",
+  "influencedBy": [
+    "konfucius",
+    "mengzi"
+  ],
+  "wikidata": "Q9397",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Zhu_Xi"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Zhu_Xi"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/zhu-xi/"
+    },
+    {
+      "label": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/zhu-xi-chu-hsi-chinese-philosopher/"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}

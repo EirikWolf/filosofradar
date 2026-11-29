@@ -1,0 +1,73 @@
+{
+  "id": "wang-yangming",
+  "name": "Wang Yangming",
+  "nameOriginal": "王陽明",
+  "born": {
+    "year": 1472,
+    "approx": false
+  },
+  "died": {
+    "year": 1529,
+    "approx": false
+  },
+  "tradition": "chinese",
+  "schools": [
+    "konfucianisme",
+    "nykonfucianisme",
+    "sinnets skole"
+  ],
+  "themes": {
+    "ethics": 5,
+    "metaphysics": 3,
+    "knowledge": 4,
+    "politics": 3,
+    "logic": 1,
+    "mind": 5,
+    "meaning": 3,
+    "beauty": 1
+  },
+  "themeNotes": "Wang var mest opptatt av hvordan vi blir gode mennesker (etikk), og mente at svaret ligger i vårt eget sinn, ikke i ting utenfor oss (sinn). Læren om at det å vite og det å gjøre hører sammen, gjør også erkjennelse til et viktig tema.",
+  "keyIdeas": [
+    {
+      "title": "Å vite er å gjøre",
+      "text": "Wang mente at kunnskap og handling er ett. Den som sier at hun vet at juks er galt, men jukser likevel, vet det ikke egentlig ennå. Ekte kunnskap om det gode er som å kjenne en vond lukt: du misliker den i samme øyeblikk som du merker den. Du bestemmer deg ikke for å mislike den etterpå."
+    },
+    {
+      "title": "Svaret ligger i ditt eget sinn",
+      "text": "Zhu Xi lærte at man finner det rette ved å granske ting og studere klassikerne grundig. Wang mente at det rette allerede finnes i sinnet. Alle er født med en medfødt kunnskap om godt og ondt, som han kalte liangzhi. Den kan aldri forsvinne, bare skjules av egoistiske ønsker. Derfor kan alle bli vise, ikke bare de lærde."
+    },
+    {
+      "title": "Ett med alt",
+      "text": "Wang mente at et godt menneske kjenner seg som én kropp med himmel, jord og alle ting. Bevis på det så han i at vi får vondt av et barn som er i ferd med å falle i en brønn, av et dyr som skriker, og av en plante som blir revet opp. Den som ser seg selv som helt adskilt fra andre, har latt egoismen ta over."
+    }
+  ],
+  "quote": {
+    "text": "Det har aldri fantes mennesker som vet, men ikke handler. De som sies å vite, men ikke handler, vet ganske enkelt ikke ennå.",
+    "work": "Chuanxilu (Instruksjoner for praktisk liv), del 1",
+    "source": "https://iep.utm.edu/wangyang/",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Hvis du vet at noe er galt, men gjør det likevel – visste du det egentlig?",
+  "influencedBy": [
+    "konfucius",
+    "mengzi",
+    "zhu-xi"
+  ],
+  "wikidata": "Q378462",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Wang_Yangming"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Wang_Yangming"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wang-yangming/"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}

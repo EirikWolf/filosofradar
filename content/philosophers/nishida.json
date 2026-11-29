@@ -1,0 +1,69 @@
+{
+  "id": "nishida",
+  "name": "Nishida Kitarō",
+  "nameOriginal": "西田幾多郎",
+  "born": {
+    "year": 1870,
+    "approx": false
+  },
+  "died": {
+    "year": 1945,
+    "approx": false
+  },
+  "tradition": "japanese-korean",
+  "schools": [
+    "Kyoto-skolen",
+    "fenomenologi"
+  ],
+  "themes": {
+    "ethics": 3,
+    "metaphysics": 5,
+    "knowledge": 4,
+    "politics": 2,
+    "logic": 4,
+    "mind": 5,
+    "meaning": 4,
+    "beauty": 3
+  },
+  "themeNotes": "Kjernen hos Nishida er metafysikken om stedet og det absolutte intet, og forklaringen av bevissthet og jeg ut fra en erfaring som kommer før skillet mellom subjekt og objekt. Religion og kunst var viktige for ham, mens de politiske skriftene fra krigsårene er få og omstridte.",
+  "keyIdeas": [
+    {
+      "title": "Ren erfaring",
+      "text": "Tenk på øyeblikket du hører en lyd, før du har tenkt at det er en bil, eller at det er du som hører. Nishida kalte dette ren erfaring. Den er ennå ikke delt i et jeg som opplever og en ting som blir opplevd. Han mente at jeget og tingene vokser fram av erfaringen, og ikke omvendt."
+    },
+    {
+      "title": "Stedet og det absolutte intet",
+      "text": "Alt som finnes, finnes i noe: en ting i bevisstheten, bevisstheten i verden. Nishida kalte dette logikken om stedet (basho). Det aller siste stedet, som rommer alt, kan ikke selv være en ting. Han kalte det det absolutte intet (mu). Det er ikke tomhet eller mangel, men det som gir plass til alt som finnes."
+    },
+    {
+      "title": "Motsetninger som hører sammen",
+      "text": "Jeg og verden, én og mange: Nishida mente at slike motsetninger ikke trenger å bli løst opp i noe tredje, slik Hegel tenkte. De holdes sammen og er avhengige av hverandre, uten å bli det samme. En kunstner former verket sitt, og blir samtidig formet av arbeidet med det."
+    }
+  ],
+  "quote": {
+    "text": "Å erfare betyr å kjenne fakta akkurat slik de er. Man legger helt bort sine egne påfunn og kjenner ved å følge fakta.",
+    "work": "Zen no kenkyū (En undersøkelse av det gode), del 1, kap. 1, 1911",
+    "source": "https://www.aozora.gr.jp/cards/000182/files/946_74853.html",
+    "translator": "egen oversettelse fra japansk"
+  },
+  "thinkAbout": "Har du vært så oppslukt av noe, et spill, en sang eller en kamp, at du glemte deg selv? Var det du som opplevde det, eller fantes det bare opplevelsen?",
+  "influencedBy": [
+    "kant",
+    "hegel",
+    "schopenhauer",
+    "william-james"
+  ],
+  "wikidata": "Q45125",
+  "links": [
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nishida-kitaro/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kitar%C5%8D_Nishida"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}
