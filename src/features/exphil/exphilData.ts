@@ -183,6 +183,21 @@ export const EXPHIL_PROFILES: Record<string, ExphilProfile> = {
       'Forklar begrepet «ond tro» (mauvaise foi) med et konkret eksempel.',
     ],
   },
+  skjervheim: {
+    philosopherId: 'skjervheim',
+    pillar: 'menneskesyn',
+    pillarLabel: 'Vitenskapsteori & Menneskesyn',
+    subPillar: 'Deltaker og tilskuer: subjekt–subjekt-forholdet',
+    coreTakeaway:
+      'Å forholde seg til et annet menneske er et treleddet forhold: jeg, du og saken vi snakker om. Som deltaker tar jeg stilling til det den andre sier; som tilskuer gjør jeg det til et faktum om den andre, og den andre blir et objekt. Derfor kan samfunnsvitenskapen ikke bare kopiere naturvitenskapens metoder.',
+    examKeywords: ['Deltaker og tilskuer', 'Det treleddete forholdet (jeg, du og saken)', 'Objektivering', 'Positivismekritikk', 'Subjekt–subjekt-forhold', 'Overbevise og overtale'],
+    commonPitfall:
+      'Å tro at Skjervheim mente at vi aldri kan studere mennesker utenfra. Poenget er at tilskuerrollen blir et problem når vi bruker den til å slippe å ta stilling til det den andre faktisk sier.',
+    typicalQuestions: [
+      'Gjør rede for Skjervheims skille mellom deltaker og tilskuer, og drøft hva det betyr for samfunnsvitenskapen.',
+      'Hva mente Skjervheim med at det er en forskjell på å overtale og å overbevise?',
+    ],
+  },
   logstrup: {
     philosopherId: 'logstrup',
     pillar: 'etikk',
