@@ -1,0 +1,66 @@
+{
+  "id": "skjervheim",
+  "name": "Hans Skjervheim",
+  "nameOriginal": "Hans Skjervheim",
+  "born": {
+    "year": 1926,
+    "approx": false
+  },
+  "died": {
+    "year": 1999,
+    "approx": false
+  },
+  "tradition": "nordic",
+  "schools": [
+    "hermeneutikk",
+    "positivismekritikk",
+    "vitenskapsteori"
+  ],
+  "themes": {
+    "ethics": 4,
+    "metaphysics": 1,
+    "knowledge": 5,
+    "politics": 4,
+    "logic": 3,
+    "mind": 3,
+    "meaning": 1,
+    "beauty": 1
+  },
+  "themeNotes": "Skjervheim var mest opptatt av hva vi kan vite om mennesker, og hvorfor samfunnsvitenskap ikke kan studere mennesker som ting (erkjennelse). Han skrev også mye om politikk og om å møte andre som likeverdige (etikk).",
+  "keyIdeas": [
+    {
+      "title": "Deltaker eller tilskuer",
+      "text": "Når noen sier noe til deg, kan du ta del i det de sier, og tenke over om det er sant. Eller du kan bare legge merke til at de sier det, som et faktum om dem. Skjervheim mente at den siste måten gjør den andre til en ting du studerer, ikke en person du snakker med."
+    },
+    {
+      "title": "Mennesker er ikke steiner",
+      "text": "Samfunnsvitenskap kan ikke bare låne naturvitenskapens metoder. Mennesker forstår seg selv, har grunner for det de gjør, og kan svare forskeren. Skjervheim kritiserte forsøk på å studere mennesker bare utenfra."
+    },
+    {
+      "title": "Overbevise, ikke overtale",
+      "text": "En god lærer prøver å overbevise med grunner som eleven selv kan prøve, i en samtale mellom likeverdige. Å overtale, med press eller triks, gjør eleven til et objekt. Skjervheim pekte på samtalene til Sokrates som forbilde."
+    }
+  ],
+  "thinkAbout": "Har du opplevd at noen avfeide det du sa med at du bare var sur eller sliten, i stedet for å svare på saken? Hvordan føltes det?",
+  "influencedBy": [
+    "kant",
+    "arne-naess"
+  ],
+  "wikidata": "Q5650732",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Hans_Skjervheim"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Hans_Skjervheim"
+    },
+    {
+      "label": "Wikipedia (nynorsk)",
+      "url": "https://nn.wikipedia.org/wiki/Hans_Skjervheim"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": false
+}

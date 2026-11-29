@@ -1280,6 +1280,54 @@ export const PHILOSOPHER_DEEP_DIVES: Record<string, PhilosopherDeepDive> = {
       'Regnes som en av de viktigste nordiske etikerne i det 20. århundret. Sammen med den svenske teologen Gustaf Wingren hørte han til den skandinaviske skapelsesteologien. Den etiske fordring brukes mye i undervisning i etikk og omsorgsfag. Kritikere har spurt om et krav som ikke sier hva vi skal gjøre, kan veilede oss, og om etikken hans forutsetter en kristen skapertro.',
   },
 
+  skjervheim: {
+    philosopherId: 'skjervheim',
+    historicalContext:
+      'Vokste opp på garden Skjervheim i Myrkdalen ved Voss, som den eldste av tre søsken. Han studerte ved Universitetet i Oslo fra 1947 og tok magistergraden i filosofi i 1957, med Arne Næss som veileder. Forholdet til Næss var ofte stormfullt, for Skjervheim kritiserte den vitenskapsfilosofien Næss sto for. Etter fire år i München arbeidet han i Oslo og fra 1969 i Bergen, der han ble professor i 1982. Samme år var han med på å starte Nytt Norsk Tidsskrift. Han skrev det meste på nynorsk.',
+    majorWorks: [
+      {
+        title: 'Deltakar og tilskodar',
+        year: 1957,
+        description: 'Essayet om de to måtene vi kan forholde oss til et annet menneske på: ta del i det den andre sier, eller betrakte det utenfra som et faktum. Kåret til en av de viktigste norske sakprosatekstene etter krigen.',
+        url: 'https://www.nb.no/items/URN:NBN:no-nb_digibok_2010062120010',
+        urlLabel: 'Les på nynorsk hos Nasjonalbiblioteket (nb.no)',
+      },
+      {
+        title: 'Objectivism and the Study of Man',
+        year: 1959,
+        description: 'Magisteravhandlingen om grensene for å studere mennesker som objekter, slik naturvitenskapen studerer naturen.',
+      },
+      {
+        title: 'Det liberale dilemma',
+        year: 1968,
+        description: 'Essays om grunnlaget for liberalismen, og en kritikk av den politiske radikalismen på 1960-tallet.',
+      },
+      {
+        title: 'Ideologianalyse, dialektikk, sosiologi',
+        year: 1973,
+        description: 'Regnes som hovedverket: om forholdet mellom samfunnsvitenskap, historie og filosofi, og om grensene for å avsløre andres meninger som ideologi.',
+      },
+    ],
+    thoughtExperiments: [
+      {
+        title: 'Du er bare sur',
+        icon: '🗣️',
+        image: '/images/hooks/skjervheim-du-er-bare-sur.webp',
+        description: 'En venn sier at læreren var urettferdig mot ham i dag. Du kan spørre hva som skjedde, og tenke over om han har rett. Eller du kan si: «Du er bare sur fordi du fikk dårlig karakter.» Hva er forskjellen på de to svarene?',
+        takeaway: 'Det første svaret gjør deg til deltaker: dere snakker om saken sammen. Det andre gjør deg til tilskuer: du forklarer det han sier som et faktum om humøret hans. Skjervheim mente at tilskuerrollen kan bli en måte å slippe å ta den andre på alvor.',
+      },
+      {
+        title: 'Overtale eller overbevise',
+        icon: '🎓',
+        image: '/images/hooks/skjervheim-overtale-eller-overbevise.webp',
+        description: 'To lærere vil få klassen til å forstå hvorfor demokrati er viktig. Den ene lover belønning til dem som svarer riktig. Den andre legger fram grunner og lar elevene prøve dem og protestere. Hvem lærer elevene mest av?',
+        takeaway: 'Skjervheim skilte mellom å overtale, der eleven blir et objekt som skal påvirkes, og å overbevise, der læreren og eleven er likeverdige i en samtale om saken. Han så samtalene til Sokrates som forbildet.',
+      },
+    ],
+    receptionAndCritique:
+      'Regnes som en av de mest innflytelsesrike norske filosofene etter krigen, særlig i samfunnsfag og pedagogikk. Deltakar og tilskodar ble i 2011 tatt med i Norsk sosiologisk kanon, og tankene hans ble kjent i Europa blant annet gjennom vennen Jürgen Habermas. Kritikere har ment at han kunne være for skarp mot samfunnsvitenskapens metoder, og at skillet mellom deltaker og tilskuer ikke alltid er så klart i praksis.',
+  },
+
   zapffe: {
     philosopherId: 'zapffe',
     historicalContext:

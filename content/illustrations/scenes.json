@@ -704,6 +704,18 @@
       "philosopherId": "logstrup",
       "experiment": "Vennen som ber om hjelp til å lyve",
       "prompt": "Two teenage girls sit close together on a park bench at dusk. One leans in, pleading earnestly with clasped hands; the other listens, torn and thoughtful, looking down at her own hands. Behind them, warm lights in the windows of a family house across the street. Intimate, serious mood about trust and friendship."
+    },
+    {
+      "file": "skjervheim-du-er-bare-sur",
+      "philosopherId": "skjervheim",
+      "experiment": "Du er bare sur",
+      "prompt": "Two teenage boys walk home from school along a Norwegian village road in autumn. One gestures with frustration as he explains something; the other walks half a step ahead with arms crossed, looking at him from the side with a dismissive, knowing smirk. Mountains and a fjord in soft late afternoon light. Subtle tension, realistic, thoughtful mood."
+    },
+    {
+      "file": "skjervheim-overtale-eller-overbevise",
+      "philosopherId": "skjervheim",
+      "experiment": "Overtale eller overbevise",
+      "prompt": "A bright Norwegian classroom divided in two halves. On the left, a teacher holds up a shiny prize and the students lean forward eagerly with glazed eyes. On the right, a teacher sits among students in a circle, listening as a student raises a hand to object, everyone engaged in lively discussion. Warm daylight from large windows."
     }
   ]
 }

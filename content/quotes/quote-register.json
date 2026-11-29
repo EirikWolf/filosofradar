@@ -439,6 +439,10 @@
     {
       "text": "Til meg selv",
       "reason": "Tittel på verk eller navn"
+    },
+    {
+      "text": "Du er bare sur fordi du fikk dårlig karakter.",
+      "reason": "Eksempelsetning eller tenkt replikk, ikke tillagt en person"
     }
   ],
   "unsourced": []
