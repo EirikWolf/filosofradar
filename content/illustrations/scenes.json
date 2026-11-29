@@ -751,7 +751,8 @@
       "file": "wang-yangming-den-tette-nesen",
       "philosopherId": "wang-yangming",
       "experiment": "Den tette nesen",
-      "prompt": "A narrow Ming dynasty Chinese market lane with wooden shopfronts and hanging paper lanterns. In the foreground a young man in a plain hemp robe instinctively turns his face away and lifts his sleeve to his nose as he passes a heap of spoiled vegetables and old fish baskets. Beside him a second man with a heavy head cold, holding a cloth handkerchief, walks past the same heap completely untroubled. Warm afternoon light, gently humorous and thoughtful mood."
+      "prompt": "A narrow Ming dynasty Chinese market lane with wooden shopfronts and hanging paper lanterns. In the foreground lies a heap of clearly rotting refuse: wilted brown vegetables, mouldy cabbages and old fish in a broken basket, with a few flies above it. On the left, a young man in a plain hemp robe grimaces in disgust and turns his head sharply away, pressing his sleeve over his nose. On the right, a second man with a heavy cold, his natural nose only slightly pink at the tip and his eyes a little watery, strolls past the same heap smiling cheerfully, both hands relaxed at his sides holding a folded handkerchief, completely unaware of any smell. Warm afternoon light, gently humorous mood.",
+      "seed": 6233
     },
     {
       "file": "yi-hwang-brevet-fra-kobong",
@@ -775,7 +776,8 @@
       "file": "nishida-hvor-er-du-egentlig",
       "philosopherId": "nishida",
       "experiment": "Hvor er du egentlig?",
-      "prompt": "An elderly Japanese scholar in a dark kimono and hakama stands on a quiet stone path beside a narrow canal lined with cherry trees in Kyoto at dusk, looking upward. Around him the view opens outward in nested layers: the path, wooden houses and temple roofs, the forested mountains, the curve of the Earth, and finally a vast sky of stars and galaxies that fades into an open, formless darkness. Contemplative, wondering mood."
+      "prompt": "A symbolic painting seen from high above: an elderly Japanese scholar in a dark kimono stands small at the very centre of a stone garden path in Kyoto. Around him the world opens outward in clear concentric rings: first his garden and wooden house, then the tiled roofs of Kyoto, then forested mountains, then the curved blue horizon of the Earth, and at the outer edge the starry cosmos with spiral galaxies that fades into a soft, open, formless darkness. Contemplative, wondering mood.",
+      "seed": 7409
     }
   ]
 }
