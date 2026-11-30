@@ -1,0 +1,77 @@
+{
+  "id": "camus",
+  "name": "Albert Camus",
+  "nameOriginal": "Albert Camus",
+  "born": {
+    "year": 1913,
+    "approx": false
+  },
+  "died": {
+    "year": 1960,
+    "approx": false
+  },
+  "tradition": "european",
+  "schools": [
+    "absurdisme"
+  ],
+  "themes": {
+    "ethics": 5,
+    "metaphysics": 2,
+    "knowledge": 3,
+    "politics": 4,
+    "logic": 1,
+    "mind": 2,
+    "meaning": 5,
+    "beauty": 4
+  },
+  "themeNotes": "Camus' kjernespørsmål var hva som gjør livet verdt å leve i en verden uten noen gitt mening (mening), og hvordan vi kan gjøre opprør mot urett uten selv å bli voldsmenn (etikk, politikk). Han så seg selv mer som kunstner og forfatter enn som filosof, og interesserte seg lite for metafysikk og logikk.",
+  "keyIdeas": [
+    {
+      "title": "Det absurde",
+      "text": "Vi mennesker vil forstå hvorfor vi lever, og vi lengter etter klarhet og sammenheng. Men verden gir ingen svar. Camus kalte dette sammenstøtet mellom spørsmålene våre og verdens taushet for det absurde. Det absurde ligger verken i oss eller i verden alene, men i forholdet mellom dem."
+    },
+    {
+      "title": "Leve våkent, uten falske svar",
+      "text": "Camus mente at det viktigste spørsmålet i filosofien er om livet er verdt å leve. Svaret hans var ja. Vi skal verken gi opp eller trøste oss med håp om et annet liv. Vi skal leve med åpne øyne her og nå, og glede oss over det vi faktisk har: sol, hav og mennesker vi er glad i."
+    },
+    {
+      "title": "Opprør med grenser",
+      "text": "Når et menneske sier nei til urett, forsvarer det noe som gjelder alle: menneskeverdet. Derfor skaper opprøret fellesskap. Men Camus advarte mot opprør som blir til revolusjon, der man dreper i dag i navnet på en perfekt framtid. Han var mot dødsstraff og mente at et rettferdig opprør må holde seg innenfor grenser."
+    }
+  ],
+  "quote": {
+    "text": "Man må forestille seg Sisyfos lykkelig.",
+    "work": "Myten om Sisyfos (Le Mythe de Sisyphe, 1942)",
+    "source": "https://plato.stanford.edu/entries/camus/",
+    "translator": "egen oversettelse fra fransk"
+  },
+  "thinkAbout": "Tenk på noe du må gjøre om og om igjen, som å trene på det samme eller rydde rommet. Kan en slik oppgave bli din egen og gi deg glede, selv om den aldri blir ferdig?",
+  "influencedBy": [
+    "plotin",
+    "augustin",
+    "kierkegaard",
+    "nietzsche",
+    "sartre"
+  ],
+  "wikidata": "Q34670",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Albert_Camus"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Albert_Camus"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/camus/"
+    },
+    {
+      "label": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/albert-camus/"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}

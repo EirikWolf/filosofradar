@@ -1,0 +1,71 @@
+{
+  "id": "heidegger",
+  "name": "Martin Heidegger",
+  "nameOriginal": "Martin Heidegger",
+  "born": {
+    "year": 1889,
+    "approx": false
+  },
+  "died": {
+    "year": 1976,
+    "approx": false
+  },
+  "tradition": "european",
+  "schools": [
+    "fenomenologi",
+    "hermeneutikk",
+    "eksistensialisme"
+  ],
+  "themes": {
+    "ethics": 2,
+    "metaphysics": 5,
+    "knowledge": 3,
+    "politics": 2,
+    "logic": 3,
+    "mind": 4,
+    "meaning": 4,
+    "beauty": 4
+  },
+  "themeNotes": "Heidegger var mest opptatt av hva det vil si at noe er (metafysikk), og av mennesket som lever midt i en verden, kjenner angst og vet at det skal dø (sinn og mening). I den senere filosofien skrev han mye om kunst, dikt og språk.",
+  "keyIdeas": [
+    {
+      "title": "Væren-i-verden",
+      "text": "Vi er ikke først et jeg inne i hodet som så ser ut på verden. Vi er alltid allerede midt i den: hjemme, på skolen, sammen med andre og med ting vi bruker. Dette kalte Heidegger «væren-i-verden». Om mennesket brukte han det tyske ordet Dasein, som ordrett betyr å være der."
+    },
+    {
+      "title": "Verktøyet som går i stykker",
+      "text": "Når du bruker en hammer, tenker du ikke på hammeren, men på spikeren og det du bygger. Først når den går i stykker, legger du merke til den som en ting. Heidegger mente at vi oftest møter ting ved å bruke dem, ikke ved å studere dem. Filosofene hadde begynt i feil ende når de tok utgangspunkt i en tilskuer."
+    },
+    {
+      "title": "Å være-hen-imot-døden",
+      "text": "Alle vet at man dør en gang, men vi snakker gjerne om det som om det gjaldt alle andre. Heidegger mente at når vi tar inn over oss at vårt eget liv har en slutt, kan vi slutte å bare gjøre som «man» gjør. Da kan vi selv velge hva som er viktig. Det kalte han å leve egentlig."
+    }
+  ],
+  "quote": {
+    "text": "Vi nyter og morer oss slik man nyter; vi leser, ser og dømmer om litteratur og kunst slik man dømmer.",
+    "work": "Væren og tid (Sein und Zeit, 1927), § 27",
+    "source": "https://de.wikipedia.org/wiki/Sein_und_Zeit",
+    "translator": "egen oversettelse fra tysk"
+  },
+  "thinkAbout": "Tenk på noe du gjør fordi alle andre gjør det: en app, en klesstil, et uttrykk. Har du valgt det selv, eller gjør du bare som man gjør?",
+  "influencedBy": [
+    "aristoteles",
+    "augustin",
+    "kant",
+    "kierkegaard",
+    "nietzsche"
+  ],
+  "wikidata": "Q48301",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Martin_Heidegger"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/heidegger/"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}

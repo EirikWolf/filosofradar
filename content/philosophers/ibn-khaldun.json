@@ -1,0 +1,71 @@
+{
+  "id": "ibn-khaldun",
+  "name": "Ibn Khaldun",
+  "nameOriginal": "ابن خلدون",
+  "born": {
+    "year": 1332,
+    "approx": false
+  },
+  "died": {
+    "year": 1406,
+    "approx": false
+  },
+  "tradition": "islamic-jewish",
+  "schools": [
+    "historiefilosofi",
+    "malikittisk rettslære"
+  ],
+  "themes": {
+    "ethics": 3,
+    "metaphysics": 1,
+    "knowledge": 4,
+    "politics": 5,
+    "logic": 2,
+    "mind": 2,
+    "meaning": 3,
+    "beauty": 2
+  },
+  "themeNotes": "Ibn Khaldun ville forklare hvorfor riker vokser og faller, og hvordan samhold, skatter og rettferdighet henger sammen (samfunn og politikk). Han krevde også at historikere skulle prøve det de leste mot det man vet om hvordan samfunn virker (erkjennelse).",
+  "keyIdeas": [
+    {
+      "title": "Asabiyya – limet i en gruppe",
+      "text": "Ibn Khaldun kalte samholdet i en gruppe for asabiyya. Små, tøffe fellesskap, som nomadestammer i ørkenen, står sammen og kan erobre store riker. Men når de får makt og rikdom, svekkes samholdet. Etter omtrent tre generasjoner er det borte, og en ny gruppe med sterkere samhold tar over."
+    },
+    {
+      "title": "En ny vitenskap om samfunnet",
+      "text": "Mange historikere skrev av det andre hadde skrevet, uten å sjekke. Ibn Khaldun mente at man må forstå hvordan samfunn virker, hva folk lever av, hvordan byer vokser og riker faller, for å kunne avsløre usannsynlige historier. Han kalte dette en ny vitenskap, og han regnes i dag som en forløper for sosiologien."
+    },
+    {
+      "title": "Urett ødelegger samfunnet",
+      "text": "Når makthavere tar fra folk det de har arbeidet for, mister folk lysten til å arbeide. Da stopper handelen, folk flytter, og staten får mindre inn. Ibn Khaldun la merke til at et nytt rike får store inntekter av lave skatter, mens et gammelt rike får små inntekter av høye skatter."
+    }
+  ],
+  "quote": {
+    "text": "Å angripe mennesker ved å ta pengene deres er å ta fra dem viljen til å arbeide for å skaffe seg mer, for de ser at de til slutt ikke får beholde noe.",
+    "work": "Muqaddimah (Les Prolégomènes, fransk oversettelse ved William McGuckin de Slane, 1863, bind II, s. 106)",
+    "source": "https://fr.wikisource.org/wiki/Page:Ibn_Khaldoun_-_Prol%C3%A9gom%C3%A8nes,_Slane,_1863,_tome_II.djvu/114",
+    "translator": "egen oversettelse fra arabisk via fransk (William McGuckin de Slane)"
+  },
+  "thinkAbout": "Tenk på et lag, en klasse eller et band du kjenner. Blir samholdet sterkere eller svakere når alt går bra og livet blir lettvint?",
+  "influencedBy": [
+    "aristoteles",
+    "ibn-rushd"
+  ],
+  "wikidata": "Q9294",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Ibn_Khaldun"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Ibn_Khald%C5%ABn"
+    },
+    {
+      "label": "Wikipedia (nynorsk)",
+      "url": "https://nn.wikipedia.org/wiki/Ibn_Khaldun"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}
