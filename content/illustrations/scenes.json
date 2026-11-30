@@ -880,7 +880,8 @@
       "philosopherId": "heidegger",
       "experiment": "Hammeren som går i stykker",
       "prompt": "Close-up at a wooden workbench in a 1920s Black Forest carpentry workshop, warm window light. A young carpenter in a work apron holds up two pieces of a broken wooden hammer handle, one jagged splintered half in each hand, looking at them in puzzled surprise. The heavy iron hammer head lies alone on the bench among nails and wood shavings, detached from the handle. A half-built chair in the soft background.",
-      "seed": 3907
+      "seed": 5101,
+      "model": "qwen"
     },
     {
       "file": "heidegger-rhinen-og-kraftverket",
