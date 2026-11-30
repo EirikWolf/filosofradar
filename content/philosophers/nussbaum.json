@@ -1,0 +1,78 @@
+{
+  "id": "nussbaum",
+  "name": "Martha Nussbaum",
+  "nameOriginal": "Martha C. Nussbaum",
+  "born": {
+    "year": 1947,
+    "approx": false
+  },
+  "tradition": "americas",
+  "schools": [
+    "kapabilitetstilnærmingen",
+    "aristotelisme",
+    "liberalisme",
+    "feminisme"
+  ],
+  "themes": {
+    "ethics": 5,
+    "metaphysics": 1,
+    "knowledge": 3,
+    "politics": 5,
+    "logic": 1,
+    "mind": 4,
+    "meaning": 2,
+    "beauty": 4
+  },
+  "themeNotes": "Nussbaum spør hva et godt menneskeliv krever, og hva samfunnet skylder hver enkelt (etikk, politikk). Hun har skrevet mye om følelser (sinn) og mener at skjønnlitteratur og gresk tragedie kan lære oss ting om moral som vanlige filosofiske tekster ikke får fram (kunst, erkjennelse).",
+  "keyIdeas": [
+    {
+      "title": "Hva kan du faktisk gjøre og være?",
+      "text": "Et land kan bli rikere uten at folk flest får det bedre. Nussbaum og økonomen Amartya Sen mente at vi heller bør spørre hva hvert menneske faktisk er i stand til å gjøre og være. Nussbaum laget en liste over ti slike evner, blant annet helse, utdanning, å kunne leke og å ha innflytelse, og mente at alle stater skylder hver innbygger et minstenivå av dem."
+    },
+    {
+      "title": "Det gode livet er skjørt",
+      "text": "Kjærlighet, vennskap og det å bry seg om samfunnet gjør oss sårbare, for flaks og uhell kan ta fra oss det vi holder kjært. Platon ønsket seg en godhet som ingen ulykke kan røre. Nussbaum holdt med de greske tragediedikterne og Aristoteles: et godt menneskeliv kan ikke gjøres helt trygt, og sårbarheten er en del av det som gjør det verdifullt."
+    },
+    {
+      "title": "Følelser er vurderinger",
+      "text": "Nussbaum mener at følelser ikke bare er blinde stormer i kroppen. De sier noe om hva vi mener er viktig for livet vårt. Når du sørger, viser sorgen at du mente at den du mistet, betydde mye for deg. Derfor kan følelser være kloke eller ukloke, og vi kan tenke over dem og lære av dem."
+    }
+  ],
+  "quote": {
+    "text": "Borgere kan ikke forholde seg godt til den sammensatte verden rundt seg med faktakunnskap og logikk alene.",
+    "work": "Not for Profit: Why Democracy Needs the Humanities (2010)",
+    "source": "https://www.scu.edu/ic/media--publications/explore-journal/spring-2015-stories/citizens-and-leaders-the-public-role-of-the-humanities.html",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Hvis du skulle finne ut hvor godt folk i et land har det, hva ville du spurt dem om, i stedet for hvor mye penger de har?",
+  "influencedBy": [
+    "aristoteles",
+    "seneca",
+    "kant",
+    "mill",
+    "marx",
+    "tagore",
+    "rawls"
+  ],
+  "wikidata": "Q235470",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Martha_Nussbaum"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Martha_Nussbaum"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy (kapabilitetstilnærmingen)",
+      "url": "https://plato.stanford.edu/entries/capability-approach/"
+    },
+    {
+      "label": "Wikipedia (engelsk)",
+      "url": "https://en.wikipedia.org/wiki/Martha_Nussbaum"
+    }
+  ],
+  "gender": "kvinne",
+  "reviewed": false
+}

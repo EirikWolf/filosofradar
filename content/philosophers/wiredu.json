@@ -1,0 +1,75 @@
+{
+  "id": "wiredu",
+  "name": "Kwasi Wiredu",
+  "nameOriginal": "Kwasi Wiredu",
+  "born": {
+    "year": 1931,
+    "approx": false
+  },
+  "died": {
+    "year": 2022,
+    "approx": false
+  },
+  "tradition": "african",
+  "schools": [
+    "analytisk filosofi",
+    "konseptuell avkolonisering",
+    "universalisme i afrikansk filosofi"
+  ],
+  "themes": {
+    "ethics": 4,
+    "metaphysics": 3,
+    "knowledge": 4,
+    "politics": 4,
+    "logic": 5,
+    "mind": 4,
+    "meaning": 3,
+    "beauty": 0
+  },
+  "themeNotes": "Wiredu prøvde filosofiske begreper som sannhet, fakta og sinn mot sitt eget språk, akan (logikk og språk, erkjennelse, sinn). Han skrev også om hva en person er, om moral uten religion og om demokrati der man avgjør saker ved enighet (etikk, politikk).",
+  "keyIdeas": [
+    {
+      "title": "Konseptuell avkolonisering",
+      "text": "Mange afrikanske filosofer lærte faget på engelsk eller fransk og tok med seg begrepene uten å prøve dem. Wiredu ville at de skulle teste begreper som sannhet og sinn på sitt eget språk, for ham akan. Målet var ikke å kaste vestlig filosofi, men å godta bare det som tålte prøven, og å bruke det beste fra egen tradisjon."
+    },
+    {
+      "title": "Folketro er ikke filosofi",
+      "text": "Alle folk har folketro, også i Vesten. Wiredu mente det var urettferdig å sammenligne tradisjonell afrikansk tro med vestlig vitenskap. Folketro skal sammenlignes med folketro. Tradisjonelle ideer er verdt å studere, men de blir filosofi først når noen prøver dem med argumenter og forkaster det som ikke holder."
+    },
+    {
+      "title": "Demokrati ved enighet",
+      "text": "Hos ashantiene i Ghana ble saker i rådene tradisjonelt avgjort ved enighet, ikke ved avstemning, skrev Wiredu. Han mente at flertallsstyre gjør at noen grupper taper gang på gang. Derfor foreslo han et styre uten partier, der valgte representanter forhandler til alle kan godta beslutningen. Avstemning skulle bare brukes når man står helt fast."
+    }
+  ],
+  "quote": {
+    "text": "For alle parter var systemet innrettet på å ta del i makten, ikke å tilrane seg den, og filosofien bak var samarbeid, ikke konfrontasjon.",
+    "work": "Democracy and Consensus in African Traditional Politics: A Plea for a Non-party Polity (1995), avsnitt 17",
+    "source": "https://them.polylog.org/2/fwk-en.htm",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Tenk på en gang klassen eller familien din bestemte noe ved å stemme. Var de som tapte, med på beslutningen, eller ble de bare overkjørt? Hadde det vært bedre å snakke til alle kunne godta svaret?",
+  "influencedBy": [
+    "platon",
+    "hume",
+    "kant",
+    "russell",
+    "john-dewey"
+  ],
+  "wikidata": "Q570103",
+  "links": [
+    {
+      "label": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/wiredu/"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy (Akan-tenkning om personen)",
+      "url": "https://plato.stanford.edu/entries/akan-person/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kwasi_Wiredu"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": false
+}

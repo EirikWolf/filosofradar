@@ -1,0 +1,76 @@
+{
+  "id": "murdoch",
+  "name": "Iris Murdoch",
+  "nameOriginal": "Jean Iris Murdoch",
+  "born": {
+    "year": 1919,
+    "approx": false
+  },
+  "died": {
+    "year": 1999,
+    "approx": false
+  },
+  "tradition": "european",
+  "schools": [
+    "moralfilosofi",
+    "platonisme",
+    "moralsk realisme"
+  ],
+  "themes": {
+    "ethics": 5,
+    "metaphysics": 3,
+    "knowledge": 3,
+    "politics": 1,
+    "logic": 1,
+    "mind": 4,
+    "meaning": 3,
+    "beauty": 4
+  },
+  "themeNotes": "Kjernen hos Murdoch er etikk: hvordan vi blir bedre mennesker ved å lære å se andre slik de virkelig er. Derfor skrev hun mye om det indre livet og egoet (sinn), om kunst og natur som kan trekke oss ut av oss selv (kunst), og om det Gode som noe virkelig, i Platons ånd (metafysikk). Politikk var hun lite opptatt av i filosofien sin.",
+  "keyIdeas": [
+    {
+      "title": "Oppmerksomhet",
+      "text": "Mange filosofer mente at moral handler om de øyeblikkene vi tar et valg. Murdoch mente at moralen foregår hele tiden, også inni oss. Når vi velger, er det meste allerede avgjort av hvordan vi har lært å se verden. Det viktigste moralske arbeidet er derfor å se andre mennesker rettferdig og kjærlig. Det kalte hun oppmerksomhet, et ord hun lånte fra Simone Weil."
+    },
+    {
+      "title": "Det store egoet",
+      "text": "Murdoch mente at mennesker av natur er selvopptatte. Egoet vårt lager drømmebilder og fordommer som gjør det vanskelig å se at andre er like virkelige som oss selv. Å bli et bedre menneske handler mye om å komme seg ut av sitt eget hode. Skjønnhet i naturen og kunsten, og det å lære noe vanskelig, kan hjelpe oss med det."
+    },
+    {
+      "title": "Det Gode er som sola",
+      "text": "Murdoch kalte seg selv en slags platonist. Hun mente at det Gode er noe virkelig, ikke bare noe vi finner på eller bestemmer selv. Som sola i Platons hulelignelse er det Gode et lys som gjør at vi kan se tingene klart. Vi kan aldri gripe det helt, men vi kan alltid bli litt bedre til å se."
+    }
+  ],
+  "quote": {
+    "text": "Jeg har brukt ordet oppmerksomhet, som jeg låner fra Simone Weil, for å uttrykke ideen om et rettferdig og kjærlig blikk rettet mot en individuell virkelighet.",
+    "work": "«The Idea of Perfection» i The Sovereignty of Good (1970)",
+    "source": "https://plato.stanford.edu/entries/murdoch/",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Tenk på en person du ikke liker så godt. Hvor mye av bildet ditt av den personen er sant, og hvor mye kommer fra deg selv?",
+  "influencedBy": [
+    "platon",
+    "kant",
+    "kierkegaard",
+    "sartre",
+    "wittgenstein",
+    "anscombe"
+  ],
+  "wikidata": "Q217495",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Iris_Murdoch"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Iris_Murdoch"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/murdoch/"
+    }
+  ],
+  "gender": "kvinne",
+  "reviewed": false
+}

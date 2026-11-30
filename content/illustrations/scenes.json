@@ -900,6 +900,78 @@
       "philosopherId": "camus",
       "experiment": "Journalisten som ville rømme",
       "prompt": "Night at the closed stone gate of a whitewashed Algerian coastal town in the 1940s. A young journalist in a rumpled 1940s suit and hat stands by the gate with a small suitcase, hesitating, looking back over his shoulder. Behind him, through an archway, a lamplit makeshift infirmary where a doctor in a white coat and volunteers in simple 1940s clothes care for patients lying on cots. Torn, quiet, serious mood."
+    },
+    {
+      "file": "du-bois-visittkortet",
+      "philosopherId": "du-bois",
+      "experiment": "Visittkortet",
+      "prompt": "A small one-room wooden schoolhouse in the green hills of western Massachusetts in the 1870s, with simple wooden desks, a cast-iron stove and sunlight through tall windows. White schoolchildren in plain 1870s clothing, girls in long dresses and pinafores, boys in jackets and knee breeches, cheerfully swap small blank cards decorated with painted flowers. A small Black boy of about eight, neatly dressed, holds out his card to a tall girl who is new in the class; she turns her head away with one cold glance. Contrast between the merry swapping around them and the boy standing alone with his outstretched hand. Quiet, poignant mood."
+    },
+    {
+      "file": "du-bois-fra-dor-til-dor",
+      "philosopherId": "du-bois",
+      "experiment": "Fra dør til dør",
+      "prompt": "A narrow cobblestone street of brick row houses in Philadelphia in 1896, with gas lamps, a horse-drawn cart and a small brick church at the corner. A young Black scholar of about 28 with a neat goatee and moustache, in a dark three-piece suit and bowler hat, stands at an open front door with a small notebook, listening respectfully to a Black working family: a mother in a long dress and apron, a father in shirt sleeves and braces, two children peeking out behind them. Contrast between the cramped, worn street and the dignity and openness of the family. Warm late-afternoon light, calm and attentive mood."
+    },
+    {
+      "file": "nkrumah-fri-pa-papiret",
+      "philosopherId": "nkrumah",
+      "experiment": "Fri på papiret",
+      "prompt": "A coastal town in Ghana in March 1957, on the day of independence. In the foreground, a joyful crowd in colourful kente cloth and simple 1950s clothes waves new red, gold and green flags with a black star. Behind them, at the harbour, dock workers carry heavy jute sacks of cocoa beans up a gangplank onto a large foreign steam cargo ship, while European company men in pale tropical suits watch from the quay. Strong contrast between the celebrating crowd and the wealth still flowing out to sea. Hopeful but uneasy mood."
+    },
+    {
+      "file": "nkrumah-alene-eller-sammen",
+      "philosopherId": "nkrumah",
+      "experiment": "Alene eller sammen",
+      "prompt": "The sunlit veranda of a 1960s school building in Ghana with wooden shutters and a tin roof. A stern headmaster in a white short-sleeved shirt sits at a wooden desk. On one side, a single small pupil in a school uniform stands alone before him, looking down. On the other side, the whole class of boys and girls in khaki and blue uniforms walks across the dusty courtyard towards the veranda together, side by side, heads high. Strong contrast between the lonely pupil and the united class. Hopeful, determined mood."
+    },
+    {
+      "file": "murdoch-svigermoren-og-svigerdatteren",
+      "philosopherId": "murdoch",
+      "experiment": "Svigermoren og svigerdatteren",
+      "prompt": "A quiet English drawing room in the 1950s, late afternoon light. An older woman in a tweed suit and pearls sits alone in a wing chair by the window, holding a small framed photograph of a young, cheerful woman. Her face is turning from stiff disapproval toward gentle warmth as she studies it closely. A teacup and a few letters on a side table, dark wood panelling behind her. Still, introspective mood of an inner change no one else can see."
+    },
+    {
+      "file": "murdoch-tarnfalken-i-vinduet",
+      "philosopherId": "murdoch",
+      "experiment": "Tårnfalken i vinduet",
+      "prompt": "A woman in simple 1960s clothes stands at an open sash window of an old Oxford stone house, arms crossed and shoulders hunched as if brooding. Outside, above green meadows and treetops, a kestrel hovers motionless in the bright sky, wings spread and tail fanned. Her face has just lifted toward the bird in sudden wonder, the gloom falling away. Strong contrast between the dim room behind her and the luminous open sky."
+    },
+    {
+      "file": "rawls-kaka-bak-sloret",
+      "philosopherId": "rawls",
+      "experiment": "Kaka bak sløret",
+      "prompt": "A whole, uncut round birthday cake with candles stands on a wooden kitchen table in a 1970s American home. A teenage girl holds a cake knife above it, hesitating thoughtfully. Five empty plates are lined up on the far side of the table, and a thin, translucent silk veil hangs between her and the plates, so she cannot see which plate will be hers. Four friends wait patiently behind the plates. Warm lamplight, calm and thoughtful mood."
+    },
+    {
+      "file": "rawls-elevradet-og-livssynene",
+      "philosopherId": "rawls",
+      "experiment": "Elevrådet og livssynene",
+      "prompt": "A student council meeting in a bright Scandinavian school classroom. Seven teenagers of different backgrounds sit around one round wooden table: a girl wearing a hijab, a boy with a small silver cross necklace, a Sikh boy in a turban, and others in casual sweaters. They all raise their hands together in a calm vote over a single blank sheet of paper in the middle of the table. Respectful, hopeful mood, soft daylight from tall windows."
+    },
+    {
+      "file": "wiredu-flertall-eller-enighet",
+      "philosopherId": "wiredu",
+      "experiment": "Flertall eller enighet",
+      "prompt": "A council of Ashanti elders in a nineteenth-century Akan town in West Africa, seated in a wide circle on carved wooden stools in the shade of a huge old tree. The chief sits among them, wrapped in kente cloth. One elder stands and speaks calmly with an open hand, while the others listen closely and nod. Nobody raises a hand to vote; the mood is patient discussion and growing agreement. Mud-walled houses with thatched roofs and red earth in the background, late afternoon light."
+    },
+    {
+      "file": "wiredu-ordet-som-mangler",
+      "philosopherId": "wiredu",
+      "experiment": "Ordet som mangler",
+      "prompt": "A Ghanaian philosopher in his forties, wearing a short-sleeved shirt, sits in a simple university study in Ghana in the 1970s, with white walls, wooden louvered windows and shelves of thick European philosophy books. Across the table sits an elderly Akan man wrapped in a traditional patterned cloth, explaining something with a thoughtful gesture. The philosopher listens intently, pen resting above an open notebook, caught between the books behind him and the spoken words in front of him. Warm evening light."
+    },
+    {
+      "file": "nussbaum-to-jenter-i-samme-by",
+      "philosopherId": "nussbaum",
+      "experiment": "To jenter i samme by",
+      "prompt": "Early morning in a dusty present-day town with new concrete buildings and construction cranes on the horizon, signs of a growing economy. In the foreground, two girls of the same age, about twelve. One walks in a school uniform with a backpack toward a bright schoolyard where children play. The other stands in a plain dress by a doorway, carrying a heavy water jug and a broom, quietly watching the school. Warm light falls on the schoolyard, the doorway lies in shadow. Calm, dignified, thoughtful mood."
+    },
+    {
+      "file": "nussbaum-skolen-som-bare-ville-lonne-seg",
+      "philosopherId": "nussbaum",
+      "experiment": "Skolen som bare ville lønne seg",
+      "prompt": "A modern school corridor seen from inside, with two classrooms side by side behind open doors. On the left, a dim, grey room where teenagers sit in straight rows bent silently over identical worksheets under a large wall clock. On the right, a warm, lamplit room where teenagers sit in a circle around a teacher, arguing with lively gestures, next to a small stage with old theatre costumes, a globe and shelves full of books. Strong contrast between cold grey and warm gold light."
     }
   ]
 }

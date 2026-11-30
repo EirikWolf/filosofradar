@@ -42,8 +42,8 @@ describe('getEndYear', () => {
 describe('nålevende filosofer i innholdet', () => {
   const living = philosophers.filter(isLiving).map((p) => p.id).sort();
 
-  it('er nøyaktig de tre uten dødsår og uten floruit', () => {
-    expect(living).toEqual(['achille-mbembe', 'angela-davis', 'judith-butler']);
+  it('er nøyaktig de fire uten dødsår og uten floruit', () => {
+    expect(living).toEqual(['achille-mbembe', 'angela-davis', 'judith-butler', 'nussbaum']);
   });
 
   it('Angela Davis lever fortsatt på tidslinjen og levde samtidig med Judith Butler i dag', () => {

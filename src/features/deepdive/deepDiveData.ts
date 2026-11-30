@@ -2201,6 +2201,280 @@ export const PHILOSOPHER_DEEP_DIVES: Record<string, PhilosopherDeepDive> = {
     receptionAndCritique: "Camus er en av Frankrikes mest leste forfattere, og han regnes ofte med blant eksistensialistene, selv om han avviste den merkelappen og heller kalte seg forfatter enn filosof. Etter en skarp kritikk av Opprøreren i Sartres tidsskrift Les Temps modernes brøt de to vennene i 1952, og kritikere har ment at Camus i boka bare så volden hos kommunistene og overså kolonialismen. Filosofer har også innvendt at han ofte påstår mer enn han argumenterer for. Postkoloniale kritikere som Edward Said har pekt på at de arabiske personene i romanene hans nesten aldri får navn eller stemme, og den algeriske forfatteren Kamel Daoud har skrevet historien i Den fremmede på nytt fra offerets side."
   },
 
+  'du-bois': {
+    philosopherId: "du-bois",
+    historicalContext: "William Edward Burghardt Du Bois ble født i 1868 i Great Barrington i Massachusetts, en liten by i nord der de fleste innbyggerne var hvite. Da han studerte ved Fisk University i Tennessee, møtte han for første gang raseskillelovene i sørstatene, Jim Crow-lovene, og en tid da svarte ble nektet å stemme og lynsjingene ble stadig flere. Han studerte filosofi med William James ved Harvard og samfunnsfag i Berlin, og i 1895 ble han den første svarte som tok doktorgrad ved Harvard. Som professor i Atlanta undersøkte han hvordan svarte amerikanere levde, og i 1909 var han med på å grunnlegge borgerrettsorganisasjonen NAACP, der han redigerte tidsskriftet The Crisis i over 20 år. Han var en av lederne for den panafrikanske bevegelsen, som ville styrke båndene mellom mennesker med afrikansk bakgrunn og krevde slutt på kolonistyret i Afrika, og ble etter hvert marxist og sympatiserte med Sovjetunionen. I 1961 flyttet han til Ghana etter invitasjon fra president Kwame Nkrumah, og han døde i hovedstaden Accra i 1963, 95 år gammel.",
+    majorWorks: [
+      {
+        title: "The Philadelphia Negro (Svarte i Philadelphia)",
+        year: 1899,
+        description: "Den første sosiologiske undersøkelsen av et svart lokalsamfunn i USA. Du Bois kartla alle hjemmene, kirkene og bedriftene til de svarte i en bydel i Philadelphia, og brukte statistikk til å vise at problemene der hadde sosiale og historiske årsaker, ikke biologiske."
+      },
+      {
+        title: "The Souls of Black Folk (Svarte menneskers sjeler)",
+        year: 1903,
+        description: "Fjorten essays om hva det betydde å være svart i USA rundt år 1900. Her beskriver Du Bois sløret og den doble bevisstheten, kritiserer Booker T. Washington for å godta raseskillet, og skriver om de gamle slavesangene. Hvert kapittel begynner med et dikt og noen takter fra en slavesang."
+      },
+      {
+        title: "Black Reconstruction in America (Svart gjenoppbygging i Amerika)",
+        year: 1935,
+        description: "Om årene etter borgerkrigen, da slaveriet var avskaffet. Hvite historikere hadde gitt de frigitte slavene skylden for at perioden gikk galt. Du Bois viste at svarte amerikanere spilte en hovedrolle, blant annet i å bygge opp offentlige skoler i sørstatene. Boka ble lenge oversett, men ble fra 1960-tallet et grunnleggende verk."
+      },
+      {
+        title: "Dusk of Dawn (Daggryets skumring)",
+        year: 1940,
+        description: "Den andre av tre selvbiografier, med undertittelen Et essay mot en selvbiografi om et rasebegrep. Boka er dels livshistorie, dels historie og dels sosiologi. Tittelen uttrykker håpet om at svarte amerikanere var på vei ut av rasismens mørke."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Visittkortet",
+        icon: "🃏",
+        image: "/images/hooks/du-bois-visittkortet.webp",
+        description: "Du Bois forteller i The Souls of Black Folk om da han var en liten gutt på en skole av tre i åsene i New England. Barna fant på å kjøpe fine visittkort og bytte med hverandre, og alle hadde det gøy. Så nektet en høy jente som var ny i klassen, å ta imot kortet hans, bare med et blikk. Plutselig forsto han at han var annerledes i de andres øyne, og at han var stengt ute fra verdenen deres, som bak et stort slør. Har du opplevd at et blikk eller en liten handling fikk deg til å føle deg utenfor?",
+        takeaway: "Du Bois brukte minnet til å forklare det han kalte dobbel bevissthet: å se seg selv gjennom andres forakt. Som gutt svarte han med å slå de andre på prøver og i løp. Men han så at mange andre svarte gutter ble bitre eller underdanige. Rasisme handler ikke bare om lover og vold, mente han, men også om hva den gjør med selvbildet til dem som rammes."
+      },
+      {
+        title: "Fra dør til dør",
+        icon: "🚪",
+        image: "/images/hooks/du-bois-fra-dor-til-dor.webp",
+        description: "Tenk deg at alle i byen sier at nabolaget ditt er fattig og farlig, og at det er folkene der sin egen skyld. Hvordan kan du finne ut om det stemmer? I 1896 flyttet Du Bois og kona inn i Sjuende bydel i Philadelphia, der mange svarte bodde. Han gikk fra dør til dør og spurte om arbeid, helse, skolegang og familie, og han tegnet kart over alle hjemmene, kirkene og bedriftene til de svarte i bydelen.",
+        takeaway: "Undersøkelsen viste en bydel med både fattige og velstående, med egne kirker og bedrifter. Der det var fattigdom og kriminalitet, fant Du Bois forklaringer: Svarte ble holdt utenfor de gode jobbene, betalte for mye for dårlige boliger og bar med seg ettervirkningene av slaveriet. Senere mente han at fakta ikke var nok alene, for folk måtte også få lyst til å handle etter sannheten."
+      }
+    ],
+    receptionAndCritique: "Du Bois regnes som en pioner i amerikansk sosiologi, og ifølge Stanford Encyclopedia of Philosophy var det i stor grad gjennom ham at filosofer begynte å se rase som et viktig filosofisk tema. Begrepet dobbel bevissthet er fortsatt det mest diskuterte i forskningen om ham, og Black Reconstruction ble fra 1960-tallet grunnlaget for en ny måte å skrive svart amerikansk historie på. Flere forskere har kritisert ham for å mene at en liten, utdannet elite skulle lede de svarte, og feministiske forskere har påpekt at han sjelden så svarte kvinner som tenkere og ledere, selv om han også kjempet for kvinners likestilling. Han er også kritisert for at han senere i livet roste Sovjetunionen og skrev et hyllende minneord om Stalin, selv om han tidligere hadde kalt Stalin en tyrann."
+  },
+
+  nkrumah: {
+    philosopherId: "nkrumah",
+    historicalContext: "Kwame Nkrumah ble født i 1909 i landsbyen Nkroful i den britiske kolonien Gullkysten, dagens Ghana, og utdannet seg først til lærer. I 1935 reiste han til USA, der han i ti år studerte økonomi, teologi og filosofi ved Lincoln University og University of Pennsylvania. I 1945 var han med på å organisere den femte panafrikanske kongressen i Manchester, der også W.E.B. Du Bois deltok. Hjemme i Gullkysten grunnla han partiet Convention People's Party i 1949. Etter en generalstreik i 1950 ble han fengslet av britene, men partiet vant valget i 1951 mens han satt inne, og han ble løslatt for å lede regjeringen. I 1957 ble Ghana den første britiske kolonien i Afrika sør for Sahara som ble selvstendig, med Nkrumah som statsminister og fra 1960 som president.",
+    majorWorks: [
+      {
+        title: "Ghanas første statsminister (Ghana: The Autobiography of Kwame Nkrumah)",
+        year: 1957,
+        description: "Selvbiografien om oppveksten i Gullkysten, studieårene i USA og England og kampen for selvstendighet. Den kom ut samme år som Ghana ble selvstendig, og ble oversatt til norsk året etter. Det kom senere fram at sekretæren hans, Erica Powell, skrev store deler av den.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2007042001061",
+        urlLabel: "Les på norsk hos Nasjonalbiblioteket (nb.no)"
+      },
+      {
+        title: "Africa Must Unite",
+        year: 1963,
+        description: "Argumentet for et forent Afrika: De nye statene måtte samle seg under en felles afrikansk regjering for ikke å bli svake og avhengige av de gamle kolonimaktene. Boka kom ut samme år som Organisasjonen for afrikansk enhet (OAU) ble grunnlagt."
+      },
+      {
+        title: "Consciencism",
+        year: 1964,
+        description: "Det filosofiske hovedverket, med undertittelen Philosophy and Ideology for De-Colonisation. Nkrumah ville forene afrikanske tradisjoner med sosialismen og vise at et fritt Afrika verken trengte å kopiere Europa eller vende tilbake til fortiden. Boka kom i en endret utgave i 1970, og noen forskere mener at filosofen William Abraham skrev mye av den."
+      },
+      {
+        title: "Neo-Colonialism: The Last Stage of Imperialism",
+        year: 1965,
+        description: "Boka om hvordan land som er selvstendige på papiret, kan styres utenfra gjennom lån, banker, handel og utenlandske selskaper som eier gruvene. Den gjorde ordet nykolonialisme kjent."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Fri på papiret",
+        icon: "🏳️",
+        image: "/images/hooks/nkrumah-fri-pa-papiret.webp",
+        description: "Et nytt land feirer selvstendigheten med eget flagg, egen nasjonalsang og egen president. Men gruvene eies fortsatt av utenlandske selskaper, prisen på kakaoen landet selger, bestemmes langt unna, og lånene fra utlandet kommer med krav om hvordan landet skal styres. Er landet fritt?",
+        takeaway: "Nkrumah kalte dette nykolonialisme: Et land kan være selvstendig i teorien, men styrt utenfra gjennom økonomien. For ham var politisk selvstendighet bare første skritt. Uten økonomisk selvstendighet var friheten ikke ekte."
+      },
+      {
+        title: "Alene eller sammen",
+        icon: "🤝",
+        image: "/images/hooks/nkrumah-alene-eller-sammen.webp",
+        description: "Elevene i en klasse er misfornøyde fordi skolen har tatt bort friminuttet etter lunsj. Én etter én går de til rektor og klager, og én etter én får de nei. Uka etter møter hele klassen opp sammen med et felles forslag. Hvem tror du rektor lytter mest til?",
+        takeaway: "Nkrumah mente at de nye afrikanske statene var som elevene som gikk alene: Hver for seg var de små og lette å presse for stormaktene. Derfor ville han ha et forent Afrika med felles regjering. De fleste andre afrikanske lederne ville heller samarbeide løsere og beholde sine egne stater, og Organisasjonen for afrikansk enhet ble mindre samlet enn han hadde håpet."
+      }
+    ],
+    receptionAndCritique: "Nkrumah regnes som en av de fremste lederne i Afrikas kamp mot kolonistyret, og både begrepet nykolonialisme og tanken om et forent Afrika lever videre i politikk og filosofi; i Ghana er fødselsdagen hans i dag en minnedag. Som leder ble han samtidig stadig mer autoritær: Fra 1958 kunne regjeringen holde motstandere fengslet i opptil fem år uten rettssak, og hans gamle rival J.B. Danquah døde i slik forvaring i 1965. I 1964 ble Ghana en ettpartistat med Nkrumah som president på livstid, etter en folkeavstemning som observatører mente var forfalsket, og i 1966 ble han styrtet ved et militærkupp mens han var i Kina; påstander om at CIA hjalp kuppmakerne, er aldri blitt bekreftet. Kritikere som Henry Bretton har dessuten ment at nkrumaismen var et løst sammensurium av lånte idéer som mest tjente personkulten rundt ham."
+  },
+
+  murdoch: {
+    philosopherId: "murdoch",
+    historicalContext: "Iris Murdoch ble født i Dublin i 1919, men familien flyttet til London da hun var helt liten. Fra 1938 studerte hun klassiske fag og filosofi ved Oxford, samtidig med Elizabeth Anscombe, Philippa Foot og Mary Midgley, i en tid da mange mannlige studenter var borte i krigen. Etter krigen arbeidet hun for FNs hjelpeorganisasjon UNRRA blant flyktninger i Belgia og Østerrike, og i Brussel hørte hun Jean-Paul Sartre forelese og møtte ham. Fra 1948 til 1963 underviste hun i filosofi ved St Anne's College i Oxford, og fra 1954 ga hun ut 26 romaner ved siden av filosofien. I 1978 fikk hun Bookerprisen for romanen The Sea, the Sea. De siste årene av livet hadde hun Alzheimers sykdom, og hun døde i Oxford i 1999.",
+    majorWorks: [
+      {
+        title: "Sartre: Romantic Rationalist",
+        year: 1953,
+        description: "Murdochs første bok, og den første boka om Sartre som kom ut på engelsk. Hun var fascinert av eksistensialismen, men kom senere til å avvise tanken om at moralen bygger på den frie viljens valg."
+      },
+      {
+        title: "The Sovereignty of Good (Det godes suverenitet)",
+        year: 1970,
+        description: "Tre essays som først var holdt som forelesninger, og Murdochs mest kjente filosofiske bok. Her finner vi eksempelet med svigermoren M og svigerdatteren D, tanken om oppmerksomhet og Platons bilde av det Gode som en sol. Boka kom på norsk i 2021, oversatt av Kjetil Røed.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_pliktmonografi_000001106",
+        urlLabel: "Se boka hos Nasjonalbiblioteket (leses bare på biblioteket)"
+      },
+      {
+        title: "The Sea, the Sea",
+        year: 1978,
+        description: "Romanen som fikk Bookerprisen. En pensjonert teaterregissør blir overveldet av sjalusi når han etter mange år møter igjen en kvinne han en gang elsket. Som i flere av Murdochs romaner handler den om hvordan egoet og fantasien hindrer oss i å se andre slik de er."
+      },
+      {
+        title: "Metaphysics as a Guide to Morals",
+        year: 1992,
+        description: "Den eneste boka der Murdoch arbeider ut sitt eget filosofiske syn i sammenheng. Inspirert av Platon argumenterer hun for at moralen formes når vi vender oss mot det Gode og tjener det uten å vente noen belønning."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Svigermoren og svigerdatteren",
+        icon: "👁️",
+        image: "/images/hooks/murdoch-svigermoren-og-svigerdatteren.webp",
+        description: "En mor, M, synes at svigerdatteren D er frekk, uhøflig og barnslig, og hun mener at sønnen har giftet seg under sin stand. Men M lar seg aldri merke med noe og er alltid høflig mot D. Murdoch tenker seg at D flytter langt bort, så de aldri møtes igjen. Likevel begynner M å lure: Er hun kanskje sjalu og snobbete? Hun prøver å se D på nytt, og etter hvert ser hun en ung kvinne som er frisk, spontan og full av liv. Har M gjort noe moralsk, selv om ingen kunne se det?",
+        takeaway: "Murdoch mente ja. M har gjort et indre arbeid: hun har prøvd å se D slik D virkelig er, og ikke gjennom sin egen sjalusi. Moralen skjer altså ikke bare i det vi gjør og velger, men hele tiden, i hvordan vi ser andre. Dette rettferdige og kjærlige blikket kalte Murdoch oppmerksomhet."
+      },
+      {
+        title: "Tårnfalken i vinduet",
+        icon: "🦅",
+        image: "/images/hooks/murdoch-tarnfalken-i-vinduet.webp",
+        description: "Du sitter ved vinduet, urolig og bitter fordi noe har gått ut over stoltheten din. Du kverner på det om og om igjen og legger ikke merke til noe rundt deg. Plutselig får du øye på en tårnfalk som står stille i lufta og speider. Murdoch beskrev selv et slikt øyeblikk i The Sovereignty of Good. Hva skjer med de sure tankene dine?",
+        takeaway: "Murdoch skrev at det grublende jeget forsvinner, og at det bare er fuglen igjen. Når hun tenker på problemet igjen, virker det mindre viktig. Hun brukte det engelske ordet unselfing om dette: å bli løst fra seg selv. Skjønnhet i naturen og kunsten, og det å lære noe vanskelig, som et fremmed språk, kan trekke oss ut av selvopptattheten og lære oss å se det som er utenfor oss."
+      }
+    ],
+    receptionAndCritique: "The Sovereignty of Good regnes som Murdochs viktigste filosofiske bok, og filosofen Mary Midgley mente den var en av de få moderne filosofibøkene som folk utenfor faget har virkelig nytte av. Fra slutten av 1970-tallet bygde filosofer som John McDowell, Charles Taylor, Cora Diamond og Martha Nussbaum videre på tankene hennes, og ideen om oppmerksomhet ble viktig for omsorgsetikken. Kritikere har ment at hun skriver mer i bilder enn i klare argumenter, og at tolkningen hennes av Platon kan diskuteres. Nussbaum og andre har også påpekt at hun nesten ikke var opptatt av hvordan samfunn og politikk former måten vi ser andre mennesker på."
+  },
+
+  rawls: {
+    philosopherId: "rawls",
+    historicalContext: "Rawls ble født i Baltimore i USA i 1921. Som barn mistet han to yngre brødre, som ble smittet av sykdommer han selv hadde, først difteri og så lungebetennelse. Under andre verdenskrig var han infanterisoldat i Stillehavet, og det var under krigen at han mistet sin kristne tro; etter krigen så han ødeleggelsene etter atombomben i Hiroshima. Han tok doktorgraden ved Princeton i 1950, studerte et år i Oxford og var professor ved Harvard fra 1962 i mer enn 30 år. På 1960-tallet protesterte han mot måten unge menn ble innkalt til Vietnamkrigen på, fordi den rammet svarte og fattige amerikanere hardest. Han stammet, ga nesten aldri intervjuer og holdt seg unna offentligheten, men regnes likevel som en av de viktigste filosofene i nyere tid.",
+    majorWorks: [
+      {
+        title: "A Theory of Justice",
+        year: 1971,
+        description: "Hovedverket, på rundt 600 sider. Rawls bruker tankeeksperimentet om den opprinnelige posisjonen og uvitenhetens slør til å begrunne to prinsipper for et rettferdig samfunn, som et alternativ til utilitarismen. Boka er oversatt til 27 språk."
+      },
+      {
+        title: "Political Liberalism",
+        year: 1993,
+        description: "Om hvordan borgere som er dypt uenige om religion og livssyn, likevel kan slutte opp om de samme politiske grunnreglene. Her utvikler Rawls idéene om overlappende konsensus og offentlig fornuft."
+      },
+      {
+        title: "The Law of Peoples",
+        year: 1999,
+        description: "Rawls bruker tankene sine om rettferdighet på forholdet mellom folk og stater: menneskerettigheter, regler for krig, og en plikt til å hjelpe samfunn som lever under vanskelige forhold. Kom på norsk som Folkenes lov i 2006.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011092708099",
+        urlLabel: "Se boka hos Nasjonalbiblioteket (leses bare på biblioteket)"
+      },
+      {
+        title: "Justice as Fairness: A Restatement",
+        year: 2001,
+        description: "En kortere og omarbeidet framstilling av hele teorien, bygd på forelesninger ved Harvard, der Rawls også svarer på kritikk. Kom på norsk som Rettferdighet som rimelighet i 2003.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2009021600043",
+        urlLabel: "Les på norsk hos Nasjonalbiblioteket (nb.no)"
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Kaka bak sløret",
+        icon: "🎂",
+        image: "/images/hooks/rawls-kaka-bak-sloret.webp",
+        description: "Fem venner skal dele en bursdagskake. Den som skjærer, må ta det stykket som blir igjen til slutt. Hvordan vil hun skjære? Rawls brukte selv kakedeling som eksempel på en rettferdig framgangsmåte. Tenk deg nå at hele samfunnet er kaka: Du skal bestemme reglene for skole, helse og lønn, men du vet ikke om du blir født rik eller fattig, frisk eller syk.",
+        takeaway: "Når du ikke vet hvilket stykke du får, lønner det seg å skjære rettferdig. Det er tanken bak uvitenhetens slør. Rawls mente at regler som velges uten at noen vet hvor de selv havner, er rettferdige, og at vi da ville sørge for at også den som får minst, får et godt liv."
+      },
+      {
+        title: "Elevrådet og livssynene",
+        icon: "🗳️",
+        image: "/images/hooks/rawls-elevradet-og-livssynene.webp",
+        description: "Elevrådet skal vedta regler for skolens felles arrangementer. Elevene er kristne, muslimer, ikke-troende og mye annet. En av dem sier: «Vi må gjøre det slik, fordi min religion sier det.» En annen sier: «Vi må gjøre det slik, fordi da kan alle være med.» Hvilken grunn kan de andre godta?",
+        takeaway: "Rawls mente at når vi bestemmer over hverandre, som når vi stemmer eller vedtar lover, bør vi gi grunner som også de som tror noe annet, kan godta. Han kalte det offentlig fornuft. Det betyr ikke at troen må holdes utenfor all samtale, men at grunnreglene skal kunne støttes av alle rimelige borgere, hver av sine egne grunner."
+      }
+    ],
+    receptionAndCritique: "A Theory of Justice regnes som boka som ga politisk filosofi nytt liv, og under studentprotestene på Den himmelske freds plass i 1989 holdt demonstranter den fram mot myndighetene. Robert Nozick svarte i 1974 med et libertariansk forsvar for en minimal stat og gikk særlig mot forskjellsprinsippet, fordi han mente at omfordeling krenker folks rett til det de har skaffet seg på rettferdig vis. Kommunitarister som Michael Sandel og Charles Taylor mente at mennesket bak sløret er løsrevet fra fellesskapene som faktisk former hvem vi er. Amartya Sen og Martha Nussbaum har kritisert ham for å måle rettferdighet i goder som inntekt og rettigheter i stedet for i hva folk faktisk er i stand til å gjøre og være, og Nussbaum mener teorien ikke tar godt nok hensyn til mennesker med funksjonsnedsettelser."
+  },
+
+  wiredu: {
+    philosopherId: "wiredu",
+    historicalContext: "Kwasi Wiredu ble født i 1931 i Kumasi, hovedstaden i Ashanti-området i den britiske kolonien Gullkysten, som i dag er Ghana. Som skolegutt fant han filosofien gjennom bøker om logikk og gjennom Platons dialoger om Sokrates, og fra 1952 studerte han filosofi ved University of Ghana. Han tok videre studier ved Oxford, der han skrev avhandlingen Knowledge, Truth and Reason med filosofen Gilbert Ryle som veileder. Etter et år som lærer i England vendte han hjem og underviste ved University of Ghana i 23 år, der han ble professor og leder for faget. Etter at afrikanske land ble selvstendige, ble avkolonisering et stort spørsmål i mange fag, også i filosofien. Fra 1987 var Wiredu professor ved University of South Florida i USA, og han døde i 2022, 90 år gammel.",
+    majorWorks: [
+      {
+        title: "How Not to Compare African Traditional Thought with Western Thought",
+        year: 1976,
+        description: "Kjent essay der Wiredu sier at vestlige forskere har sammenlignet afrikansk folketro med vestlig vitenskap. Han mener folketro må sammenlignes med folketro, siden også Vesten har tro på ånder, og at afrikansk filosofi må finnes i det afrikanske filosofer skriver i dag."
+      },
+      {
+        title: "Philosophy and an African Culture",
+        year: 1980,
+        description: "Den første store boka hans, med essays om sannhet, ideologi, marxisme og forholdet mellom tradisjon og modernisering. Boka vant Ghanas nasjonale bokpris i 1982."
+      },
+      {
+        title: "Democracy and Consensus in African Traditional Politics",
+        year: 1995,
+        description: "Essayet om hvordan ashantiene avgjorde saker ved enighet i stedet for ved avstemning, og forslaget om et styre uten partier for moderne afrikanske stater.",
+        url: "https://them.polylog.org/2/fwk-en.htm",
+        urlLabel: "Les essayet på engelsk hos polylog"
+      },
+      {
+        title: "Cultural Universals and Particulars: An African Perspective",
+        year: 1996,
+        description: "Essays om hva som er felles for alle kulturer, og hva som er særegent. Her beskriver han programmet sitt for konseptuell avkolonisering: å prøve lånte begreper kritisk og bruke ressursene i egne språk."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Flertall eller enighet",
+        icon: "🗳️",
+        image: "/images/hooks/wiredu-flertall-eller-enighet.webp",
+        description: "Klassen skal velge mål for klasseturen. 16 elever vil til en fornøyelsespark, 14 vil på fjelltur. Dere kan stemme, og da har 14 elever tapt og må bare finne seg i det. Eller dere kan snakke sammen til dere finner en løsning alle kan godta, selv om det tar lengre tid. Hva er mest rettferdig?",
+        takeaway: "Wiredu beskrev hvordan rådene hos ashantiene i Ghana tradisjonelt søkte enighet i stedet for å stemme. Han mente at flertallet bør overtale mindretallet, ikke overkjøre det, og at ingen gruppe bør bli de som alltid taper. Han innrømmet at enighet ikke alltid er mulig, og da kunne en avstemning løse saken, men bare som unntak."
+      },
+      {
+        title: "Ordet som mangler",
+        icon: "🗣️",
+        image: "/images/hooks/wiredu-ordet-som-mangler.webp",
+        description: "Du skal oversette en engelsk filosofitekst om the mind til norsk. Er det sinnet, forstanden, bevisstheten eller sjelen? Ordene betyr ikke det samme, og valget endrer hva teksten handler om. Kanskje er noen av de store spørsmålene i teksten bare så vanskelige fordi de er stilt på engelsk?",
+        takeaway: "Wiredu prøvde slike begreper på akan, morsmålet sitt. Han skrev at akan ikke har ett ord for sannhet og ikke noe ord for fakta, og han mente at Descartes' problem om forholdet mellom sinn og kropp knapt kan oppstå i akan-tenkningen. Dette kalte han konseptuell avkolonisering: å prøve lånte begreper mot sitt eget språk før man godtar dem."
+      }
+    ],
+    receptionAndCritique: "Wiredu blir ofte kalt den største afrikanske filosofen i sin generasjon, og mange afrikanske filosofer har brukt metoden hans på sine egne språk. Sammen med blant andre Paulin Hountondji og Henry Odera Oruka regnes han til den universalistiske retningen, som ville skille faglig filosofi fra etnofilosofi, altså beskrivelser av et folks felles tro. Kritikere har ment at han var for hard mot tradisjonen, for eksempel da han kalte tradisjonell medisin svak, og at sammenligningene mellom akan og engelsk ikke alltid viser noe som gjelder for alle språk. Noen har også ment at synet hans på personen gir fellesskapet for stor makt over den enkelte, men Wiredu åpnet selv for at enkeltmennesker kan kritisere fellesskapets verdier."
+  },
+
+  nussbaum: {
+    philosopherId: "nussbaum",
+    historicalContext: "Martha Nussbaum ble født i New York i 1947. Hun studerte teater og klassiske språk ved New York University og tok doktorgraden ved Harvard i 1975, med en avhandling om Aristoteles. Hun underviste ved Harvard og Brown, og siden 1995 har hun vært professor i både rettsvitenskap og filosofi ved University of Chicago. På 1980-tallet begynte hun å samarbeide med den indiske økonomen Amartya Sen om utvikling og etikk, og sammen utviklet de kapabilitetstilnærmingen. Hun har skrevet mer enn to dusin bøker, både om antikkens filosofi og om dagens politiske spørsmål. I 2016 fikk hun Kyotoprisen, og i 2021 fikk hun den norske Holbergprisen for forskningen sin innen filosofi og rettsvitenskap.",
+    majorWorks: [
+      {
+        title: "The Fragility of Goodness",
+        year: 1986,
+        description: "Boka som gjorde henne kjent: om hvordan flaks og uhell kan ødelegge et godt liv. Nussbaum leser greske tragedier som Agamemnon og Antigone side om side med Platon og Aristoteles, og forsvarer tragediedikternes og Aristoteles' syn på at et godt menneskeliv alltid er sårbart."
+      },
+      {
+        title: "Upheavals of Thought",
+        year: 2001,
+        description: "Et stort verk om følelser. Nussbaum bygger på stoikerne og argumenterer for at følelser som sorg, medfølelse og kjærlighet er vurderinger av hva som betyr mye for oss, og at de derfor hører hjemme i både etikk og politikk."
+      },
+      {
+        title: "Not for Profit: Why Democracy Needs the Humanities",
+        year: 2010,
+        description: "Et kort forsvar for humanistiske fag og kunstfag i skolen. Nussbaum advarer mot å gjøre utdanning til et redskap bare for økonomisk vekst. Et demokrati trenger borgere som kan tenke kritisk, stille spørsmål ved autoriteter og leve seg inn i livene til folk som er annerledes enn dem selv."
+      },
+      {
+        title: "Creating Capabilities",
+        year: 2011,
+        description: "En lettlest innføring i kapabilitetstilnærmingen. Nussbaum viser hvorfor tall som bruttonasjonalprodukt ikke forteller hvordan folk faktisk har det, og legger fram listen sin over ti sentrale menneskelige evner som alle stater bør sikre innbyggerne sine."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "To jenter i samme by",
+        icon: "🎒",
+        image: "/images/hooks/nussbaum-to-jenter-i-samme-by.webp",
+        description: "Et land har hatt sterk økonomisk vekst i mange år, og gjennomsnittsinntekten stiger. I en by i landet bor to jenter på samme alder. Den ene går på skole hver dag, har tid til å leke og blir hørt når familien tar valg. Den andre må hjelpe til hjemme fra morgen til kveld og får ikke gå på skole, fordi hun er jente. Hva forteller tallene om veksten oss om hvordan de to har det?",
+        takeaway: "Nussbaum mente at gjennomsnitt og vekst kan skjule store forskjeller. Hun ville at vi skal spørre hva hver enkelt faktisk kan gjøre og være: kan hun lære, være frisk, leke, ha venner og være med og bestemme? Et samfunn er rettferdig først når alle når et minstenivå på slike evner."
+      },
+      {
+        title: "Skolen som bare ville lønne seg",
+        icon: "🎭",
+        image: "/images/hooks/nussbaum-skolen-som-bare-ville-lonne-seg.webp",
+        description: "En skole bestemmer at all tid skal gå til fag som gir gode jobber og økonomisk vekst. Drama, litteratur, historie og filosofi blir kuttet, og elevene skal pugge og øve til prøver i stedet for å diskutere. Det ser lønnsomt ut på papiret. Hva mister elevene, og hva mister samfunnet?",
+        takeaway: "Nussbaum mente ikke at matte og teknologi er uviktig. Men et demokrati trenger mer enn dyktige arbeidstakere. Det trenger borgere som kan argumentere og stille spørsmål slik Sokrates gjorde, og som kan forestille seg hvordan livet ser ut for andre. Det mente hun at kunst, litteratur og humanistiske fag trener oss i."
+      }
+    ],
+    receptionAndCritique: "Nussbaum regnes som en av de mest innflytelsesrike filosofene i vår tid, og hun har i flere år stått på tidsskriftet Foreign Policys liste over verdens viktigste intellektuelle. Kapabilitetstilnærmingen hennes og Sens brukes også av økonomer og samfunnsforskere, blant annet i forskning på fattigdom og utvikling. Andre forskere, blant dem Sen selv, har kritisert at hun legger fram en fast liste over evner, fordi de mener at folk selv må få diskutere og bestemme hva som er viktigst for dem. Teorier om at følelser er vurderinger, som hennes, har fått innvendinger fordi vi kan være redde for å fly selv om vi vet at det er trygt, og forskere på gresk litteratur har ment at hun leser tragediene for mye med Aristoteles sine briller."
+  },
+
   konfucius: {
     philosopherId: 'konfucius',
     historicalContext:

@@ -151,6 +151,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://filosofradar.web.app/?f=du-bois</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://filosofradar.web.app/?f=edith-stein</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -346,6 +351,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://filosofradar.web.app/?f=murdoch</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://filosofradar.web.app/?f=nagarjuna</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -357,6 +367,16 @@
   </url>
   <url>
     <loc>https://filosofradar.web.app/?f=nishida</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filosofradar.web.app/?f=nkrumah</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filosofradar.web.app/?f=nussbaum</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -402,6 +422,11 @@
   </url>
   <url>
     <loc>https://filosofradar.web.app/?f=ramanuja</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filosofradar.web.app/?f=rawls</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -482,6 +507,11 @@
   </url>
   <url>
     <loc>https://filosofradar.web.app/?f=william-james</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filosofradar.web.app/?f=wiredu</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
