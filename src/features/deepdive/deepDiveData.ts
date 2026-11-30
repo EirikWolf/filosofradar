@@ -1744,6 +1744,230 @@ export const PHILOSOPHER_DEEP_DIVES: Record<string, PhilosopherDeepDive> = {
     receptionAndCritique: "Nishida regnes som den viktigste japanske filosofen i det 20. århundre, og som den første japaneren som skapte et eget filosofisk system ved å forene vestlig filosofi med zen og andre asiatiske tradisjoner. Tankene hans har inspirert alt fra samtaler mellom buddhister og kristne til arkitekten Andō Tadao og fysikeren Yukawa Hideki, som fikk Nobelprisen. Mange mener likevel at tekstene hans er tunge, svært abstrakte og fulle av gjentakelser. Mest omstridt er det han skrev under krigen etter oppfordring fra regjeringen, om Japans ledende rolle i Asia og om keiseren: noen leser det som støtte til japansk nasjonalisme og ekspansjon, mens andre peker på at han i en tale for keiseren advarte mot totalitært styre og ble angrepet av ytterliggående nasjonalister for å være for lite opptatt av Japan."
   },
 
+  tagore: {
+    philosopherId: "tagore",
+    historicalContext: "Rabindranath Tagore ble født i Calcutta (i dag Kolkata) i 1861, som den yngste av mange søsken i en rik og kulturell familie. Faren, Debendranath Tagore, var en av lederne i Brahmo Samaj, en bevegelse som ville fornye hinduismen ut fra de gamle Upanishadene. Tagore kjedet seg på skolen og fikk det meste av utdannelsen hjemme, og et studieopphold i England endte uten eksamen. Fra 1890 styrte han familiens gods i Øst-Bengal, i dag Bangladesh, og der ble han kjent med landsbylivet og folkesangene. I 1901 startet han en skole i Santiniketan, som i 1921 også fikk universitetet Visva-Bharati, et sted der Østens og Vestens kulturer skulle møtes. I 1913 ble han den første ikke-europeeren som fikk en nobelpris, og i 1919 ga han fra seg den britiske adelstittelen i protest mot massakren i Amritsar.",
+    majorWorks: [
+      {
+        title: "Gitanjali (Sangoffer)",
+        year: 1910,
+        description: "Diktsamling på bengali med sanger til det guddommelige, om natur, lengsel og glede. Den engelske utgaven fra 1912 er et utvalg Tagore oversatte selv, også med dikt fra andre samlinger, og det var først og fremst den som ga ham Nobelprisen.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008040804049",
+        urlLabel: "Les på nynorsk hos Nasjonalbiblioteket (nb.no)"
+      },
+      {
+        title: "Sadhana: The Realisation of Life",
+        year: 1913,
+        description: "Essays på engelsk om forholdet mellom mennesket og universet, om det onde, om kjærlighet og om skjønnhet. Tankene kom fra samtaler Tagore hadde holdt for elevene på skolen sin, og han bygger på Upanishadene og Buddhas lære.",
+        url: "https://www.gutenberg.org/ebooks/6842",
+        urlLabel: "Les på Project Gutenberg"
+      },
+      {
+        title: "Ghare Baire (Hjemmet og verden)",
+        year: 1916,
+        description: "Roman om Nikhil, som vil ha reformer og større frihet for kvinner, men er skeptisk til nasjonalisme, kona hans Bimala og den flammende nasjonalisten Sandip. Boka viser hvordan begeistret nasjonalisme kan gli over i hat og vold mot dem som ikke vil være med."
+      },
+      {
+        title: "Nationalism",
+        year: 1917,
+        description: "Foredrag fra reisene i Japan og USA i 1916–1917, om nasjonalismen i Vesten, i Japan og i India. Tagore skiller mellom samfunnet, som er et mål i seg selv, og nasjonen, som er et folk organisert for et mekanisk formål: makt og egen vinning.",
+        url: "https://www.gutenberg.org/ebooks/40766",
+        urlLabel: "Les på Project Gutenberg"
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Papegøyens opplæring",
+        icon: "🦜",
+        image: "/images/hooks/tagore-papegoyens-opplaering.webp",
+        description: "I en fortelling Tagore skrev i 1918, synes en konge at en liten fugl er ubrukelig: den synger og flyr, men leser ikke de hellige skriftene. Han gir ordre om at den skal få opplæring. De lærde bygger et prektig gullbur, skriverne lager fjell av bøker, og mange blir rike på prosjektet. Lærerne stapper boksider inn i nebbet på fuglen, så den verken kan synge eller skrike. Til slutt dør fuglen, og kongen får høre at opplæringen er fullført.",
+        takeaway: "Fortellingen gjør narr av skoler som bryr seg mer om bygninger, penger og pensum enn om eleven. Tagore mente at god undervisning skal vekke nysgjerrighet og ikke bare fylle hodet med pugg. På skolen hans i Santiniketan var det få eksamener, og mye av undervisningen foregikk ute, under trærne."
+      },
+      {
+        title: "Statuen ingen ser",
+        icon: "🏛️",
+        image: "/images/hooks/tagore-statuen-ingen-ser.webp",
+        description: "I 1930 møtte Tagore fysikeren Albert Einstein, og samtalen deres ble trykt i avisen The New York Times. Einstein spurte om en berømt marmorstatue fra antikken, Apollon fra Belvedere, fortsatt ville være vakker hvis det ikke fantes noen mennesker lenger. Tenk deg at alle mennesker forsvant, men at statuen ble stående. Ville den fortsatt være vakker? Og ville det som er sant, fortsatt være sant?",
+        takeaway: "Tagore svarte nei: uten mennesker ville statuen ikke være vakker, og det var Einstein enig i. Men Einstein mente at sannheten finnes uansett om noen kjenner den. Tagore mente at også sannhet blir virkelig gjennom mennesker. For ham var både skjønnhet og sannhet noe som oppstår i møtet mellom mennesket og verden."
+      }
+    ],
+    receptionAndCritique: "Etter Nobelprisen ble Tagore lest over hele verden og påvirket blant andre Pablo Neruda, Juan Ramón Jiménez og Yasunari Kawabata, og sangene hans er i dag nasjonalsangene til både India og Bangladesh. I Vesten falt interessen raskt: Yeats, som hadde skrevet forordet til Gitanjali, kalte senere bøkene hans sentimentale, og økonomen Amartya Sen mener at bildet av Tagore som en fjern og mystisk vismann skjulte den moderne og kritiske tenkeren han var. Foredraget om nasjonalismen i India ble både hyllet og hånet, og den ungarske filosofen Georg Lukács kalte romanen Hjemmet og verden en karikatur av Gandhi. Mange reagerte også på at Tagore i 1926 først omtalte Mussolini med beundring, før han offentlig tok avstand fra fascismen."
+  },
+
+  gandhi: {
+    philosopherId: "gandhi",
+    historicalContext: "Mohandas Gandhi ble født i 1869 i Porbandar i Gujarat, i det britiskstyrte India, der faren var førsteminister i en liten fyrstestat. Moren levde etter jainismens prinsipper om ikke å skade noe levende, og holdt strenge løfter og faster. Han studerte juss i London og reiste i 1893 til Sør-Afrika, der han ble i over 20 år og kjempet mot diskrimineringen av indere. Der tok han i 1906 i bruk kampmetoden satyagraha, i protest mot en lov som tvang indere og kinesere til å registrere seg med fingeravtrykk. Etter at han kom hjem i 1915, ble han etter hvert lederen for frigjøringskampen mot britene, og folk kalte ham Mahatma, «stor sjel». India ble selvstendig i 1947, delt i India og Pakistan, og 30. januar 1948 ble Gandhi skutt og drept av en hindunasjonalist.",
+    majorWorks: [
+      {
+        title: "Hind Swaraj (Indisk selvstyre)",
+        year: 1909,
+        description: "Skrevet på gujarati om bord på et skip fra London til Sør-Afrika, som en samtale mellom en leser og en redaktør. Gandhi forklarer hva ekte selvstyre er, hvorfor vold ikke fører fram, og kritiserer den moderne vestlige sivilisasjonen. Britene forbød boka i India.",
+        url: "https://en.wikisource.org/wiki/Indian_Home_Rule_(5th_edition)",
+        urlLabel: "Les Gandhis egen engelske oversettelse på Wikisource"
+      },
+      {
+        title: "Mine eksperimenter med sannheten (selvbiografi)",
+        year: 1927,
+        description: "Skrevet i ukentlige avsnitt fra 1925 til 1929 og utgitt i to bind i 1927 og 1929. Boka følger livet hans fram til 1921. Gandhi forteller åpent om feil og svakheter, og beskriver livet sitt som en rekke forsøk på å leve etter sannhet og ikkevold.",
+        url: "https://en.wikisource.org/wiki/The_Story_of_My_Experiments_with_Truth",
+        urlLabel: "Les Mahadev Desais engelske oversettelse på Wikisource"
+      },
+      {
+        title: "Vi er alle søsken (tekstutvalg på norsk)",
+        year: 1999,
+        description: "Et utvalg av Gandhis tekster om ikkevold, religion og samfunn, satt sammen av Krishna Kripalani og oversatt til norsk av Olav Hr. Rue, med et innledende essay av fredsforskeren Johan Galtung.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008090800080",
+        urlLabel: "Les på norsk hos Nasjonalbiblioteket (nb.no)"
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Natten på stasjonen",
+        icon: "🚂",
+        image: "/images/hooks/gandhi-natten-pa-stasjonen.webp",
+        description: "Det er vinter i Sør-Afrika i 1893. En ung indisk advokat har billett på første klasse, men en hvit passasjer klager, og en politimann skyver ham av toget i Pietermaritzburg. Han sitter hele natten i et mørkt og iskaldt venterom. Han kan reise hjem til India, late som ingenting har skjedd, eller bli og kjempe. Har du opplevd å bli behandlet urettferdig på grunn av hvem du er? Hva gjorde du?",
+        takeaway: "Gandhi skrev senere at han så ydmykelsen som et tegn på en dyp sykdom: fordommer mot mennesker med annen hudfarge. Han bestemte seg for å bli og kjempe mot sykdommen, og heller tåle lidelse selv enn å gi igjen. Han ble i Sør-Afrika i over 20 år."
+      },
+      {
+        title: "En klype salt",
+        icon: "🧂",
+        image: "/images/hooks/gandhi-en-klype-salt.webp",
+        description: "I 1930 var det forbudt for indere å lage sitt eget salt. Britene hadde enerett og la skatt på det, selv om saltet lå fritt i havet. Gandhi gikk nesten 390 kilometer til havet ved Dandi, først med 78 tilhengere og etter hvert med mange flere. Der lagde han salt av sjøvann og brøt loven med vilje. En stor avis skrev at det var vanskelig ikke å le. Hvorfor kan en så liten handling bli så sterk?",
+        takeaway: "Alle trenger salt, så alle kunne forstå hva saken gjaldt, både rike og fattige, hinduer og muslimer. Over 60 000 ble fengslet, og nyhetene om fredelige demonstranter som ble slått ned av politiet, gikk verden rundt. Satyagraha virker ved å gjøre uretten synlig for alle, også for dem som utøver den."
+      }
+    ],
+    receptionAndCritique: "Gandhis ikkevoldskamp inspirerte blant andre Martin Luther King og Nelson Mandela, og i Norge skrev Arne Næss og Johan Galtung boka Gandhis politiske etikk (1955); han ble nominert til Nobels fredspris fem ganger, men fikk den aldri. Som ung i Sør-Afrika omtalte han svarte afrikanere nedsettende og ville at indere ikke skulle regnes sammen med dem, selv om synet hans endret seg senere. Dalitlederen B.R. Ambedkar mente at Gandhi ville beholde kastesystemet og bare fjerne diskrimineringen av de kasteløse, og i 1932 sultestreiket Gandhi mot at dalitene skulle få egne valgkretser, slik Ambedkar krevde. Vennen Rabindranath Tagore mente at Gandhis spinnerokk-kampanje gjorde folk til ensformige arbeidere i stedet for tenkende mennesker, og kalte det overtro da Gandhi i 1934 sa at et jordskjelv i Bihar var en straff for synden mot de kasteløse."
+  },
+
+  thales: {
+    philosopherId: "thales",
+    historicalContext: "Thales levde i Milet, en rik handelsby på kysten av det som i dag er Tyrkia, med mange kolonier rundt Svartehavet og en handelsstasjon i Egypt. Han skrev trolig ingenting selv, og hvis han gjorde det, er alt tapt. Det vi vet, kommer fra senere forfattere: Historikeren Herodot skrev over hundre år etter hans død, Aristoteles enda senere, og Diogenes Laertios samlet historier om ham nesten 800 år etter. Herodot forteller at Thales hadde varslet en solformørkelse som kom midt i et slag mellom lyderne og mederne, så de sluttet å kjempe og ble enige om fred. Astronomer har regnet ut at formørkelsen skjedde 28. mai 585 f.Kr., og det er ut fra den at livet hans tidfestes. Grekerne regnet ham blant De sju vise, og han skal ha gitt råd i politikken, blant annet om at de joniske byene burde slå seg sammen.",
+    majorWorks: [
+      {
+        title: "Ingen bevarte skrifter",
+        description: "Allerede i antikken var folk uenige om Thales skrev noe. Diogenes Laertios forteller at noen mente han skrev om solverv og jevndøgn, mens andre mente at han ikke etterlot seg noe skriftlig. Ingenting er bevart, og vi har ingen setninger som sikkert er hans egne."
+      },
+      {
+        title: "Herodot: Historie, bok 1",
+        description: "Den eldste bevarte kilden om Thales. Herodot forteller om solformørkelsen han varslet, og om noe mange grekere trodde: at Thales hjalp kong Krøsus over elva Halys ved å grave et nytt løp, så elva ble delt i to. Den siste historien trodde ikke Herodot selv på.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010070603044",
+        urlLabel: "Les på norsk hos Nasjonalbiblioteket (nb.no)"
+      },
+      {
+        title: "Aristoteles: Metafysikken, bok 1",
+        description: "Her kaller Aristoteles Thales grunnleggeren av naturfilosofien og forteller at han mente vann er det første prinsippet, og at jorda flyter på vann. Begrunnelsen Aristoteles gir, sier han selv er en gjetning. Historien om olivenpressene står i et annet verk av ham, Politikken, bok 1.",
+        url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0052:book=1:section=983b",
+        urlLabel: "Les på engelsk hos Perseus Digital Library"
+      },
+      {
+        title: "Diogenes Laertios: Berømte filosofers liv, bok 1",
+        description: "En samling fra 200-tallet e.Kr. med de fleste historiene om Thales: at han lærte geometri hos prester i Egypt, at han målte pyramidene med skyggen deres, ordtak som ble knyttet til ham, og hvordan han døde. Diogenes gjengir ofte flere kilder som sier hverandre imot, uten å avgjøre hvem som har rett.",
+        url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=1:chapter=1",
+        urlLabel: "Les på engelsk hos Perseus Digital Library"
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Hva er alt laget av?",
+        icon: "💧",
+        image: "/images/hooks/thales-alt-er-vann.webp",
+        description: "Se deg rundt: et eple, en stein, lufta du puster inn, din egen kropp. Det ser ut som tusen forskjellige ting. Kan alt sammen egentlig være laget av ett og samme stoff? Thales gjettet på vann. Hvorfor, vet vi ikke. Aristoteles trodde det var fordi all næring og alle frø er fuktige. Noen forskere i dag peker også på at vann kan bli både is og damp, og at elva ved Milet la igjen ny jord der den rant ut i havet.",
+        takeaway: "Svaret var feil, men spørsmålet var nytt. Thales lette etter én naturlig forklaring på mange forskjellige ting, uten å vise til gudene. De neste tenkerne i Milet ga andre svar: Anaximander mente alt kom fra noe grenseløst, og Anaximenes mente det var lufta. Spørsmålet om hva alt består av, arbeider fysikere med fortsatt."
+      },
+      {
+        title: "Skyggen av pyramiden",
+        icon: "📐",
+        image: "/images/hooks/thales-pyramidens-skygge.webp",
+        description: "Hvordan kan du måle høyden på et tre eller en flaggstang uten å klatre opp? Det fortelles at Thales gjorde det med en pyramide i Egypt. Han ventet til tidspunktet på dagen da hans egen skygge var like lang som han selv var høy. Da måtte også pyramidens skygge, målt fra midten av pyramiden, være like lang som pyramiden var høy.",
+        takeaway: "Historien viser kraften i en regel som gjelder overalt: Det som stemmer for en mann og skyggen hans, stemmer også for en pyramide. Men den kommer fra Hieronymus fra Rhodos, gjengitt av Diogenes Laertios, og ble skrevet ned flere hundre år etter Thales. Om han virkelig gjorde det, vet vi ikke, og forskere er uenige om hvor mye geometri han faktisk kunne."
+      }
+    ],
+    receptionAndCritique: "Aristoteles begynte oversikten over de tidlige filosofene med Thales, og derfor kalles han ofte den første filosofen og den første vitenskapsmannen i gresk tradisjon, selv om det ble en vanlig oppfatning blant historikere først på 1700-tallet. Mange forskere tviler på at han virkelig forutså solformørkelsen, fordi de mener at verken babylonerne eller egypterne hadde kunnskapen som trengtes på hans tid, og de tror heller ikke at han førte geometriske bevis slik senere greske matematikere gjorde. Det vi kjenner, er dessuten Aristoteles' bilde av ham, og Aristoteles beskrev de eldre tenkerne med sine egne begreper. Likevel bærer to setninger i geometrien navnet hans, selv om navnet Thales' setning først ble tatt i bruk i lærebøker på slutten av 1800-tallet, og et krater på månen er oppkalt etter ham."
+  },
+
+  demokrit: {
+    philosopherId: "demokrit",
+    historicalContext: "Demokrit ble født rundt 460 f.Kr. i Abdera, en gresk by på kysten av Thrakia, og var dermed litt yngre enn Sokrates. Han var elev eller medarbeider av Leukipp, som regnes som den som fant på atomlæren, men det meste av det vi vet om atomlæren knyttes til Demokrit. Ifølge Diogenes Laertios brukte han arven etter faren på lange reiser, blant annet til Egypt og Persia, men mange av historiene om livet hans er usikre. Han skrev om nesten alt, fra etikk og naturen til matematikk og musikk. Ingen av bøkene hans er bevart, så vi kjenner tankene hans bare gjennom sitater og referater hos senere forfattere, særlig Aristoteles. Allerede i antikken ble han kalt den leende filosofen, fordi han la så stor vekt på å være glad og rolig til sinns.",
+    majorWorks: [
+      {
+        title: "Det store verdenssystemet (Megas diakosmos)",
+        description: "Ifølge Diogenes Laertios det beste verket hans, som han skal ha lest høyt for folket i Abdera. Allerede i antikken mente Theofrast og skolen hans at verket var skrevet av Leukipp. Verket er tapt.",
+        url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=9:chapter=7",
+        urlLabel: "Les om Demokrit og verkene hans hos Diogenes Laertios (engelsk, Perseus)"
+      },
+      {
+        title: "Det lille verdenssystemet (Mikros diakosmos)",
+        description: "Et av naturverkene i lista over skriftene hans. Diogenes Laertios forteller at Demokrit selv skrev her at han var en ung mann da Anaxagoras var gammel. Verket er tapt."
+      },
+      {
+        title: "Om sinnsro (Peri euthymiēs)",
+        description: "Et etisk verk om hvordan vi kan få et rolig og godt sinn. Verket er tapt, men mange korte etiske utsagn er bevart i en samling fra 400-tallet e.Kr. Forskerne er uenige om hvor mange av dem som virkelig er Demokrits."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Hvor lenge kan du dele?",
+        icon: "🍞",
+        image: "/images/hooks/demokrit-hvor-lenge-kan-du-dele.webp",
+        description: "Ta et brød og del det i to. Del så den ene halvdelen i to, og fortsett slik. Bitene blir mindre og mindre, og til slutt har du bare smuler og støv. Men kan du i tanken fortsette å dele for alltid? Og hva sitter du i så fall igjen med til slutt?",
+        takeaway: "Atomistene mente at delingen må stoppe et sted. Sitter du igjen med støv, er du ikke ferdig med å dele. Sitter du igjen med ingenting, kan ikke brødet ha vært bygd av noe som helst. Derfor må det finnes bittesmå biter som ikke kan deles mer: atomer."
+      },
+      {
+        title: "Honning som smaker bittert",
+        icon: "🍯",
+        image: "/images/hooks/demokrit-honning-som-smaker-bittert.webp",
+        description: "Når du er syk, kan yndlingsmaten din plutselig smake rart. Demokrit brukte et lignende eksempel: Honning smaker søtt for de fleste, men for en som er syk, kan den samme honningen smake bittert. Er honningen da søt eller bitter?",
+        takeaway: "Demokrit forklarte det med at honning består av atomer med ulike former, og at sykdom endrer hvilke atomer kroppen tar imot. Smaken finnes ikke i atomene selv, men oppstår i møtet mellom honningen og den som smaker. Søtt og bittert finnes for oss, men i virkeligheten finnes bare atomer og tomrom."
+      }
+    ],
+    receptionAndCritique: "Epikur bygde videre på atomlæren og gjorde den til grunnlaget for en filosofi om et rolig og enkelt liv, og romeren Lukrets skrev et langt dikt om den. Aristoteles tok Demokrit på alvor, men kritiserte ham for ikke å forklare hvorfor atomene beveger seg i det hele tatt, og for å se bort fra at ting i naturen ser ut til å ha et formål. Platon nevner ham aldri, og det materialistiske synet hans sto i skarp kontrast til tradisjonen etter Platon og Aristoteles, som ble den rådende i antikken og middelalderen. Først på 1500- og 1600-tallet fikk han en renessanse i den nye naturvitenskapen, men dagens atomer ligner bare delvis på hans: de kan deles, og ideen hans bygde på tenkning, ikke på eksperimenter."
+  },
+
+  plotin: {
+    philosopherId: "plotin",
+    historicalContext: "Plotin levde i Romerriket på 200-tallet, en urolig tid som ofte kalles det tredje århundres krise. Han ble trolig født i Egypt, men han fortalte aldri om foreldrene sine eller hvor han kom fra, så vi vet lite om oppveksten. Som 28-åring begynte han å studere filosofi i Alexandria, og etter å ha blitt skuffet av flere lærere fant han Ammonios Sakkas, som han ble hos i elleve år. Han fulgte keiser Gordian 3. på et felttog mot Persia for å lære om persisk og indisk filosofi, men keiseren ble drept, og Plotin slo seg ned i Roma som 40-åring. Der samlet han en krets av elever og venner, og flere adelsfolk som lå for døden, gjorde ham til verge for barna sine. Det meste vi vet om ham, kommer fra eleven Porfyrios, som skrev om livet hans og ordnet tekstene hans i Enneadene.",
+    majorWorks: [
+      {
+        title: "Enneadene",
+        year: 270,
+        description: "Alle de 54 avhandlingene Plotin skrev fra omkring 253 og fram til han døde. Porfyrios ordnet dem i seks grupper med ni i hver (ennea betyr ni på gresk), fra etikk, via naturen og sjelen, til fornuften og det Ene.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012031908073",
+        urlLabel: "Les et utvalg på norsk hos Nasjonalbiblioteket (nb.no)"
+      },
+      {
+        title: "Om det skjønne (Enneade I.6)",
+        year: 253,
+        description: "Den første avhandlingen Plotin skrev. Han argumenterer for at skjønnhet er mer enn symmetri, og at sjelen selv kan bli vakker ved å rense seg, slik en billedhugger hogger fram et ansikt i steinen.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2021030248726",
+        urlLabel: "Les på norsk i Aasmund Brynildsens utvalg hos Nasjonalbiblioteket (nb.no)"
+      },
+      {
+        title: "Mot gnostikerne (Enneade II.9)",
+        year: 265,
+        description: "Et oppgjør med gnostikerne, en religiøs retning som mente at verden var laget av en dum eller ond skaper. Plotin forsvarte verden som vakker og så god som en kopi av det fullkomne kan bli.",
+        url: "https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_2/Ennead_2.9",
+        urlLabel: "Les på engelsk i Stephen MacKennas oversettelse (Wikisource)"
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Hogg ut din egen statue",
+        icon: "🗿",
+        image: "/images/hooks/plotin-hogg-ut-din-egen-statue.webp",
+        description: "Du står foran speilet og er misfornøyd med deg selv. Kanskje tenker du at du må legge til noe: nye klær, flere ferdigheter, mer av alt. Plotin foreslo det motsatte. En billedhugger lager ikke en vakker statue ved å klistre på mer stein, men ved å hogge bort det som ikke hører til, helt til ansiktet trer fram. Hva ville du hogget bort hos deg selv?",
+        takeaway: "For Plotin var den viktigste skjønnheten indre: et godt og klart sinn. Den får du ved å fjerne det som skjuler den, som misunnelse, frykt og jag etter ting, ikke ved å legge til mer. Han mente at en sjel som blir vakker på denne måten, også kommer nærmere det Ene."
+      },
+      {
+        title: "Sola som ikke blir mindre",
+        icon: "☀️",
+        image: "/images/hooks/plotin-sola-som-ikke-blir-mindre.webp",
+        description: "Tenk deg at du står på en høyde en tidlig morgen og ser sola stå opp. Lyset når alt, åkrene, husene og menneskene, men sola selv ser ikke ut til å forandre seg av det. Nærmest sola er lyset sterkt, og nede i dalene, der skyggene fortsatt ligger, er det svakt. Plotin brukte nettopp lyset rundt sola, og varmen fra ilden, for å forklare hvordan alt kommer fra det Ene.",
+        takeaway: "Det Ene skaper ikke ved å bestemme seg eller ved å arbeide, men ved å være så fullkomment at noe strømmer ut fra det, uten at det selv forandres. Først kommer fornuften, så sjelen, og ytterst materien, der lyset er svakest. Dette kalles utstrømning eller emanasjon."
+      }
+    ],
+    receptionAndCritique: "Plotin regnes som grunnleggeren av nyplatonismen, et navn historikere ga retningen først på 1800-tallet. Hypatia i Alexandria tenkte videre i den samme tradisjonen, og Augustin leste trolig noen av avhandlingene hans, blant dem Om det skjønne, i 386, samme år som han ble kristen. Gjennom slike lesere preget nyplatonismen kristen, islamsk og jødisk tenkning i middelalderen, og den fikk ny kraft i renessansen. Kritikere har ment at Plotin ga lite rom for etikk i livet sammen med andre, fordi han la mest vekt på at den enkelte sjelen skal vende seg innover og oppover mot det Ene, og at det er vanskelig å forklare hvordan noe helt enkelt, som ikke trenger noe, kan være kilden til alt."
+  },
+
   konfucius: {
     philosopherId: 'konfucius',
     historicalContext:

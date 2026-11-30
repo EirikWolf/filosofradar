@@ -778,6 +778,66 @@
       "experiment": "Hvor er du egentlig?",
       "prompt": "A symbolic painting seen from high above: an elderly Japanese scholar in a dark kimono stands small at the very centre of a stone garden path in Kyoto. Around him the world opens outward in clear concentric rings: first his garden and wooden house, then the tiled roofs of Kyoto, then forested mountains, then the curved blue horizon of the Earth, and at the outer edge the starry cosmos with spiral galaxies that fades into a soft, open, formless darkness. Contemplative, wondering mood.",
       "seed": 7409
+    },
+    {
+      "file": "tagore-papegoyens-opplaering",
+      "philosopherId": "tagore",
+      "experiment": "Papegøyens opplæring",
+      "prompt": "A fable-like scene in the courtyard of a lavish old Indian palace with carved sandstone arches. In the centre stands an enormous, glittering golden birdcage on a marble pedestal. Inside it a small green parrot sits slumped and silent, its beak stuffed with crumpled paper pages, with no food or water in the cage. Around the cage, proud scholars in long robes and turbans and richly dressed courtiers admire the cage and a towering heap of bound manuscripts beside it, not looking at the bird at all. Through the open arches behind them, a spring garden is in full bloom and free birds fly over flowering trees in soft sunlight. Strong contrast between the golden cage and the open garden."
+    },
+    {
+      "file": "tagore-statuen-ingen-ser",
+      "philosopherId": "tagore",
+      "experiment": "Statuen ingen ser",
+      "prompt": "A quiet, abandoned classical sculpture gallery with no people anywhere. A white marble statue of the Greek god Apollo, wrapped in a long flowing marble cloak, stands alone on its pedestal in the middle of the hall, partly overgrown by creeping vines, with fallen leaves on the stone floor. A single shaft of evening light falls on the statue through a high window. In the foreground, two empty 1930s wooden chairs face each other beside a small table with two cups, as if two thinkers have just left a conversation. Still, solitary, questioning mood."
+    },
+    {
+      "file": "gandhi-natten-pa-stasjonen",
+      "philosopherId": "gandhi",
+      "experiment": "Natten på stasjonen",
+      "prompt": "A cold winter night in 1893 at a small colonial railway station in the hills of Natal, South Africa. Inside a dim, bare waiting room with wooden benches and a single weak oil lamp, a young Indian lawyer in a dark Victorian three-piece suit and a small turban sits alone, upright and shivering, a leather handbag on his lap, deep in thought. Through the window, an empty platform lies in cold blue moonlight, and the rear of a departing steam train disappears into the darkness. Contrast between the lonely, humiliated figure and his calm, resolute expression."
+    },
+    {
+      "file": "gandhi-en-klype-salt",
+      "philosopherId": "gandhi",
+      "experiment": "En klype salt",
+      "prompt": "Early morning on a wide tidal shore at Dandi on the coast of Gujarat, India, in April 1930. A thin, elderly Indian man with a shaved head and round wire spectacles, wearing only a simple white homespun cloth and shawl, bends down to pick up a lump of natural white salt from the grey mud flats. Around him, men and women in plain white handspun cotton clothes watch quietly, and behind them a long line of marchers with bamboo walking sticks stretches back along the shore past palm trees and simple village houses. Contrast between the tiny lump of salt in his hand and the vast crowd it has gathered. Calm, dignified, determined mood."
+    },
+    {
+      "file": "thales-alt-er-vann",
+      "philosopherId": "thales",
+      "experiment": "Hva er alt laget av?",
+      "prompt": "The wide mouth of a river flowing into the sea beside an ancient Ionian Greek harbour city in the 6th century BC, with wooden merchant ships, simple stone houses and an early Greek temple on a hill. In the foreground an older bearded man in a plain wool chiton and himation kneels on fresh, muddy silt at the water's edge, holding up a clay cup of water and studying it closely. Morning mist rises from the water, reeds and young olive trees grow on the newly formed land, and soft clouds drift overhead."
+    },
+    {
+      "file": "thales-pyramidens-skygge",
+      "philosopherId": "thales",
+      "experiment": "Skyggen av pyramiden",
+      "prompt": "The desert plateau at Giza in ancient Egypt under a low afternoon sun. A bearded Greek traveller in a plain wool chiton stands upright on the sand and looks down at his own long shadow, which is exactly as long as he is tall, marked by a wooden staff laid beside it. Behind him a great pyramid casts a long, sharp shadow across the sand. Two Egyptian men in white linen kilts stretch a knotted measuring rope along the edge of the pyramid's shadow. Palm trees and the Nile are visible in the far distance."
+    },
+    {
+      "file": "demokrit-hvor-lenge-kan-du-dele",
+      "philosopherId": "demokrit",
+      "experiment": "Hvor lenge kan du dele?",
+      "prompt": "A sunny courtyard of a house in the ancient Greek town of Abdera, 5th century BC. A curious bearded man in a simple undyed wool chiton sits at a rough wooden table and cuts a round loaf of bread with a small bronze knife. Across the table lies a neat row of pieces, each half the size of the one before: a half loaf, a quarter, a small chunk, a crumb, and at the very end a tiny pinch of fine dust that he leans in to study with intense concentration. Whitewashed walls, a clay water jug, an olive tree, warm Mediterranean daylight, calm and thoughtful mood."
+    },
+    {
+      "file": "demokrit-honning-som-smaker-bittert",
+      "philosopherId": "demokrit",
+      "experiment": "Honning som smaker bittert",
+      "prompt": "A simple room in an ancient Greek house in Abdera, 5th century BC, lit by daylight from an open doorway and a small clay oil lamp. Two young people sit side by side on a stone bench, sharing one clay jar of golden honey with wooden spoons. On the left, a healthy young woman in a chiton tastes the honey and smiles with delight. On the right, a pale young man wrapped in a thick wool blanket, clearly sick with a cold, tastes honey from the very same jar and wrinkles his face as if it were bitter. The contrast between their two reactions to the same honey is the focus. Gentle, warm and thoughtful mood."
+    },
+    {
+      "file": "plotin-hogg-ut-din-egen-statue",
+      "philosopherId": "plotin",
+      "experiment": "Hogg ut din egen statue",
+      "prompt": "A sculptor's workshop in third-century Rome, lit by warm sunlight through an open doorway. A sculptor in a simple belted wool tunic stands on a low stool and works with mallet and chisel on a tall block of white marble. The lower part of the block is still rough, jagged, unhewn stone, while above it a calm, serene face and shoulders have emerged, smooth and glowing in the light. Marble chips and dust lie on the stone floor, and simple iron tools rest on a wooden bench. Strong contrast between the rough stone and the radiant finished face."
+    },
+    {
+      "file": "plotin-sola-som-ikke-blir-mindre",
+      "philosopherId": "plotin",
+      "experiment": "Sola som ikke blir mindre",
+      "prompt": "Dawn over the hills of Campania in Roman antiquity. A bearded older man in a plain Greek himation stands on a hilltop with a few young students, all watching the sun rise. Rays of light spread outward from the bright sun over olive groves, vineyards, a small country villa with a red tiled roof and a winding stone road. The light is brilliant near the sun and grows gradually fainter toward the distant valleys, which still lie in deep blue shadow. Calm, contemplative mood."
     }
   ]
 }

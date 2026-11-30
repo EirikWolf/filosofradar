@@ -1,0 +1,71 @@
+{
+  "id": "tagore",
+  "name": "Rabindranath Tagore",
+  "nameOriginal": "রবীন্দ্রনাথ ঠাকুর",
+  "born": {
+    "year": 1861,
+    "approx": false
+  },
+  "died": {
+    "year": 1941,
+    "approx": false
+  },
+  "tradition": "indian",
+  "schools": [
+    "Bengal-renessansen",
+    "Brahmo Samaj",
+    "humanisme"
+  ],
+  "themes": {
+    "ethics": 4,
+    "metaphysics": 3,
+    "knowledge": 2,
+    "politics": 4,
+    "logic": 1,
+    "mind": 2,
+    "meaning": 5,
+    "beauty": 5
+  },
+  "themeNotes": "Tagore var først og fremst dikter, og kunst, skjønnhet og det hellige er kjernen i tenkningen hans. Han skrev også mye om samfunn og etikk: mot nasjonalisme og kastevesen, og for fri tenkning og en skole som vekker nysgjerrighet.",
+  "keyIdeas": [
+    {
+      "title": "Nasjonen som maskin",
+      "text": "Tagore skilte mellom samfunnet, der mennesker lever sammen og hjelper hverandre, og nasjonen, der et folk blir organisert for makt og egen vinning, nesten som en maskin. Han mente nasjonalismen gjør egoismen stor og farlig. Han ville at India skulle bli fritt fra britene, men uten å stenge seg ute fra resten av verden."
+    },
+    {
+      "title": "Skjønnhet finnes overalt",
+      "text": "Tagore mente at skjønnhet ikke bare finnes i det sjeldne og prektige, men også i helt vanlige ting. Det er vårt eget smale blikk som deler verden skarpt i stygt og vakkert. Når vi ser bort fra egeninteresse og det som bare frister sansene, kan vi se at noe som er ubehagelig, ikke trenger å være stygt."
+    },
+    {
+      "title": "Tenk selv, også om heltene dine",
+      "text": "Tagore beundret Gandhi, men var offentlig uenig med ham. Han mente at det å spinne garn hver dag ikke fikk folk til å tenke, og at det var galt å kalle et jordskjelv Guds straff. For Tagore var det viktigste at mennesker kan resonnere fritt, uten blind tro på tradisjoner eller ledere."
+    }
+  ],
+  "quote": {
+    "text": "Sannheten er overalt, derfor er alt gjenstand for vår kunnskap. Skjønnheten er allestedsnærværende, derfor kan alt gi oss glede.",
+    "work": "Sadhana: The Realisation of Life, kap. 7 «The Realisation of Beauty», 1913",
+    "source": "https://www.gutenberg.org/ebooks/6842",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Kan man være glad i landet sitt uten å se ned på andre land? Hvor går grensen mellom å heie på sitt eget lag og å bli fiendtlig mot de andre?",
+  "influencedBy": [
+    "buddha"
+  ],
+  "wikidata": "Q7241",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Rabindranath_Tagore"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Rabindranath_Tagore"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}

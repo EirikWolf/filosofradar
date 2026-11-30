@@ -80,10 +80,19 @@ describe('Radaren', () => {
     return pt.radius;
   };
 
-  it('setter Ptahhotep innenfor Gargi og Gargi innenfor Sokrates i komprimert skala', () => {
+  // Kollisjonshåndteringen flytter stjerner radialt når de står tett. I antikken, der den
+  // komprimerte skalaen gir lite plass, er forskyvningen målt til omkring ±20 px, som
+  // tilsvarer et par hundre år (2026-11-30). Testen sammenlignet før Gargi med Sokrates,
+  // som er født 230 år senere, men bare 15 px lenger ut. Da Thales og Demokrit kom inn i
+  // den greske sektoren, ble Sokrates dyttet innenfor Gargi. Sammenligningen er derfor
+  // mot alle som er født mer enn 300 år etter Gargi.
+  it('setter Ptahhotep innenfor Gargi og Gargi innenfor alle født etter 400 f.Kr. i komprimert skala', () => {
     const points = computeRadarLayout(philosophers, { ...options, scaleMode: 'compressed' });
     expect(radiusOf(points, 'ptahhotep')).toBeLessThan(radiusOf(points, 'gargi'));
-    expect(radiusOf(points, 'gargi')).toBeLessThan(radiusOf(points, 'sokrates'));
+    const later = philosophers.filter((p) => (p.born?.year ?? p.floruit?.from ?? 0) > -400);
+    expect(later.length).toBeGreaterThan(50);
+    const insideGargi = later.filter((p) => radiusOf(points, p.id) <= radiusOf(points, 'gargi')).map((p) => p.id);
+    expect(insideGargi).toEqual([]);
     expect(points.filter((p) => p.beforeAxis)).toEqual([]);
   });
 

@@ -1,0 +1,70 @@
+{
+  "id": "demokrit",
+  "name": "Demokrit",
+  "nameOriginal": "Δημόκριτος",
+  "born": {
+    "year": -460,
+    "approx": true
+  },
+  "died": {
+    "year": -370,
+    "approx": true
+  },
+  "tradition": "greek-roman",
+  "schools": [
+    "atomisme",
+    "førsokratisk filosofi"
+  ],
+  "themes": {
+    "ethics": 4,
+    "metaphysics": 5,
+    "knowledge": 4,
+    "politics": 2,
+    "logic": 2,
+    "mind": 3,
+    "meaning": 2,
+    "beauty": 2
+  },
+  "themeNotes": "Demokrit er mest kjent for læren om at alt består av atomer og tomrom (metafysikk), og for tanken om at sansene ikke viser oss tingene slik de egentlig er (erkjennelse). Etikken hans om sinnsro og måtehold var også viktig, selv om det er usikkert hvilke av de etiske utsagnene som virkelig er hans.",
+  "keyIdeas": [
+    {
+      "title": "Atomer og tomrom",
+      "text": "Alt består av bittesmå biter som er for små til å sees, og som ikke kan deles. Demokrit kalte dem atomer, av det greske ordet for udelelig. Mellom atomene er det tomt rom, der de beveger seg og støter sammen. Som bokstaver kan bli til ulike ord, blir atomer til ulike ting etter form, rekkefølge og hvordan de ligger."
+    },
+    {
+      "title": "Sansene viser ikke alt",
+      "text": "Søtt, bittert, varmt, kaldt og farger finnes ikke i atomene selv. Slike egenskaper oppstår i møtet mellom tingene og oss. Demokrit mente derfor at sansene gir oss en uklar kunnskap om verden. Samtidig visste han at tanken bare har sansene å bygge på, og at det gjør det vanskelig å være helt sikker på noe."
+    },
+    {
+      "title": "Sinnsro",
+      "text": "Målet i livet er sinnsro, på gresk euthymia: en sjel som er rolig og sterk, og som ikke styres av frykt. Demokrit mente at det gode ligger i hvordan vi har det inni oss, ikke i ting utenfor. Veien dit går gjennom måtehold: ikke jage etter mer enn du trenger, og ikke la flaks og uflaks bestemme over deg."
+    }
+  ],
+  "quote": {
+    "text": "Etter vedtekt søtt og etter vedtekt bittert, etter vedtekt varmt, etter vedtekt kaldt, etter vedtekt farge; men i virkeligheten atomer og tomrom.",
+    "work": "Fragment DK 68 B9",
+    "source": "https://plato.stanford.edu/entries/democritus/",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Hvis fargen på genseren din bare oppstår i møtet mellom atomene i stoffet og øynene dine, er genseren da rød når ingen ser på den?",
+  "influencedBy": [
+    "parmenides"
+  ],
+  "wikidata": "Q41980",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Demokrit"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Demokrit"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/democritus/"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}
