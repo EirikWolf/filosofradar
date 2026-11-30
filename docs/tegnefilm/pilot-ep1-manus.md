@@ -9,6 +9,11 @@
   Hvert faglig poeng har en kilde.
 - Replikker i anførselstegn med kilde er ekte sitater. Alt annet filosofene
   sier, er deres idéer med våre ord.
+- **NAVN** er en tekst nede i hjørnet første gang en beboer er i bildet, med
+  navn og rom: *ARISTOTELES · kjøkkenet*. Huset er et minnepalass, så seeren
+  må få vite hvem som bor hvor.
+- `<!-- id: e01-059 -->` over en replikk er for produksjonen: replikken ble
+  lagt til etter at stemmene var spilt inn, og beholder fast nummer.
 
 ---
 
@@ -40,6 +45,8 @@ Døra glir opp av seg selv.
 
 **BILDE:** En barbeint mann sitter på skohylla og spiser oliven. Skohylla er
 tom bortsett fra et lite leirbeger. Det er **SOKRATES**.
+
+**NAVN:** *SOKRATES · gangen*
 
 > **SOKRATES**
 > Velkommen! Skal du bo her?
@@ -108,9 +115,16 @@ det. [3]
 av glimtene forklares; de planter rommene til senere episoder.
 
 **KJØKKENET:** **ARISTOTELES** setter en merkelapp på en visp: *VISP. FORMÅL:
-VISPE.* Han nikker til Maja uten å se opp.
+VISPE.* Han nikker til Maja uten å se opp. **NAVN:** *ARISTOTELES · kjøkkenet*
+
+**BILDE:** Nærbilde av vispen. Bare hendene hans er i bildet.
+
+<!-- id: e01-059 -->
+> **ARISTOTELES** *(V.O.)*
+> Alt har et formål. [13]
 
 **STUA:** **HOBBES** og **LOCKE** drar i hver sin ende av en fjernkontroll.
+**NAVN:** *HOBBES · stua*, så *LOCKE · stua* når han svarer.
 
 > **HOBBES**
 > Uten én sjef for fjernkontrollen blir dette alles krig mot alle! [4]
@@ -119,7 +133,7 @@ VISPE.* Han nikker til Maja uten å se opp.
 > Den lå ødelagt i en eske som ingen eide. Jeg reparerte den. Da er den min. [4]
 
 **FYRROMMET:** Døra står på gløtt, og det lyser rødt der inne. **DESCARTES**
-ligger i senga ved varmtvannsberederen.
+ligger i senga ved varmtvannsberederen. **NAVN:** *DESCARTES · fyrrommet*
 
 > **DESCARTES**
 > Jeg er ikke sikker på at du finnes.
@@ -131,6 +145,7 @@ ligger i senga ved varmtvannsberederen.
 > Det er nettopp det som bekymrer meg.
 
 **SPILLROMMET:** En biljardkule klikker mot en annen. **HUME** vinker.
+**NAVN:** *HUME · spillrommet*
 
 > **HUME**
 > Hei! Alle som har flyttet inn her, har trivdes. Men det beviser strengt tatt
@@ -138,9 +153,10 @@ ligger i senga ved varmtvannsberederen.
 
 **HOVEDTRAPPA:** En dør med et skilt: *Kan regelen din bli lov for alle?* Døra går opp
 på slaget halv fire. **KANT** går forbi med spaserstokk, på minuttet. [6]
+**NAVN:** *KANT · hovedtrappa*
 
 **LOFTSTRAPPA:** **KIERKEGAARD** sitter på den midterste avsatsen og sukker.
-Han løfter en hånd uten å si noe.
+Han løfter en hånd uten å si noe. **NAVN:** *KIERKEGAARD · loftstrappa*
 
 **MAJAS ROM:** Skråtak, en seng og ingenting annet. Hun legger seg på madrassen
 og ser opp i det mørke, tomme skråtaket.
@@ -152,7 +168,7 @@ og ser opp i det mørke, tomme skråtaket.
 **BILDE:** Maja går ned den smale kjellertrappa fra gangen. Det er mørkt der
 nede. En lampe står bak en benk. Foran lampa holder **PLATON** figurer av
 papp: en hest, en sirkel, en bok. Skyggene deres danser på murveggen. Ved
-siden av ham ligger en tykk notatbok.
+siden av ham ligger en tykk notatbok. **NAVN:** *PLATON · kjelleren*
 
 > **MAJA**
 > Hallo? Jeg så lys.
@@ -277,8 +293,15 @@ ord, og det er det som gjør at rommet tømmes.
 
 ## 7. REPETISJONSSCENEN – NATT *(ca. 20 s)*
 
-**BILDE:** Maja ligger i senga med lukkede øyne. Bildet skifter til
-skissestilen med gull-linjer. Hun går gjennom huset i tankene.
+**BILDE:** Maja ligger i senga. Nærbilde: hun lukker øynene.
+
+<!-- id: e01-060 -->
+> **MAJA** *(V.O., rolig)*
+> Før jeg sovner, går jeg gjennom huset i hodet.
+
+**BILDE:** Bildet blekner mot papiret, og skissestilen med gull-linjer dukker
+fram av det. Hun går gjennom huset i tankene. Overgangen må vise at dette er
+hukommelse: med et hardt kutt så det ut som hun kom hjem igjen.
 
 > **MAJA** *(V.O., rolig)*
 > Gangen. Sokrates. *Innrøm at du ikke vet, og spør hva ordene betyr.*
@@ -287,9 +310,14 @@ skissestilen med gull-linjer. Hun går gjennom huset i tankene.
 uklart der nede. Hun går ikke ned.
 
 > **MAJA** *(V.O.)*
-> Kjelleren. Ikke ennå.
+> Kjelleren. Platon. Skygger på veggen. Den har jeg ikke skjønt ennå.
 
-**BILDE:** Skissen blekner. Majas pust blir rolig. Hun sover.
+*(Replikken sa «Kjelleren. Ikke ennå.» fram til 2026-11-30. Den skal bety at
+hun ikke har forstått kjelleren, men den ble hørt som at hun ikke har vært der.
+Nå gjentar hun det hun husker, og speiler det hun sa til Sokrates i scene 6.)*
+
+**BILDE:** Skissen blekner, og senga dukker fram av papiret. Majas pust blir
+rolig. Hun sover.
 
 ## 8. INT. HUSET – MORGEN *(ca. 30 s)*
 
@@ -374,3 +402,8 @@ montasjen og de visuelle gagene gir det rundt 5 minutter, innenfor målet.
     fra tingene.
 12. **Sitatet:** Platon, *Apologien* 38a. Oversettelsen er appens egen, se
     `content/philosophers/sokrates.json`, feltet `quote`.
+13. **Formål (telos):** Det en ting er *til for*, er formålsårsaken, en av
+    Aristoteles' fire årsaker (*Fysikken* II.3, 194b32–35). Merkelappen på
+    vispen er knaggen for kjøkkenet i repetisjonsscenene, og episode 2
+    forklarer den. Appen: `exphilData.ts`, Aristoteles, «Teleologi» og «De
+    fire årsaker».
