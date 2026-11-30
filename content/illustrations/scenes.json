@@ -838,6 +838,67 @@
       "philosopherId": "plotin",
       "experiment": "Sola som ikke blir mindre",
       "prompt": "Dawn over the hills of Campania in Roman antiquity. A bearded older man in a plain Greek himation stands on a hilltop with a few young students, all watching the sun rise. Rays of light spread outward from the bright sun over olive groves, vineyards, a small country villa with a red tiled roof and a winding stone road. The light is brilliant near the sun and grows gradually fainter toward the distant valleys, which still lie in deep blue shadow. Calm, contemplative mood."
+    },
+    {
+      "file": "al-kindi-skipet-ved-oya",
+      "philosopherId": "al-kindi",
+      "experiment": "Skipet som la til ved øya",
+      "prompt": "A wooden 9th-century Arab sailing ship with a lateen sail lies anchored off a lush green island at golden hour. Travellers in simple Abbasid-era robes move between shore and ship: a few walk back lightly and sit comfortably on deck, others stagger back with arms overloaded with seashells, stones and flowers, crowding the boat. Far inland, a lone traveller wanders deep into a dark thicket, unaware. On the bow, the captain raises his arm, calling everyone back aboard."
+    },
+    {
+      "file": "al-kindi-uendelig-fortid",
+      "philosopherId": "al-kindi",
+      "experiment": "Kan fortiden være uendelig?",
+      "prompt": "At night, a 9th-century Baghdad scholar in a dark robe stands with an oil lamp on the lowest step of an endless stone staircase. The staircase rises behind him into the starry sky, its steps shrinking and fading beyond sight, with no top in view. He looks up the stairs in quiet wonder. Around him, the domes and pointed arches of Abbasid Baghdad, and an astrolabe and manuscripts resting on a low ledge."
+    },
+    {
+      "file": "ibn-khaldun-de-600000-soldatene",
+      "philosopherId": "ibn-khaldun",
+      "experiment": "De 600 000 soldatene",
+      "prompt": "A 14th-century North African scholar in a white turban and simple robes sits at a low wooden desk in a lamplit study with horseshoe arches, an open manuscript before him. Rising above the page like a vision, an impossibly vast army of tiny soldiers with spears and banners fills a desert plain and fades into the haze far beyond the horizon. The scholar looks up at it with a calm, sceptical frown, one finger raised as if counting. Strong contrast between the small, quiet study and the absurdly endless army."
+    },
+    {
+      "file": "ibn-khaldun-tre-generasjoner",
+      "philosopherId": "ibn-khaldun",
+      "experiment": "Tre generasjoner",
+      "prompt": "Three scenes side by side from a 14th-century North African ruling family. Left: a lean, weathered grandfather in a plain wool cloak stands among his tribesmen beside camels and tents in the desert at dawn, alert and united. Centre: his son in fine robes stands upright in a palace courtyard with arches and a fountain, still watchful. Right: a soft, sleepy grandson lounges alone on silk cushions among gold dishes in a lavish hall, while the oil lamp beside him burns low and almost out. Strong contrast between hardy desert unity and drowsy luxury."
+    },
+    {
+      "file": "machiavelli-elsket-eller-fryktet",
+      "philosopherId": "machiavelli",
+      "experiment": "Elsket eller fryktet?",
+      "prompt": "A Renaissance prince in a dark velvet doublet stands in the middle of a frescoed hall in a Florentine palazzo, around 1510. On his left, smiling courtiers and townspeople bow warmly and offer flowers and gifts. On his right, stern guards in steel breastplates holding halberds stand at attention, while uneasy citizens keep a careful distance. The prince looks thoughtfully from one group to the other, weighing affection against fear. Marble floor, tall arched windows, warm candlelight."
+    },
+    {
+      "file": "machiavelli-striden-som-skapte-frihet",
+      "philosopherId": "machiavelli",
+      "experiment": "Striden som skapte frihet",
+      "prompt": "The Forum of ancient Rome during the Roman Republic. On the steps of a columned temple stand senators in white togas with purple borders. Facing them, a large crowd of ordinary Roman citizens in simple wool tunics raise their hands and argue passionately. Between the two groups, a magistrate holds up a plain bronze tablet of new laws. The mood is heated but peaceful, with no weapons drawn. Temples, columns and a clear afternoon sky."
+    },
+    {
+      "file": "heidegger-hammeren-som-gar-i-stykker",
+      "philosopherId": "heidegger",
+      "experiment": "Hammeren som går i stykker",
+      "prompt": "Close-up at a wooden workbench in a 1920s Black Forest carpentry workshop, warm window light. A young carpenter in a work apron holds up two pieces of a broken wooden hammer handle, one jagged splintered half in each hand, looking at them in puzzled surprise. The heavy iron hammer head lies alone on the bench among nails and wood shavings, detached from the handle. A half-built chair in the soft background.",
+      "seed": 3907
+    },
+    {
+      "file": "heidegger-rhinen-og-kraftverket",
+      "philosopherId": "heidegger",
+      "experiment": "Rhinen og kraftverket",
+      "prompt": "A wide river in a green German valley at dawn, around 1950, seen from a hillside. Upstream on the left, an old covered wooden bridge from past centuries rests lightly across the water, a farmer leading a horse over it. Downstream on the right, a massive concrete hydroelectric dam blocks the whole river, water forced through its turbines, high-voltage pylons marching away. Strong contrast between the quiet bridge and the dam that harnesses the river. No vehicles."
+    },
+    {
+      "file": "camus-sisyfos-og-steinen",
+      "philosopherId": "camus",
+      "experiment": "Sisyfos og steinen",
+      "prompt": "A lone man in a simple ancient Greek tunic walks calmly down a steep, barren mountain path at dusk, following a huge round boulder that has rolled back to the foot of the slope. His face is calm and clear-eyed, almost content, not defeated. Rocky Mediterranean landscape with olive scrub, a vast evening sky and the first stars above. Dignified mood of quiet defiance."
+    },
+    {
+      "file": "camus-journalisten-som-ville-romme",
+      "philosopherId": "camus",
+      "experiment": "Journalisten som ville rømme",
+      "prompt": "Night at the closed stone gate of a whitewashed Algerian coastal town in the 1940s. A young journalist in a rumpled 1940s suit and hat stands by the gate with a small suitcase, hesitating, looking back over his shoulder. Behind him, through an archway, a lamplit makeshift infirmary where a doctor in a white coat and volunteers in simple 1940s clothes care for patients lying on cots. Torn, quiet, serious mood."
     }
   ]
 }

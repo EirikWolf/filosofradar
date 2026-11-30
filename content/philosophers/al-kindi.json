@@ -1,0 +1,73 @@
+{
+  "id": "al-kindi",
+  "name": "Al-Kindi",
+  "nameOriginal": "أبو يوسف يعقوب بن إسحاق الصبّاح الكندي",
+  "born": {
+    "year": 801,
+    "approx": true
+  },
+  "died": {
+    "year": 873,
+    "approx": true
+  },
+  "tradition": "islamic-jewish",
+  "schools": [
+    "falsafa",
+    "nyplatonisme",
+    "aristotelisme"
+  ],
+  "themes": {
+    "ethics": 3,
+    "metaphysics": 5,
+    "knowledge": 4,
+    "politics": 1,
+    "logic": 3,
+    "mind": 4,
+    "meaning": 5,
+    "beauty": 2
+  },
+  "themeNotes": "Kjernen hos al-Kindi er Gud som den sanne Ene og spørsmålet om verden har hatt en begynnelse (metafysikk, mening). Han skrev også om sjelen og intellektet og om hvordan vi kan trøste oss over tap, mens nesten alt han skrev om politikk, har gått tapt.",
+  "keyIdeas": [
+    {
+      "title": "Sannheten, uansett hvor den kommer fra",
+      "text": "Noen lærde i Bagdad mente at muslimer ikke burde lære av de gamle grekerne. Al-Kindi svarte at sannheten ikke blir mindre verdt fordi den kommer fra et fremmed folk. Han ville bruke gresk filosofi og matematikk til å forstå både verden og troen bedre, og gå videre der grekerne ikke hadde sagt alt."
+    },
+    {
+      "title": "Den sanne Ene",
+      "text": "Alt vi kan peke på, er både én ting og mange ting på en gang: Et menneske er ett, men har mange kroppsdeler. Al-Kindi mente at noe må forklare hvorfor ting henger sammen som enheter. Svaret hans var Gud, som er bare én, helt uten deler. Derfor passer ingen av ordene våre helt når vi snakker om Gud."
+    },
+    {
+      "title": "Det ingen kan ta fra deg",
+      "text": "Sorg kommer av at vi mister noe vi er glade i, eller ikke får det vi ønsker oss. Ting kan bli stjålet, gå i stykker eller forsvinne, for alt fysisk forandrer seg. Al-Kindi rådet oss derfor til å bry oss mest om det forstanden kan gripe, for det kan ingen ta fra oss. Han mente at sjelen er vårt egentlige jeg, og at kroppen er et redskap."
+    }
+  ],
+  "quote": {
+    "text": "Vi må ikke skamme oss over å beundre sannheten eller å tilegne oss den, uansett hvor den kommer fra. Selv om den skulle komme fra fjerne nasjoner og fremmede folk, finnes det for den som søker sannheten, ikke noe viktigere enn sannheten.",
+    "work": "Om den første filosofi (Fī al-falsafa al-ūlā), første del",
+    "source": "https://plato.stanford.edu/entries/al-kindi/",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Har du noen gang avvist en god idé fordi den kom fra noen du ikke likte, eller fra en gruppe du ikke hører til? Bør det spille noen rolle hvem som sier noe, når du skal avgjøre om det er sant?",
+  "influencedBy": [
+    "aristoteles",
+    "platon",
+    "plotin"
+  ],
+  "wikidata": "Q179759",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/al-Kindi"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Al-Kindi"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/al-kindi/"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": false
+}

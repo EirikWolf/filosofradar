@@ -1968,6 +1968,239 @@ export const PHILOSOPHER_DEEP_DIVES: Record<string, PhilosopherDeepDive> = {
     receptionAndCritique: "Plotin regnes som grunnleggeren av nyplatonismen, et navn historikere ga retningen først på 1800-tallet. Hypatia i Alexandria tenkte videre i den samme tradisjonen, og Augustin leste trolig noen av avhandlingene hans, blant dem Om det skjønne, i 386, samme år som han ble kristen. Gjennom slike lesere preget nyplatonismen kristen, islamsk og jødisk tenkning i middelalderen, og den fikk ny kraft i renessansen. Kritikere har ment at Plotin ga lite rom for etikk i livet sammen med andre, fordi han la mest vekt på at den enkelte sjelen skal vende seg innover og oppover mot det Ene, og at det er vanskelig å forklare hvordan noe helt enkelt, som ikke trenger noe, kan være kilden til alt."
   },
 
+  'al-kindi': {
+    philosopherId: "al-kindi",
+    historicalContext: "Al-Kindi (ca. 801–873) kom fra en fornem slekt i den arabiske stammen Kinda, og senere forfattere kalte ham derfor «arabernes filosof». Han ble trolig født i Kufa i dagens Irak og vokste opp i Basra, der faren var guvernør, men noen kilder sier at han ble født i Basra. Han studerte i Bagdad, hovedstaden til de abbasidiske kalifene, som betalte lærde for å oversette gresk filosofi og vitenskap til arabisk. Kalif al-Ma'mun knyttet ham til Visdomshuset, et bibliotek og oversettelsessenter, og al-Kindi ledet en av de to store kretsene av oversettere, mange av dem syriske kristne. Under kalif al-Mu'tasim var han lærer for kalifens sønn, men under senere kalifer mistet han stillingen ved hoffet, og etter en fortelling ble han slått og fikk biblioteket sitt beslaglagt en tid. Han døde i Bagdad tidlig på 870-tallet.",
+    majorWorks: [
+      {
+        title: "Om den første filosofi (Fī al-falsafa al-ūlā)",
+        description: "Hovedverket, tilegnet kalif al-Mu'tasim. Det begynner med et forsvar for å lære av grekerne, argumenterer for at verden har en begynnelse i tid, og viser at Gud er den sanne Ene som gir alle ting deres enhet. Bare den første delen av verket er bevart.",
+        url: "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D8%AF%D9%8A_-_%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89",
+        urlLabel: "Les originalteksten på arabisk (Wikisource)"
+      },
+      {
+        title: "Om å fordrive sorger",
+        description: "Et trøsteskrift med råd og fortellinger om hvordan vi kan bli kvitt sorg, blant annet bildet av skipet som legger til ved en øy. Det er det eneste større verket hans om etikk som er bevart, og det ble mye brukt av senere tenkere som Miskawayh."
+      },
+      {
+        title: "Om intellektet",
+        description: "Kort avhandling som deler intellektet inn i typer, fra evnen til å tenke til tenkning i full virksomhet. Det første arabiske verket av dette slaget, og det ble også oversatt til latin."
+      },
+      {
+        title: "Om å dechiffrere krypterte brev (Risāla fī istikhrāj al-kutub al-muʿammāh)",
+        description: "Den eldste kjente beskrivelsen av frekvensanalyse: Tell hvor ofte hvert tegn står i den hemmelige meldingen, og sammenlign med hvor ofte bokstavene brukes i vanlig tekst på samme språk. Viser hvordan al-Kindi brukte matematikk på nye felt."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Skipet som la til ved øya",
+        icon: "⛵",
+        image: "/images/hooks/al-kindi-skipet-ved-oya.webp",
+        description: "Du er på en lang sjøreise hjem. Skipet legger til ved en vakker øy, og kapteinen sier at alle kan gå i land en stund, men må komme tilbake når han roper. Noen tar en kort tur og er raskt tilbake i båten. Andre fyller armene med fine steiner, skjell og blomster, og må passe på tingene sine i trengselen resten av reisen. Noen går så langt inn på øya at de ikke hører ropet, og skipet seiler uten dem. Hvilken passasjer ville du vært?",
+        takeaway: "Al-Kindi brukte bildet om livet: Øya er verden med alle tingene vi kan samle på, og reisen hjem er sjelens vei videre. Ting kan bli stjålet, gå i stykker eller visne, så den som binder seg til dem, blir lett et bytte for sorgen. Det vi forstår med fornuften, kan ingen ta fra oss. Bildet hadde han trolig fra den greske stoikeren Epiktet."
+      },
+      {
+        title: "Kan fortiden være uendelig?",
+        icon: "♾️",
+        image: "/images/hooks/al-kindi-uendelig-fortid.webp",
+        description: "Mange greske filosofer mente at verden alltid har eksistert, uten noen begynnelse. Men da må det ha gått uendelig mange dager før i dag. Hvordan kunne vi i så fall noen gang ha kommet fram til akkurat denne dagen? Det ligner på å gå ned en trapp med uendelig mange trinn og likevel stå på det nederste trinnet nå.",
+        takeaway: "Al-Kindi mente at noe uendelig ikke kan gås gjennom trinn for trinn, og at tiden derfor må ha hatt en begynnelse. Han lånte argumentet fra den kristne filosofen Johannes Filoponos og brukte Aristoteles' egen regel om at noe virkelig uendelig ikke kan finnes, mot Aristoteles' lære om at verden er evig. Kritikere har svart at hvert punkt i fortiden bare ligger et endelig antall år unna oss."
+      }
+    ],
+    receptionAndCritique: "Al-Kindi regnes som grunnleggeren av filosofien på arabisk: Kretsen hans skapte mye av det filosofiske ordforrådet, og oversettelsene derfra ble standardtekster i flere hundre år. Senere filosofer som al-Farabi og Ibn Rushd nevner ham nesten aldri, men de førte videre prosjektet hans med å bygge på greske tekster, og i Europa ble verkene hans om astrologi, optikk og intellektet oversatt til latin, der optikken påvirket blant andre Roger Bacon. Kritikere har pekt på at argumentet hans mot en evig verden ikke skiller godt nok mellom noe som er uendelig her og nå og noe som bare kan fortsette uten ende, og at han tonet ned uenigheten mellom de greske filosofene han bygde på. Mange av de flere hundre skriftene hans gikk dessuten tapt etter hans død."
+  },
+
+  'ibn-khaldun': {
+    philosopherId: "ibn-khaldun",
+    historicalContext: "Ibn Khaldun ble født i Tunis i 1332, i en lærd og mektig familie som på 1200-tallet hadde flyttet fra Sevilla i Spania til Nord-Afrika. I 1349 døde både faren og moren hans i svartedauden. I over tjue år tjente han skiftende herskere i Nord-Afrika og Granada som sekretær, diplomat og minister, og i Fez satt han nesten to år i fengsel fordi han ble mistenkt for å være med på et opprør. I 1375 søkte han tilflukt i borgen Qalʿat ibn Salama i dagens Algerie, og der skrev han Muqaddimah. I 1382 reiste han til Egypt, og i Kairo underviste han og ble flere ganger utnevnt til overdommer. Under beleiringen av Damaskus i 1400–1401 forhandlet han med erobreren Timur Lenk, og han døde i Kairo i 1406.",
+    majorWorks: [
+      {
+        title: "Muqaddimah (Innledningen)",
+        year: 1377,
+        description: "Innledningen til verdenshistorien hans: om feilene historikere gjør, om samhold, om nomader og byfolk, om arbeid, skatter og vitenskaper, og om hvorfor riker vokser og faller. Kom på norsk i to bind i 2012, oversatt fra arabisk av Magid Al-Araki.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013082008145",
+        urlLabel: "Se boka hos Nasjonalbiblioteket (leses bare på biblioteket)"
+      },
+      {
+        title: "Kitab al-ʿIbar (Boken om lærdommene)",
+        description: "Det store historieverket som Muqaddimah er første bok i. Det begynte som en historie om berberne og vokste til en verdenshistorie i sju bøker. Det er fortsatt en viktig kilde til Nord-Afrikas historie."
+      },
+      {
+        title: "al-Taʿrif (selvbiografien)",
+        description: "Ibn Khalduns egen fortelling om livet sitt, med bøkene han leste, lærerne han hadde, oppdragene han fikk og møtet med Timur Lenk utenfor Damaskus. Den regnes som en av de mest detaljerte selvbiografiene fra middelalderens islamske verden."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "De 600 000 soldatene",
+        icon: "🔍",
+        image: "/images/hooks/ibn-khaldun-de-600000-soldatene.webp",
+        description: "Den kjente historikeren al-Masudi og flere andre skrev at Moses talte en hær på over 600 000 soldater blant israelittene. Mange skrev bare tallet av. Ibn Khaldun spurte: Hvor skulle så mange få plass og mat? Og hvordan kan en hær som strekker seg langt forbi det øyet kan se, kjempe sammen, når den ene fløyen ikke vet hva den andre gjør? Har du hørt at alle på skolen var på en fest, og lurt på om det kunne stemme?",
+        takeaway: "Ibn Khaldun mente at en historiker ikke bare skal spørre hvem som forteller noe, men om det i det hele tatt kan ha skjedd. Han sammenlignet med det man visste om andre hærer: Perserriket var mye større enn israelittenes land, men hæren det stilte i et kjent slag, talte rundt 120 000 mann. Tall blir ofte overdrevet, mente han, fordi det er lett å si et stort tall og få gidder å sjekke det."
+      },
+      {
+        title: "Tre generasjoner",
+        icon: "🏰",
+        image: "/images/hooks/ibn-khaldun-tre-generasjoner.webp",
+        description: "Tenk deg en familie som bygger opp noe stort fra ingenting. Besteforeldrene jobber hardt, står sammen og tåler mye. Barna har sett slitet og husker hvorfor de må holde sammen. Barnebarna vokser opp med alt de trenger og har aldri sett det harde livet. Hva skjer når barnebarna tar over?",
+        takeaway: "Ibn Khaldun mente at herskerfamilier går gjennom de samme trinnene. Den første generasjonen kommer fra et hardt liv i ørkenen og har sterkt samhold. Den andre er vant til makt, men husker hvordan det var. Den tredje har glemt det, lever i luksus og må leie andre til å forsvare seg. Derfor varer et rike sjelden mer enn tre generasjoner, omtrent 120 år, mente han."
+      }
+    ],
+    receptionAndCritique: "Ibn Khaldun fikk få etterfølgere i sin egen tid, men osmanske historikere brukte tankene hans på 1600-tallet, og i Europa ble han kjent på 1800-tallet. I dag regnes han som en forløper for sosiologi, historiefilosofi og økonomi, og historikeren Arnold J. Toynbee kalte Muqaddimah det største verket i sitt slag. Allerede i Kairo mente den lærde Ibn Hajar al-Asqalani at verket var uryddig og at forfatteren kunne for lite historie, og senere forskere har vist at han selv gjentok feil fra kildene sine. Han er også kritisert for å beskrive folk sør for Sahara nedsettende, ut fra en teori om at klimaet former både kropp og levemåte."
+  },
+
+  machiavelli: {
+    philosopherId: "machiavelli",
+    historicalContext: "Niccolò Machiavelli ble født i Firenze i 1469, i en gammel florentinsk familie som ikke hørte til de mektigste, og fikk en god utdannelse i latin og antikkens forfattere. Firenze ble republikk i 1494, da den mektige Medici-familien ble drevet ut, og i 1498 ble Machiavelli sekretær i bystatens regjering. I fjorten år reiste han som diplomat til blant andre kongen av Frankrike, keiseren, paven og krigsherren Cesare Borgia, og han bygde opp en hær av Firenzes egne borgere. Italia var på denne tiden splittet i småstater som kjempet mot hverandre, og utenlandske hærer rykket inn i landet. I 1512 kom Medici-familien tilbake med hjelp fra spanske og pavelige soldater, og Machiavelli mistet stillingen, ble feilaktig mistenkt for en sammensvergelse og ble fengslet og torturert. Etterpå trakk han seg tilbake til gården sin utenfor Firenze, der han skrev de bøkene han er kjent for, før han døde i 1527.",
+    majorWorks: [
+      {
+        title: "Fyrsten (Il Principe)",
+        year: 1532,
+        description: "En kort håndbok for en hersker om hvordan man vinner og beholder makt. Machiavelli skrev den i 1513, like etter fengslingen, og tilegnet den Medici-familien, men den ble trykt først i 1532, fem år etter at han døde. Boka sjokkerte fordi den sier at en fyrste noen ganger må bryte løfter og bruke vold for å holde staten sammen.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015030606080",
+        urlLabel: "Les på norsk hos Nasjonalbiblioteket (nb.no)"
+      },
+      {
+        title: "Discorsi (Drøftelser om de ti første bøkene til Titus Livius)",
+        year: 1531,
+        description: "En lang drøfting av den romerske historikeren Livius, der Machiavelli skriver om republikker, frihet og borgernes deltakelse. Mange forskere mener at denne boka viser hans egne politiske meninger bedre enn Fyrsten. Den ble skrevet over flere år etter 1513 og trykt i 1531.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011030308026",
+        urlLabel: "Les bok 1 på norsk hos Nasjonalbiblioteket (nb.no)"
+      },
+      {
+        title: "Krigskunst (Dell'arte della guerra)",
+        year: 1521,
+        description: "En samtale om hvordan en stat bør forsvare seg. Machiavelli mente at en stat bør ha en hær av egne borgere i stedet for leiesoldater. Det var det eneste av de politiske verkene hans som ble trykt mens han levde."
+      },
+      {
+        title: "Mandragola",
+        year: 1524,
+        description: "En satirisk komedie om list og bedrag i Firenze. Den viser at Machiavelli også var en dyktig forfatter av skuespill, og noen forskere leser den som et speil av de politiske bøkene hans."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Elsket eller fryktet?",
+        icon: "👑",
+        image: "/images/hooks/machiavelli-elsket-eller-fryktet.webp",
+        description: "Du blir valgt til kaptein på et lag. Du kan prøve å bli likt av alle ved å si ja til alt, eller du kan sette klare regler og si at den som ikke møter på trening, ikke får spille. Machiavelli stilte det samme spørsmålet om fyrster: er det bedre å være elsket eller fryktet?",
+        takeaway: "Machiavelli svarte at det beste er å være begge deler. Men må man velge, er frykt tryggere, mente han, fordi folk lett svikter en de liker når det lønner seg for dem, mens frykten for straff holder. Samtidig advarte han: en fyrste må aldri bli hatet, og det unngår han ved å la folks eiendom og familier være i fred."
+      },
+      {
+        title: "Striden som skapte frihet",
+        icon: "🏛️",
+        image: "/images/hooks/machiavelli-striden-som-skapte-frihet.webp",
+        description: "Tenk deg to klasser. I den ene bestemmer læreren alt, og det er alltid stille. I den andre krangler elevene ofte med ledelsen om reglene, men ender med nye ordninger som alle kan leve med. Hvilken klasse er friest? Machiavelli stilte et lignende spørsmål om det gamle Roma, der vanlige folk og adelen stadig kom i konflikt.",
+        takeaway: "I Discorsi skrev Machiavelli at de som klandret striden mellom folket og adelen i Roma, tok feil. Det var nettopp denne striden som ga Roma lovene som vernet friheten. Han mente også at folket ofte dømmer klokere og er mer stabilt enn en enkelt fyrste. Derfor regnes han i dag også som en viktig tenker for republikker."
+      }
+    ],
+    receptionAndCritique: "Fyrsten gjorde navnet hans til et skjellsord: i 1559 kom bøkene hans på den katolske kirkens liste over forbudte bøker, og ordet machiavellisk brukes i dag om skruppelløs maktbruk. Men det er en forenkling, for ordtaket om at målet helliggjør midlet står ikke i bøkene hans, og Discorsi viser en tenker som foretrakk republikker og stolte på folket. Han påvirket blant andre Bacon, Spinoza, Rousseau og Hume, og Rousseau leste Fyrsten som en avsløring av hvordan eneherskere egentlig oppfører seg, mens idéhistorikeren Quentin Skinner mener han var en av de første som beskrev den moderne staten. Kritikere som Leo Strauss har likevel kalt ham en lærer i ondskap, fordi han gir råd om løgn og vold uten å ta avstand fra dem."
+  },
+
+  heidegger: {
+    philosopherId: "heidegger",
+    historicalContext: "Født i 1889 i den lille byen Meßkirch i Sør-Tyskland, der faren var tønnemaker og kirketjener i den katolske kirken. Han begynte å studere teologi i Freiburg, men gikk over til filosofi og ble assistent for Edmund Husserl, som hadde grunnlagt fenomenologien. Væren og tid kom ut i 1927 mens han var professor i Marburg, og året etter overtok han Husserls professorat i Freiburg. Kort tid etter at Hitler kom til makten, ble Heidegger i april 1933 valgt til rektor ved universitetet i Freiburg, og i mai samme år meldte han seg inn i nazistpartiet NSDAP. Han gikk av som rektor etter et år, men var medlem av partiet til krigens slutt i 1945. Etter krigen fikk han undervisningsforbud fram til 1949, og han døde i Freiburg i 1976.",
+    majorWorks: [
+      {
+        title: "Væren og tid",
+        year: 1927,
+        description: "Hovedverket, som spør hva det betyr at noe er. Heidegger begynner med mennesket i hverdagen: hvordan vi bruker ting, lever sammen med andre og vet at vi skal dø. Boka ble aldri fullført slik han hadde planlagt. Den kom på norsk i 2007, oversatt av Lars Holm-Hansen.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013101606027",
+        urlLabel: "Se boka hos Nasjonalbiblioteket (leses bare på biblioteket)"
+      },
+      {
+        title: "Brev om humanismen",
+        year: 1947,
+        description: "Et langt brev skrevet i 1946 som svar på spørsmål fra den franske filosofen Jean Beaufret om eksistensialismen, og utgitt året etter. Her tar Heidegger avstand fra måten Jean-Paul Sartre brukte filosofien hans på.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011030908058",
+        urlLabel: "Les på norsk hos Nasjonalbiblioteket (nb.no)"
+      },
+      {
+        title: "Kunstverkets opprinnelse",
+        year: 1950,
+        description: "Skrevet på 1930-tallet og utgitt i 1950. Heidegger mener at et kunstverk ikke bare er pent å se på: det kan åpne en hel verden for oss, og i kunsten kan sannhet skje.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2009031604057",
+        urlLabel: "Les på norsk hos Nasjonalbiblioteket (nb.no)"
+      },
+      {
+        title: "Spørsmålet om teknikken",
+        year: 1954,
+        description: "Holdt som foredrag i München i 1953 og utgitt året etter. Heidegger mente at moderne teknikk endrer måten vi ser verden på: alt, også naturen og menneskene, blir sett på som et lager av ressurser som skal være klare til bruk.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017052207379",
+        urlLabel: "Les på norsk hos Nasjonalbiblioteket (nb.no)"
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Hammeren som går i stykker",
+        icon: "🔨",
+        image: "/images/hooks/heidegger-hammeren-som-gar-i-stykker.webp",
+        description: "Du sykler til skolen og tenker på alt annet enn sykkelen. Pedalene, styret og bremsene merker du nesten ikke, de er bare en del av turen. Så hopper kjedet av, og plutselig står du og ser på sykkelen som en rar ting av metall. Heidegger brukte selv en hammer som eksempel: så lenge den virker, tenker snekkeren på spikeren og huset, ikke på hammeren.",
+        takeaway: "Heidegger mente at vi først og fremst møter ting ved å bruke dem, som en del av noe vi holder på med. Å se på noe som et objekt med egenskaper kommer etterpå, ofte når noe svikter. Derfor mente han at filosofene tok feil når de begynte med en tilskuer som studerer ting utenfra."
+      },
+      {
+        title: "Rhinen og kraftverket",
+        icon: "🌊",
+        image: "/images/hooks/heidegger-rhinen-og-kraftverket.webp",
+        description: "Heidegger skrev om elva Rhinen. En gammel trebro har i hundrevis av år gått over elva og bundet de to breddene sammen. Et vannkraftverk er noe annet: der blir elva bygd inn i kraftverket og blir en leverandør av vanntrykk og strøm. Kjenner du igjen tanken når en skog bare blir sett på som tømmer, eller en fin utsikt bare som noe å ta bilde av?",
+        takeaway: "Heidegger mente at moderne teknikk ikke bare er verktøy, men en måte å se verden på: alt, også naturen og vi selv, blir et lager av ressurser som skal stå klare til bruk. Faren er at vi glemmer andre måter å møte verden på, slik en dikter eller en bonde kunne gjøre det."
+      }
+    ],
+    receptionAndCritique: "Regnes som en av de mest betydningsfulle filosofene på 1900-tallet, med stor innflytelse på fenomenologi, hermeneutikk, eksistensialisme, teologi, psykologi og kunstfilosofi; blant elevene hans var Hannah Arendt og Hans-Georg Gadamer. Mange kritiserer språket hans for å være svært tungt og uklart, og noen mener den sene filosofien om væren nærmer seg mystikk. Han var medlem av nazistpartiet fra 1933 til 1945, støttet Hitler offentlig mens han var rektor, og tok aldri offentlig avstand fra dette etter krigen. Da notatbøkene hans, de såkalte «svarte heftene», ble utgitt fra 2014, viste de antisemittiske uttalelser, og forskere er fortsatt uenige om hvor mye dette preger selve filosofien hans."
+  },
+
+  camus: {
+    philosopherId: "camus",
+    historicalContext: "Albert Camus ble født i 1913 i Mondovi i det franske Algerie. Faren falt i første verdenskrig året etter, og Camus vokste opp i stor fattigdom hos moren i arbeiderbydelen Belcourt i Alger. Som 17-åring fikk han tuberkulose, og senere studerte han filosofi ved universitetet i Alger, der han skrev avhandling om Plotin og Augustin. Under andre verdenskrig var han med i den franske motstandsbevegelsen og ble redaktør for den illegale avisen Combat. Under Algeriekrigen på 1950-tallet tok han til orde for en våpenhvile som skulle skåne sivile, men ingen av sidene ville lytte. Han fikk Nobelprisen i litteratur i 1957, bare 44 år gammel, og omkom i en bilulykke i 1960.",
+    majorWorks: [
+      {
+        title: "Den fremmede (L'Étranger)",
+        year: 1942,
+        description: "Debutromanen om Meursault, en ung mann i Alger som lever fra øyeblikk til øyeblikk uten å tenke mye over livet sitt. Etter et meningsløst drap på en strand blir han dømt, og først i fengselet blir han fullt bevisst sitt eget liv. Boka gjorde Camus kjent med en gang.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010062406153",
+        urlLabel: "Les på norsk hos Nasjonalbiblioteket (nb.no)"
+      },
+      {
+        title: "Myten om Sisyfos (Le Mythe de Sisyphe)",
+        year: 1942,
+        description: "Essayet om det absurde. Det åpner med det Camus kalte filosofiens grunnleggende spørsmål: om livet er verdt å leve. Camus avviser både å gi opp og å flykte inn i håp om et annet liv, og ender med den greske myten om Sisyfos.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011112508083",
+        urlLabel: "Se boka hos Nasjonalbiblioteket (leses bare på biblioteket)"
+      },
+      {
+        title: "Pesten (La Peste)",
+        year: 1947,
+        description: "Roman om en pestepidemi i den algeriske byen Oran. Byen stenges, og en gruppe frivillige rundt legen Rieux kjemper sammen mot sykdommen. Camus sa selv at boka handler om motstandskampen mot nazismen, men den kan også leses om enhver katastrofe som setter mennesker på prøve.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008112500117",
+        urlLabel: "Les på norsk hos Nasjonalbiblioteket (nb.no)"
+      },
+      {
+        title: "Opprøreren (L'Homme révolté)",
+        year: 1951,
+        description: "Det filosofiske hovedverket om opprør og politisk vold. Camus skiller mellom opprøret, som sier nei til urett, og revolusjonen, som er villig til å drepe for en tenkt perfekt framtid. Kritikken av kommunismen i boka førte til bruddet med Sartre.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010030903038",
+        urlLabel: "Les på norsk hos Nasjonalbiblioteket (nb.no)"
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Sisyfos og steinen",
+        icon: "🪨",
+        image: "/images/hooks/camus-sisyfos-og-steinen.webp",
+        description: "I gresk mytologi ble Sisyfos straffet av gudene. Han måtte rulle en tung stein opp en bakke, men like før han nådde toppen, rullet steinen ned igjen. Slik skulle det fortsette i all evighet. Camus ber oss se på Sisyfos i det øyeblikket han går ned bakken for å begynne på nytt. Hva tenker han da?",
+        takeaway: "Camus mente at Sisyfos er sterkere enn steinen sin i det øyeblikket han ser situasjonen klart og likevel går videre. Oppgaven blir hans egen. Selve kampen opp mot toppen er nok til å fylle et menneskehjerte, og derfor mente Camus at vi må tenke oss Sisyfos som lykkelig."
+      },
+      {
+        title: "Journalisten som ville rømme",
+        icon: "🚪",
+        image: "/images/hooks/camus-journalisten-som-ville-romme.webp",
+        description: "I romanen Pesten blir byen Oran stengt på grunn av en epidemi. Journalisten Rambert er bare på besøk og vil hjem til kjæresten sin i Paris, så han legger planer om å smugle seg ut. Samtidig jobber legen Rieux og en gruppe frivillige dag og natt med de syke. Til slutt får Rambert sjansen til å rømme. Hva ville du gjort?",
+        takeaway: "Rambert velger å bli og hjelpe til, fordi han ville skamme seg hvis han dro. Camus viste opprøret mot det meningsløse som noe vi gjør sammen: ingen store heltedåder, bare å gjøre jobben side om side med andre og vite at det ikke finnes noen garanti for å vinne."
+      }
+    ],
+    receptionAndCritique: "Camus er en av Frankrikes mest leste forfattere, og han regnes ofte med blant eksistensialistene, selv om han avviste den merkelappen og heller kalte seg forfatter enn filosof. Etter en skarp kritikk av Opprøreren i Sartres tidsskrift Les Temps modernes brøt de to vennene i 1952, og kritikere har ment at Camus i boka bare så volden hos kommunistene og overså kolonialismen. Filosofer har også innvendt at han ofte påstår mer enn han argumenterer for. Postkoloniale kritikere som Edward Said har pekt på at de arabiske personene i romanene hans nesten aldri får navn eller stemme, og den algeriske forfatteren Kamel Daoud har skrevet historien i Den fremmede på nytt fra offerets side."
+  },
+
   konfucius: {
     philosopherId: 'konfucius',
     historicalContext:
