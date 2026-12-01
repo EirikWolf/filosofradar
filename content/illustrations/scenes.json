@@ -905,7 +905,9 @@
       "file": "du-bois-visittkortet",
       "philosopherId": "du-bois",
       "experiment": "Visittkortet",
-      "prompt": "A small one-room wooden schoolhouse in the green hills of western Massachusetts in the 1870s, with simple wooden desks, a cast-iron stove and sunlight through tall windows. White schoolchildren in plain 1870s clothing, girls in long dresses and pinafores, boys in jackets and knee breeches, cheerfully swap small blank cards decorated with painted flowers. A small Black boy of about eight, neatly dressed, holds out his card to a tall girl who is new in the class; she turns her head away with one cold glance. Contrast between the merry swapping around them and the boy standing alone with his outstretched hand. Quiet, poignant mood."
+      "prompt": "A small one-room wooden schoolhouse in the green hills of western Massachusetts in the 1870s, with wooden desks, a cast-iron stove and tall windows. White schoolchildren in plain 1870s clothing happily swap small cards painted with flowers at their desks. In the foreground, a small Black boy of about eight, neatly dressed, holds out his card to a girl of his own age. She refuses it: her hands are clasped firmly behind her back, her chin is raised and her face is turned sharply away from him. The boy stands alone with his card still held out. Quiet, poignant mood.",
+      "seed": 6029,
+      "model": "qwen"
     },
     {
       "file": "du-bois-fra-dor-til-dor",
@@ -965,7 +967,9 @@
       "file": "nussbaum-to-jenter-i-samme-by",
       "philosopherId": "nussbaum",
       "experiment": "To jenter i samme by",
-      "prompt": "Early morning in a dusty present-day town with new concrete buildings and construction cranes on the horizon, signs of a growing economy. In the foreground, two girls of the same age, about twelve. One walks in a school uniform with a backpack toward a bright schoolyard where children play. The other stands in a plain dress by a doorway, carrying a heavy water jug and a broom, quietly watching the school. Warm light falls on the schoolyard, the doorway lies in shadow. Calm, dignified, thoughtful mood."
+      "prompt": "Early morning in a dusty present-day town with new plain concrete buildings with blank walls and construction cranes on the horizon, signs of a growing economy. In the foreground, two girls of the same age, about twelve. One walks in a school uniform with a backpack toward a bright schoolyard where children play. The other stands in a plain dress by a doorway, carrying a heavy water jug and a broom, quietly watching the school. Warm light falls on the schoolyard, the doorway lies in shadow. Calm, dignified, thoughtful mood. No signs, no writing anywhere.",
+      "seed": 4471,
+      "model": "qwen"
     },
     {
       "file": "nussbaum-skolen-som-bare-ville-lonne-seg",
