@@ -1,0 +1,72 @@
+{
+  "id": "nkrumah",
+  "name": "Kwame Nkrumah",
+  "nameOriginal": "Kwame Nkrumah",
+  "born": {
+    "year": 1909,
+    "approx": false
+  },
+  "died": {
+    "year": 1972,
+    "approx": false
+  },
+  "tradition": "african",
+  "schools": [
+    "panafrikanisme",
+    "afrikansk sosialisme",
+    "antikolonialisme"
+  ],
+  "themes": {
+    "ethics": 3,
+    "metaphysics": 2,
+    "knowledge": 1,
+    "politics": 5,
+    "logic": 1,
+    "mind": 2,
+    "meaning": 2,
+    "beauty": 1
+  },
+  "themeNotes": "Nkrumah var først og fremst en politisk tenker som ville frigjøre og samle Afrika, og som viste hvordan et land kan styres utenfra selv etter at det er blitt selvstendig (samfunn og politikk). I boka Consciencism ga han frigjøringen et filosofisk grunnlag med vekt på fellesskap og likhet mellom mennesker (etikk).",
+  "keyIdeas": [
+    {
+      "title": "Fri på papiret",
+      "text": "Nkrumah mente at kolonitiden ikke var over bare fordi et land hadde fått eget flagg og egen president. Hvis utenlandske selskaper, banker og stormakter bestemte over økonomien, ble også politikken styrt utenfra. Han kalte dette nykolonialisme og skrev en hel bok om det i 1965."
+    },
+    {
+      "title": "Afrika må forenes",
+      "text": "Nkrumah mente at mange små afrikanske stater hver for seg ville bli for svake mot stormaktene og de store selskapene. Bare et samlet Afrika med felles styre kunne bli virkelig fritt. Som Ghanas leder arbeidet han for dette, og han var med på å grunnlegge Organisasjonen for afrikansk enhet i 1963."
+    },
+    {
+      "title": "En egen filosofi for et fritt Afrika",
+      "text": "Afrika var preget av egne tradisjoner, av islam og av europeisk kristendom og tenkning. I boka Consciencism (1964) ville Nkrumah verken kopiere Europa eller drømme seg tilbake til fortiden. Han ville bygge på gamle afrikanske verdier som fellesskap og likhet, og han så sosialismen som en moderne form for de samme verdiene."
+    }
+  ],
+  "quote": {
+    "text": "Kjernen i nykolonialismen er at staten som er underlagt den, i teorien er uavhengig og har alle de ytre kjennetegnene på internasjonal suverenitet. I virkeligheten styres det økonomiske systemet, og dermed også politikken, utenfra.",
+    "work": "Neo-Colonialism: The Last Stage of Imperialism (1965), innledningen",
+    "source": "https://en.wikipedia.org/wiki/Neocolonialism",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Kan et land være fritt på papiret, men styrt av andre i praksis? Hvordan kunne du merket forskjellen?",
+  "influencedBy": [
+    "marx",
+    "du-bois"
+  ],
+  "wikidata": "Q8620",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Kwame_Nkrumah"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Kwame_Nkrumah"
+    },
+    {
+      "label": "Wikipedia (engelsk)",
+      "url": "https://en.wikipedia.org/wiki/Kwame_Nkrumah"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}

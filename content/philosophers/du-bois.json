@@ -1,0 +1,73 @@
+{
+  "id": "du-bois",
+  "name": "W.E.B. Du Bois",
+  "nameOriginal": "William Edward Burghardt Du Bois",
+  "born": {
+    "year": 1868,
+    "approx": false
+  },
+  "died": {
+    "year": 1963,
+    "approx": false
+  },
+  "tradition": "americas",
+  "schools": [
+    "sosiologi",
+    "panafrikanisme",
+    "sosialisme"
+  ],
+  "themes": {
+    "ethics": 4,
+    "metaphysics": 2,
+    "knowledge": 4,
+    "politics": 5,
+    "logic": 1,
+    "mind": 4,
+    "meaning": 3,
+    "beauty": 3
+  },
+  "themeNotes": "Du Bois var mest opptatt av rasisme og kampen for like rettigheter (politikk), og av hvordan det føles å se seg selv gjennom andres forakt (sinn). Som sosiolog spurte han hvordan vi får sikker kunnskap om samfunnet (erkjennelse), og han skrev om musikk, kunst og tro (skjønnhet, mening).",
+  "keyIdeas": [
+    {
+      "title": "Dobbel bevissthet",
+      "text": "Du Bois beskrev hvordan det føles å vokse opp i et samfunn som ser ned på deg. Du begynner å se deg selv gjennom andres øyne og måle deg med deres målestokk. Svarte amerikanere kjente seg både som amerikanere og som svarte, men samfunnet lot ikke de to delene gå sammen. Du Bois ville at man skulle kunne være begge deler uten å bli stengt ute."
+    },
+    {
+      "title": "Sløret",
+      "text": "Du Bois brukte bildet av et slør for skillet mellom svarte og hvite i USA. Sløret gjør at de hvite ikke ser menneskene på den andre siden ordentlig. Men de som lever bak sløret, får et slags dobbelt blikk: De kjenner både sin egen verden og de hvites. Han mente at fargelinjen, skillet mellom folk etter hudfarge, var det store problemet i det 20. århundre."
+    },
+    {
+      "title": "Fakta mot fordommer",
+      "text": "Mange hvite trodde at fattigdom blant svarte skyldtes hudfargen. Du Bois gikk fra dør til dør i Philadelphia og samlet fakta. Han viste at årsakene var diskriminering i arbeidslivet, høye husleier og ettervirkningene av slaveriet. Senere mente han at fakta ikke var nok: Folk måtte også handle etter sannheten."
+    }
+  ],
+  "quote": {
+    "text": "Det er en underlig følelse, denne doble bevisstheten, denne følelsen av alltid å se seg selv gjennom andres øyne, av å måle sin sjel med målebåndet til en verden som ser på med moret forakt og medlidenhet.",
+    "work": "The Souls of Black Folk (1903), kapittel 1, «Of Our Spiritual Strivings»",
+    "source": "https://plato.stanford.edu/entries/double-consciousness/",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Har du merket at du endret deg fordi du tenkte på hvordan andre så på deg? Hva gjør det med et menneske som alltid må gjøre det?",
+  "influencedBy": [
+    "hegel",
+    "marx",
+    "william-james"
+  ],
+  "wikidata": "Q158060",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/W.E.B._Du_Bois"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/W.E.B._Du_Bois"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/dubois/"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}

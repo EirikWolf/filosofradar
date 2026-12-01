@@ -443,6 +443,14 @@
     {
       "text": "Du er bare sur fordi du fikk dårlig karakter.",
       "reason": "Eksempelsetning eller tenkt replikk, ikke tillagt en person"
+    },
+    {
+      "text": "Vi må gjøre det slik, fordi min religion sier det.",
+      "reason": "Eksempelsetning eller tenkt replikk, ikke tillagt en person"
+    },
+    {
+      "text": "Vi må gjøre det slik, fordi da kan alle være med.",
+      "reason": "Eksempelsetning eller tenkt replikk, ikke tillagt en person"
     }
   ],
   "unsourced": []

@@ -1,0 +1,74 @@
+{
+  "id": "rawls",
+  "name": "John Rawls",
+  "nameOriginal": "John Bordley Rawls",
+  "born": {
+    "year": 1921,
+    "approx": false
+  },
+  "died": {
+    "year": 2002,
+    "approx": false
+  },
+  "tradition": "americas",
+  "schools": [
+    "politisk liberalisme",
+    "kontraktsteori",
+    "analytisk filosofi"
+  ],
+  "themes": {
+    "ethics": 4,
+    "metaphysics": 1,
+    "knowledge": 2,
+    "politics": 5,
+    "logic": 2,
+    "mind": 1,
+    "meaning": 2,
+    "beauty": 0
+  },
+  "themeNotes": "Rawls var først og fremst opptatt av hvordan et rettferdig samfunn skal innrettes (samfunn og politikk), og han bygde teorien som et alternativ til utilitarismen (etikk). Metoden hans, reflektert likevekt, handler om hvordan vi kan begrunne moralske prinsipper, og den senere filosofien hans tar på alvor at folk er uenige om religion og livssyn.",
+  "keyIdeas": [
+    {
+      "title": "Uvitenhetens slør",
+      "text": "Tenk deg at du skal lage reglene for et samfunn, men uten å vite hvem du blir der: rik eller fattig, frisk eller syk, hvilken religion eller hudfarge du får. Rawls mente at reglene vi ville valgt bak et slikt slør av uvitenhet, er de rettferdige, fordi ingen da kan lage regler som bare passer dem selv."
+    },
+    {
+      "title": "Forskjellsprinsippet",
+      "text": "Først må alle ha de samme grunnleggende frihetene, som ytringsfrihet og trosfrihet, og rettferdige sjanser til utdanning og jobb. Forskjeller i lønn og formue er bare rettferdige hvis de også gjør det best mulig for dem som har minst. Høyere lønn kan for eksempel være greit hvis den får folk til å bruke talentene sine til fordel for alle."
+    },
+    {
+      "title": "Enige om reglene, uenige om livet",
+      "text": "I et fritt samfunn vil folk alltid være uenige om religion og om hva et godt liv er. I Political Liberalism (1993) mente Rawls at politikken derfor må bygge på grunner som alle rimelige borgere kan godta. Da kan kristne, muslimer og ikke-troende slutte opp om de samme grunnreglene, hver av sine egne grunner."
+    }
+  ],
+  "quote": {
+    "text": "Rettferdighet er den fremste dyden for samfunnets institusjoner, slik sannhet er det for tankesystemer.",
+    "work": "A Theory of Justice (1971), kapittel 1, § 1",
+    "source": "https://en.wikipedia.org/wiki/Justice",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Hvis du ikke visste om du ville bli født rik eller fattig, frisk eller syk, hvordan ville du ønsket at samfunnet var innrettet?",
+  "influencedBy": [
+    "locke",
+    "rousseau",
+    "kant",
+    "mill"
+  ],
+  "wikidata": "Q172544",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/John_Rawls"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/John_Rawls"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rawls/"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}
