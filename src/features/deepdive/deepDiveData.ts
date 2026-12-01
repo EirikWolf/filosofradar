@@ -3249,7 +3249,7 @@ export const PHILOSOPHER_DEEP_DIVES: Record<string, PhilosopherDeepDive> = {
       },
     ],
     receptionAndCritique:
-      "Regnes som en av Japans dypeste og mest originale tenkere gjennom tidene; Martin Heidegger skal ha uttalt at Dōgens tekster uttrykte nøyaktig hva han selv forsøkte å si i Væren og tid. Kritisert i samtiden av eldre maktklostre i Kyoto som forsøkte å brenne ned hans tempel.",
+      "Regnes som en av Japans dypeste og mest originale tenkere gjennom tidene, og i nyere tid er tankene hans om tid og væren blitt sammenlignet med Martin Heideggers. Kritisert i samtiden av eldre maktklostre i Kyoto som forsøkte å brenne ned hans tempel.",
   },
 
   kukai: {
