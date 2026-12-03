@@ -24,6 +24,14 @@ updates:
       # UTLØSER: løft typene i samme endring som node-version i ci.yml.
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
+      # TypeScript 7 er skrevet om i Go med nytt API, og typescript-eslint
+      # godtar bare typescript <6.1.0 (også canary per 2026-12-03). #75 stoppet
+      # derfor på npm ci. Minor/patch slipper (B-022).
+      #
+      # UTLØSER: fjern regelen når `npm view typescript-eslint peerDependencies`
+      # godtar typescript 7.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
     groups:
       # Sikkerhetsoppdateringer samles i én PR så de kan vurderes samlet.
       sikkerhetsoppdateringer:
