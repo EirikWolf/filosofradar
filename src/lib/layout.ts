@@ -46,6 +46,13 @@ export function getDeathYear(p: Philosopher): number | undefined {
 }
 
 /**
+ * Hvor mange år fram eller tilbake kollisjonshåndteringen kan flytte en stjerne radialt.
+ * Med ±25 år kan to filosofer i samme sektor som er født minst 50 år fra hverandre,
+ * aldri bytte plass. Der det er for trangt, står stjernene tettere i stedet (B-023).
+ */
+export const CHRONOLOGY_WINDOW_YEARS = 25;
+
+/**
  * Beregner euklidsk avstand mellom to punkter.
  */
 function distance(x1: number, y1: number, x2: number, y2: number): number {
@@ -63,8 +70,11 @@ function distance(x1: number, y1: number, x2: number, y2: number): number {
  * 2. Start med sektorens midtvinkel for tradisjonen.
  * 3. Hvis filosofer i samme tradisjon har nærliggende årstall,
  *    spres de vifteformet i vinkel innenfor sektorens grenser.
- * 4. Kjører en deterministisk frastøtning (relaxation) for å garantere
- *    at ingen stjerner havner for tett sammen (< minDistance).
+ * 4. Kjører en deterministisk frastøtning (relaxation) som skyver stjerner
+ *    som står nærmere enn minDistance, fra hverandre. Radialt får en stjerne
+ *    bare flytte seg innenfor ±CHRONOLOGY_WINDOW_YEARS fra fødselsåret, så
+ *    tidsrekkefølgen holder. Der det er for trangt, kan avstanden bli mindre
+ *    enn minDistance (B-023).
  */
 export function computeRadarLayout(
   philosophers: Philosopher[],
@@ -115,6 +125,9 @@ export function computeRadarLayout(
       deathYear?: number;
       radius: number;
       angleDeg: number;
+      /** Innerste og ytterste radius tidsvinduet tillater. */
+      innerLimit: number;
+      outerLimit: number;
     }[] = [];
 
     // Vifte-mønster for alternering (0, -1, +1, -2, +2, ...)
@@ -150,17 +163,33 @@ export function computeRadarLayout(
       if (initialAngle < minAngle) initialAngle = minAngle;
       if (initialAngle > maxAngle) initialAngle = maxAngle;
 
-      // Svak radial forskyvning når stjerner er i tett klynge for å unngå overlapp i 2D
-      const radialOffsets = [0, -5, 5, -9, 9, -12, 12];
-      const radialStagger = clusterIndex > 0 ? radialOffsets[clusterIndex % radialOffsets.length] : 0;
-      const initialRadius = Math.max(minRadius, Math.min(maxRadius, radius + radialStagger));
+      // Stjernen starter på sitt eget årstall. Faste radiale trinn i klynger flyttet
+      // før stjerner innover uavhengig av fødselsår og ga feil rekkefølge (B-023).
+      const innerLimit = radiusForYear(
+        birthYear - CHRONOLOGY_WINDOW_YEARS,
+        scaleMode,
+        minRadius,
+        maxRadius,
+        minYear,
+        maxYear,
+      );
+      const outerLimit = radiusForYear(
+        birthYear + CHRONOLOGY_WINDOW_YEARS,
+        scaleMode,
+        minRadius,
+        maxRadius,
+        minYear,
+        maxYear,
+      );
 
       pointsInSector.push({
         philosopher: p,
         birthYear,
         deathYear,
-        radius: initialRadius,
+        radius,
         angleDeg: initialAngle,
+        innerLimit,
+        outerLimit,
       });
     }
 
@@ -179,25 +208,24 @@ export function computeRadarLayout(
           if (dist < minDistance && dist > 0.001) {
             const neededDist = minDistance - dist;
 
-            // 1. Juster vinkel
+            // 1. Juster vinkel. Står den ene stjernen mot sektorkanten, tar den andre
+            //    resten av flyttingen. Ellers blir par ved kanten stående oppå hverandre.
             const neededDeg = (neededDist / Math.max(p1.radius, p2.radius)) * (180 / Math.PI) * 0.6;
-            if (p1.angleDeg <= p2.angleDeg) {
-              p1.angleDeg = Math.max(minAngle, p1.angleDeg - neededDeg);
-              p2.angleDeg = Math.min(maxAngle, p2.angleDeg + neededDeg);
-            } else {
-              p1.angleDeg = Math.min(maxAngle, p1.angleDeg + neededDeg);
-              p2.angleDeg = Math.max(minAngle, p2.angleDeg - neededDeg);
-            }
+            const [lower, upper] = p1.angleDeg <= p2.angleDeg ? [p1, p2] : [p2, p1];
+            const roomDown = lower.angleDeg - minAngle;
+            const roomUp = maxAngle - upper.angleDeg;
+            let down = Math.min(roomDown, neededDeg);
+            let up = Math.min(roomUp, neededDeg);
+            if (down < neededDeg) up = Math.min(roomUp, 2 * neededDeg - down);
+            if (up < neededDeg) down = Math.min(roomDown, 2 * neededDeg - up);
+            lower.angleDeg -= down;
+            upper.angleDeg += up;
 
-            // 2. Juster radius forsiktig i 2D
+            // 2. Juster radius forsiktig, men bare innenfor tidsvinduet
             const dr = neededDist * 0.45;
-            if (p1.radius <= p2.radius) {
-              p1.radius = Math.max(minRadius, p1.radius - dr);
-              p2.radius = Math.min(maxRadius, p2.radius + dr);
-            } else {
-              p1.radius = Math.min(maxRadius, p1.radius + dr);
-              p2.radius = Math.max(minRadius, p2.radius - dr);
-            }
+            const [inner, outer] = p1.radius <= p2.radius ? [p1, p2] : [p2, p1];
+            inner.radius = Math.max(inner.innerLimit, inner.radius - dr);
+            outer.radius = Math.min(outer.outerLimit, outer.radius + dr);
 
             moved = true;
           }

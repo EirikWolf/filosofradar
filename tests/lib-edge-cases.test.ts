@@ -90,9 +90,10 @@ describe('Knekkpunktene i den komprimerte skalaen (M06)', () => {
 });
 
 describe('Radaroppsett med fasit (M11)', () => {
-  // Fasiten er dagens oppsett for de tre greske filosofene alene, regnet ut
-  // 2026-11-21. Determinismetesten i layout.test sammenligner bare to kjøringer
-  // med hverandre; denne fanger at sorteringen i sektoren snus eller endres.
+  // Fasiten er oppsettet for de tre greske filosofene alene. Determinismetesten i
+  // layout.test sammenligner bare to kjøringer med hverandre; denne fanger at
+  // sorteringen i sektoren snus eller endres. Regnet ut 2026-11-21 og på nytt
+  // 2026-12-05 etter B-023: før stod Platon innenfor Sokrates.
   it('plasserer Sokrates, Platon og Aristoteles på kjente punkter', () => {
     const trio = philosophers.filter((p) => ['sokrates', 'platon', 'aristoteles'].includes(p.id));
     const points = computeRadarLayout(trio, {
@@ -105,9 +106,9 @@ describe('Radaroppsett med fasit (M11)', () => {
     });
     const at = Object.fromEntries(points.map((p) => [p.id, [+p.x.toFixed(1), +p.y.toFixed(1)]]));
     expect(at).toEqual({
-      sokrates: [448.2, 460.1],
-      platon: [455.7, 445.8],
-      aristoteles: [445.8, 477.1],
+      sokrates: [447.1, 457],
+      platon: [462.5, 452.5],
+      aristoteles: [443.1, 473.1],
     });
   });
 });
