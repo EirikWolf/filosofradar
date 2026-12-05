@@ -80,9 +80,10 @@ describe('Radaren', () => {
     return pt.radius;
   };
 
-  // Kollisjonshåndteringen flytter stjerner radialt når de står tett. I antikken, der den
-  // komprimerte skalaen gir lite plass, er forskyvningen målt til omkring ±20 px, som
-  // tilsvarer et par hundre år (2026-11-30). Testen sammenlignet før Gargi med Sokrates,
+  // Kollisjonshåndteringen flyttet stjerner radialt når de stod tett. I antikken, der den
+  // komprimerte skalaen gir lite plass, var forskyvningen målt til omkring ±20 px, som
+  // tilsvarer et par hundre år (2026-11-30). Fra B-023 (2026-12-05) får en stjerne bare
+  // flytte seg ±25 år, så kravet under holder med god margin. Testen sammenlignet før Gargi med Sokrates,
   // som er født 230 år senere, men bare 15 px lenger ut. Da Thales og Demokrit kom inn i
   // den greske sektoren, ble Sokrates dyttet innenfor Gargi. Sammenligningen er derfor
   // mot alle som er født mer enn 300 år etter Gargi.

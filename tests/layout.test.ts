@@ -49,14 +49,21 @@ describe('layout.ts', () => {
     }
   });
 
-  it('ingen filosofer i samme tradisjon krasjer oppå hverandre (minDistance)', () => {
+  // Tidsrekkefølgen går foran minsteavstanden (B-023). I klassisk Hellas er ti
+  // filosofer født i løpet av 240 år, og der får de ikke full avstand uten å bytte plass.
+  // Hvor tett de da står, sjekker radar-chronology.test.ts.
+  const CLASSICAL_GREECE_END = -350;
+  const inClassicalGreece = (p: { tradition: string; birthYear: number }) =>
+    p.tradition === 'greek-roman' && p.birthYear < CLASSICAL_GREECE_END;
+
+  it('ingen filosofer i samme tradisjon krasjer oppå hverandre (minDistance), utenom klassisk Hellas', () => {
     const points = computeRadarLayout(philosophers, { ...options, minDistance: 14 });
     // Sjekk alle par innenfor samme tradisjon
     for (let i = 0; i < points.length; i++) {
       for (let j = i + 1; j < points.length; j++) {
         const p1 = points[i];
         const p2 = points[j];
-        if (p1.tradition === p2.tradition) {
+        if (p1.tradition === p2.tradition && !(inClassicalGreece(p1) && inClassicalGreece(p2))) {
           const dx = p1.x - p2.x;
           const dy = p1.y - p2.y;
           const dist = Math.sqrt(dx * dx + dy * dy);

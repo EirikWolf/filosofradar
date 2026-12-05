@@ -2,6 +2,7 @@ import React, { useState, useMemo, useEffect, useRef, useCallback } from 'react'
 import type { Philosopher, ThemeId } from '../../schemas/philosopher';
 import { TRADITION_SECTOR_ORDER, getSectorAngles, polarToCartesian, radiusForYear } from '../../lib/polar';
 import { computeRadarLayout, type RadarPoint } from '../../lib/layout';
+import { RADAR_GEOMETRY } from './radarGeometry';
 import { AXIS_END_YEAR, AXIS_START_YEAR, axisStartYear, type ScaleMode } from '../../lib/timeScale';
 import {
   formatYear,
@@ -49,10 +50,7 @@ export const RadarView: React.FC<RadarViewProps> = ({
   focusPhilosopherId,
 }) => {
   // Radargeometri
-  const cx = 400;
-  const cy = 400;
-  const minRadius = 55;
-  const maxRadius = 345;
+  const { cx, cy, minRadius, maxRadius } = RADAR_GEOMETRY;
 
   // Visnings- og filter-tilstander
   const [scaleMode, setScaleMode] = useState<ScaleMode>('compressed');
@@ -109,14 +107,7 @@ export const RadarView: React.FC<RadarViewProps> = ({
 
   // Beregn deterministiske stjerneposisjoner
   const radarPoints = useMemo<RadarPoint[]>(() => {
-    return computeRadarLayout(philosophers, {
-      cx,
-      cy,
-      minRadius,
-      maxRadius,
-      scaleMode,
-      minDistance: 14.5,
-    });
+    return computeRadarLayout(philosophers, { ...RADAR_GEOMETRY, scaleMode });
   }, [philosophers, scaleMode]);
 
   // Kart over poeng etter id for rask oppslag

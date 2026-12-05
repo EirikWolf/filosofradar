@@ -24,6 +24,9 @@
   (f.eks. gresk – islamsk – europeisk).
 - **Punktets plassering:** radius = fødselsår (eller midten av levetiden – velg i fase 4 og loggfør),
   vinkel = tradisjon + liten spredning for å unngå overlapp (deterministisk, ikke tilfeldig per lasting).
+  Står stjerner for tett, kan de også flyttes radialt, men bare ±25 år fra fødselsåret. Lenger ut betyr derfor
+  alltid senere for filosofer i samme sektor som er født minst 50 år fra hverandre. Der det er for trangt, som i
+  klassisk Hellas, står stjernene tettere enn ønsket i stedet (B-023).
 - **Tidsskala:** filosofene er tett i nyere tid. Standard er en **komprimert skala** (f.eks. kvadratrot eller stykkevis lineær),
   med en bryter for «ærlig lineær skala» og en kort forklaring på forskjellen. Dette er et poeng i seg selv.
   Aksen starter i 650 f.Kr. Den komprimerte skalaen har i tillegg et smalt forsegment (5 %) tilbake til den eldste
