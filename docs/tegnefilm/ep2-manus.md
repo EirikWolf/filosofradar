@@ -178,13 +178,13 @@ tegnet i den samme flate stilen. [10]
 > **MAJA** *(V.O.)*
 > Han peker opp, og han holder hånden flatt ned. Det er jo bildet i boka.
 
-## 5. INT. KJØKKENTRAPPA – FREDAG KVELD *(ca. 40 s)*
+## 5. INT. HOVEDTRAPPA – FREDAG KVELD *(ca. 40 s)*
 
 **BILDE:** Lyden av en fest fra stua. På kjøkkenbenken står tre tomme
 pizzafat.
 
-**BILDE:** Maja sitter på det nederste trinnet i trappa med en pizzaskive.
-Platon setter seg ved siden av henne og ser kritisk på skiva si.
+**BILDE:** Maja sitter på det nederste trinnet i hovedtrappa med en
+pizzaskive. Platon setter seg ved siden av henne og ser kritisk på skiva si.
 
 > **PLATON**
 > En god kopi.
@@ -214,8 +214,13 @@ ord, og det er det som gjør at rommet tømmes.
 
 ## 6. REPETISJONSSCENEN – NATT *(ca. 25 s)*
 
-**BILDE:** Maja ligger i senga med lukkede øyne. Bildet skifter til
-skissestilen med gull-linjer.
+**BILDE:** Maja ligger i senga. Nærbilde: hun lukker øynene.
+
+> **MAJA** *(V.O., rolig)*
+> Før jeg sovner, går jeg gjennom huset i hodet.
+
+**BILDE:** Bildet blekner mot papiret, og skissestilen med gull-linjer dukker
+fram av det, slik som i episode 1.
 
 **BILDE (skisse):** Gangen. Skohylla med leirbegeret.
 
@@ -225,14 +230,21 @@ skissestilen med gull-linjer.
 **BILDE (skisse):** Kjelleren. Lampa og skyggen av en sirkel på muren.
 
 > **MAJA** *(V.O.)*
-> Kjelleren. Platon. *Skyggene er kopier, idéene er det virkelige. Å lære er
-> å minnes.*
+> Kjelleren. Platon. *Skyggene er kopier, idéene er det virkelige.* Nå skjønner
+> jeg den.
 
 **BILDE (skisse):** Kjøkkenet. En flat hånd på benken, og alt rundt den er
 uklart.
 
 > **MAJA** *(V.O.)*
-> Kjøkkenet. Ikke ennå.
+> Kjøkkenet. Aristoteles. *Formen sitter i deigen.* Den skal jeg tenke mer på.
+
+**BILDE:** Skissen blekner, og senga dukker fram av papiret. Hun sover.
+
+*(Endret 2026-12-09 etter gjennomsynet av episode 1. Scenen sa «Kjøkkenet. Ikke
+ennå.», som ville blitt hørt som at hun ikke har vært der, slik «Kjelleren ikke
+ennå» ble i episode 1. Kjelleren svarer nå på «Den har jeg ikke skjønt ennå»
+fra episode 1, og overgangen til skissen er den samme som der.)*
 
 ## 7. INT. HUSET – MORGEN *(ca. 30 s)*
 
@@ -265,6 +277,16 @@ replikken har 15 ord.
 
 Ingen bilder har mer enn tre figurer. Festen høres bare fra stua, slik at
 episoden ikke trenger en folkemengde.
+
+Scene 6 fikk én replikk til 2026-12-09 (overgangen til skissen), så episoden
+har nå 45 replikker.
+
+**Bilder med flere figurer.** Et animert klipp holder bare én figur stabilt; i
+episode 1 forsvant Sokrates fra benken i et bilde med to. Bilder der to eller
+tre figurer er med («Maja står mellom dem», «Platon setter seg ved siden av
+henne»), lages derfor som tette bilder av én figur om gangen. Unntaket er
+*Skolen i Athen*-bildet i scene 4, som lages som et stillbilde med begge
+figurene og vises med langsom zoom.
 
 **Rekvisitter som må beskrives konkret i produksjonen:**
 - Deigklumpen: rund, lys, myk og på størrelse med en knyttneve.
