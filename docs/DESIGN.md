@@ -76,7 +76,7 @@ Alle animasjoner: `transform` og `opacity` der det går; ingen layout-animasjon 
 
 ## 7. Tilgjengelighet
 - «Listevisning» viser alle data som søkbar tabell.
-- Alle punkter kan nås med Tab i tidsrekkefølge; Enter åpner kortet; Esc lukker.
+- Alle punkter kan nås med Tab i tidsrekkefølge. Enter eller Mellomrom velger stjernen og viser hurtigkortet under radaren; filosofkortet åpnes derfra med «Åpne filosofkort». Esc lukker hurtigkortet.
 - Farge er aldri eneste bærer av informasjon (tradisjon vises også med sektor og etikett).
 - Tekst mot bakgrunn: minst 4.5:1.
 

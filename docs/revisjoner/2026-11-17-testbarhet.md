@@ -296,6 +296,8 @@ Innstilling: utvid aksen i den komprimerte skalaen til å starte ved den eldste 
 Klassifisering: prosjektintern.
 DESIGN.md §7 sier «Enter åpner kortet». Koden velger stjernen og viser hurtigkortet under radaren (`RadarView.tsx:1096-1100`), etter `79ee51c`. Innstilling: oppdater DESIGN.md til dagens oppførsel og skriv en test for den. Da stemmer spesifikasjon, kode og test.
 
+**Status: BESVART 2026-12-09.** Innstillingen fulgt: DESIGN.md §7 beskriver hurtigkortet, og `tests/radar-keyboard.test.tsx` låser Enter, Mellomrom og Esc på en stjerne.
+
 ### Åpent beslutningspunkt: Playwright nå eller senere?
 Klassifisering: prosjektintern (ny dev-avhengighet, B-beslutning).
 Innstilling: senere, etter at UU-testene er flyttet til jsdom (TST-01, TST-02, TST-05, TST-07). jsdom dekker fokus, Tab, Enter, Escape, glideren og tidsmaskinens tidtakere på ca. 1 s. Playwright trengs for det jsdom ikke ser (CSS-synlighet, `prefers-reduced-motion`, kontrast via axe, CSP, lat lasting i bygget). Det er nok med én røyktestfil på 5 scenarioer (TST-03).
