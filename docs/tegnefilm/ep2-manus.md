@@ -99,7 +99,7 @@ bare et bilde av en pizza. I esken ligger det noen skiver fra i går.
 deigen. [10]
 
 > **ARISTOTELES**
-> Du peker opp igjen, Platon. Pizzaen ligger her nede.
+> Du peker opp igjen Platon. Pizzaen ligger her nede.
 
 **BILDE:** Aristoteles løfter en ny, rund deigklump i håndflaten og holder den
 fram mot Maja.
@@ -108,7 +108,7 @@ fram mot Maja.
 > Maja, hva er dette?
 
 > **MAJA**
-> Deig.
+> Dei.
 
 > **ARISTOTELES**
 > Det er en pizza i mulighet. Den kan bli en pizza. [6]
@@ -131,7 +131,7 @@ overstrykningstusj.
 **BILDE:** Aristoteles drysser mel på deigklumpen og klapper den flat.
 
 > **ARISTOTELES**
-> Formen henger ikke i en egen himmel. Den sitter i deigen. [7]
+> Formen henger ikke i en egen himmel. Den sitter i deien. [7]
 
 > **ARISTOTELES**
 > Melet og vannet er stoffet. Formen er det som gjør dem til pizza. [7]
@@ -207,7 +207,7 @@ ord, og det er det som gjør at rommet tømmes.
 **BILDE:** Platon smiler og lukker notatboka.
 
 > **MAJA**
-> Men jeg tror Aristoteles har et poeng med deigen.
+> Men jeg tror Aristoteles har et poeng med deien.
 
 > **PLATON**
 > Han var eleven min i tjue år. Det merkes ikke alltid. [12]
@@ -237,7 +237,7 @@ fram av det, slik som i episode 1.
 uklart.
 
 > **MAJA** *(V.O.)*
-> Kjøkkenet. Aristoteles. *Formen sitter i deigen.* Den skal jeg tenke mer på.
+> Kjøkkenet. Aristoteles. *Formen sitter i deien.* Den skal jeg tenke mer på.
 
 **BILDE:** Skissen blekner, og senga dukker fram av papiret. Hun sover.
 
@@ -287,6 +287,11 @@ tre figurer er med («Maja står mellom dem», «Platon setter seg ved siden av
 henne»), lages derfor som tette bilder av én figur om gangen. Unntaket er
 *Skolen i Athen*-bildet i scene 4, som lages som et stillbilde med begge
 figurene og vises med langsom zoom.
+
+**Uttale.** Etter lytterundene 2026-12-10 står fem replikker slik de skal
+uttales: «dei» og «deien» for «deig» og «deigen», og «Du peker opp igjen
+Platon» uten komma, så det ikke blir en pause før navnet. Skrivemåten er med
+vilje og skal ikke rettes. Bildebeskrivelsene bruker vanlig rettskriving.
 
 **Rekvisitter som må beskrives konkret i produksjonen:**
 - Deigklumpen: rund, lys, myk og på størrelse med en knyttneve.
