@@ -1,0 +1,62 @@
+{
+  "id": "mernissi",
+  "name": "Fatima Mernissi",
+  "nameOriginal": "فاطمة المرنيسي",
+  "born": {
+    "year": 1940,
+    "approx": false
+  },
+  "died": {
+    "year": 2015,
+    "approx": false
+  },
+  "tradition": "islamic-jewish",
+  "schools": [
+    "islamsk feminisme",
+    "sosiologi"
+  ],
+  "themes": {
+    "ethics": 3,
+    "metaphysics": 0,
+    "knowledge": 3,
+    "politics": 5,
+    "logic": 1,
+    "mind": 1,
+    "meaning": 4,
+    "beauty": 2
+  },
+  "themeNotes": "Mernissi var sosiolog og leste islams eldste kilder for å vise hvordan makt og tolkning har formet kvinners plass i samfunnet (samfunn og politikk, mening og det hellige). Hun spurte hvem som har overlevert en tekst, og hvorfor (erkjennelse), og skrev om skjønnhetsidealer og om fortelleren Sjeherasad (kunst og skjønnhet).",
+  "keyIdeas": [
+    {
+      "title": "Tekst og tolkning er ikke det samme",
+      "text": "Mernissi mente at Koranen ikke selv krever at kvinner skal holdes nede. Undertrykkingen kom fra menn som tolket tekstene i tusen år. Hun undersøkte hadith, fortellingene om hva profeten Muhammed sa og gjorde: Hvem fortalte dem videre, og i hvilken politisk situasjon? Noen av dem som ble brukt mot kvinner, mente hun hadde svakt grunnlag."
+    },
+    {
+      "title": "Grenser som mennesker har laget",
+      "text": "Mernissi vokste opp i et hus i Fès der kvinnene ikke fikk gå ut uten lov. Grensen mellom kvinnenes rom og verden utenfor ble kalt hellig. I bøkene sine spurte hun om slike grenser kommer fra Gud eller fra mennesker. Hun mente kvinner må få ta full del i det offentlige livet, i politikk, arbeid og samfunnsdebatt."
+    },
+    {
+      "title": "Haremet finnes også i Vesten",
+      "text": "Mange i Vesten så muslimske kvinner som hjelpeløse ofre. Mernissi snudde blikket. Hun mente vestlige kvinner også er tildekket, men av krav om å være unge, slanke og pene. Når en kvinne ikke lenger er det, blir hun nesten usynlig, skrev hun. Både muslimske og vestlige kvinner møter begrensninger, bare i ulike former."
+    }
+  ],
+  "thinkAbout": "Tenk på en regel du har fått høre at alltid har vært sånn. Hvordan kunne du finne ut hvem som bestemte den, og hvorfor? Ville svaret endre hva du synes om regelen?",
+  "influencedBy": [],
+  "wikidata": "Q242376",
+  "links": [
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/F%C3%A1tima_Mernissi"
+    },
+    {
+      "label": "Wikipedia (engelsk)",
+      "url": "https://en.wikipedia.org/wiki/Fatema_Mernissi"
+    },
+    {
+      "label": "Erasmusprisen 2004 (Praemium Erasmianum)",
+      "url": "https://erasmusprijs.org/en/laureates/fatema-mernissi/"
+    }
+  ],
+  "gender": "kvinne",
+  "reviewed": false
+}

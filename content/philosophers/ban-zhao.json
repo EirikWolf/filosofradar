@@ -1,0 +1,73 @@
+{
+  "id": "ban-zhao",
+  "name": "Ban Zhao",
+  "nameOriginal": "班昭",
+  "born": {
+    "year": 45,
+    "approx": true
+  },
+  "died": {
+    "year": 116,
+    "approx": true
+  },
+  "tradition": "chinese",
+  "schools": [
+    "konfucianisme"
+  ],
+  "themes": {
+    "ethics": 5,
+    "metaphysics": 2,
+    "knowledge": 2,
+    "politics": 4,
+    "logic": 1,
+    "mind": 1,
+    "meaning": 2,
+    "beauty": 2
+  },
+  "themeNotes": "Ban Zhao skrev først og fremst om hvordan man bør leve i familien, særlig som kone, og om at også jenter skal få lære (etikk). Hun var rådgiver ved hoffet og så familiens orden som grunnlaget for samfunnets orden (politikk), og hun bygde på læren om yin og yang (metafysikk).",
+  "keyIdeas": [
+    {
+      "title": "Jenter skal også lære",
+      "text": "I Formaninger for kvinner skrev Ban Zhao at det var urimelig at bare gutter og menn fikk lære de gamle bøkene. Etter de gamle reglene skulle barn begynne å lære å lese som åtteåringer, og hun spurte hvorfor ikke det samme skulle gjelde jentene. Teksten regnes som en av de eldste som er bevart, der noen ber om utdanning for kvinner."
+    },
+    {
+      "title": "Ydmykhet og plikter i familien",
+      "text": "Ban Zhao ga døtrene sine råd om livet som gift. En kone skulle være ydmyk, sette andre foran seg selv og være lojal mot mannen og svigerfamilien. Hun bygde på læren om yin og yang: det myke skulle utfylle det harde. Rådene viser hvordan kvinners liv ble sett på i Han-tiden, og i dag mener mange at de var urettferdige mot kvinner."
+    },
+    {
+      "title": "Plikter på begge sider",
+      "text": "Ban Zhao mente at både mann og kone hadde plikter. En mann som ikke er god og klok, kan ikke lede familien sin. Hun advarte kona mot å bli frekk mot mannen, fordi det kunne føre til kjefting og slag. Men når det først blir kjefting og slag, skrev hun, forsvinner både rettferdigheten og kjærligheten i ekteskapet, og da går mann og kone fra hverandre."
+    }
+  ],
+  "quote": {
+    "text": "Å undervise bare menn og ikke kvinner – er ikke det å se bare den ene av de to sidene? Etter Riteboka skal barn begynne å lære å lese når de er åtte, og når de er femten, skal de gå videre til høyere studier. Hvorfor kan ikke dette være regelen også for jentene?",
+    "work": "Nüjie (Formaninger for kvinner), kapittel 2 «Mann og kone», ca. år 106",
+    "source": "https://zh.wikisource.org/wiki/%E5%A5%B3%E8%AA%A1",
+    "translator": "egen oversettelse fra klassisk kinesisk"
+  },
+  "thinkAbout": "Ban Zhao ga strenge råd om at kvinner skulle underordne seg, men hun krevde også at jenter skulle få lære å lese. Kan en person være både forut for sin tid og et barn av sin tid? Hvilke av våre regler i dag tror du vil virke rare om 2000 år?",
+  "influencedBy": [
+    "konfucius"
+  ],
+  "wikidata": "Q177081",
+  "links": [
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Ban_Zhao"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy (Han-dynastiets filosofi, avsnitt om Ban Zhao)",
+      "url": "https://plato.stanford.edu/entries/han-dynasty/#BanZhaoSchoWome"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy (konfucianisme og kjønn)",
+      "url": "https://plato.stanford.edu/entries/confucian-gender/"
+    },
+    {
+      "label": "Wikipedia (engelsk)",
+      "url": "https://en.wikipedia.org/wiki/Ban_Zhao"
+    }
+  ],
+  "gender": "kvinne",
+  "reviewed": false
+}

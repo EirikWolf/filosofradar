@@ -1,0 +1,74 @@
+{
+  "id": "watsuji",
+  "name": "Watsuji Tetsurō",
+  "nameOriginal": "和辻哲郎",
+  "born": {
+    "year": 1889,
+    "approx": false
+  },
+  "died": {
+    "year": 1960,
+    "approx": false
+  },
+  "tradition": "japanese-korean",
+  "schools": [
+    "Kyoto-skolen",
+    "fenomenologi"
+  ],
+  "themes": {
+    "ethics": 5,
+    "metaphysics": 3,
+    "knowledge": 1,
+    "politics": 4,
+    "logic": 1,
+    "mind": 4,
+    "meaning": 3,
+    "beauty": 4
+  },
+  "themeNotes": "Etikken er kjernen: Watsuji mente at et menneske blir til i forholdene til andre, og at moral handler om det som skjer mellom oss (etikk, sinn). Han skrev også mye om templer, kunst og religion som del av kulturen (kunst, mening), og om staten og keiseren, som er den mest omstridte delen av verket hans (politikk).",
+  "keyIdeas": [
+    {
+      "title": "Mennesket er et mellom",
+      "text": "Det japanske ordet for menneske, ningen, skrives med to tegn: ett for person og ett for mellomrom eller mellom. Watsuji mente at ordet sier noe viktig. Vi er aldri bare enkeltpersoner, for vi blir født inn i forhold til foreldre, språk og naboer. Etikk handler derfor om det som skjer mellom oss, ikke bare om hva hver enkelt tenker inni seg."
+    },
+    {
+      "title": "Fūdo – stedet vi lever på",
+      "text": "Heidegger skrev mest om mennesket i tid. Watsuji mente at rommet er like viktig. I boka Fūdo, som betyr vind og jord, viste han hvordan klima og landskap former hus, klær, mat og måter å tenke på, og at vi opplever været sammen med andre. Han delte verden inn i tre typer: monsun, ørken og eng. Kritikere har ment at inndelingen er for enkel."
+    },
+    {
+      "title": "Balanse mellom jeg og fellesskap",
+      "text": "Watsuji mente at vi blir selvstendige ved å si nei til gruppen, og gode ved å gi slipp på egoismen igjen. Ingen av sidene skal forsvinne. Han viste det med lenkedikt (renga), der flere skriver hvert sitt vers. En egoist ødelegger helheten, men den som bare følger de andre, gjør diktet kraftløst. Det beste oppstår når hver er seg selv og samtidig er åpen for de andre."
+    }
+  ],
+  "quote": {
+    "text": "Etikk består av lovene for den sosiale tilværelsen.",
+    "work": "Rinrigaku (Etikk), bind 1, 1937; engelsk oversettelse av Yamamoto Seisaku og Robert E. Carter, Watsuji Tetsurō's Rinrigaku: Ethics in Japan (1996), s. 11",
+    "source": "https://plato.stanford.edu/entries/watsuji-tetsuro/",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Tenk på hvem du er sammen med venner, i familien og i klassen. Er du nøyaktig den samme personen alle steder, eller blir du litt til i hvert av disse fellesskapene?",
+  "influencedBy": [
+    "dogen",
+    "hegel",
+    "nietzsche",
+    "nishida",
+    "heidegger"
+  ],
+  "wikidata": "Q969266",
+  "links": [
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Tetsur%C5%8D_Watsuji"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/watsuji-tetsuro/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tetsur%C5%8D_Watsuji"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": false
+}

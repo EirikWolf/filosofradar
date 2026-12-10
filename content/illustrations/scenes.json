@@ -976,6 +976,104 @@
       "philosopherId": "nussbaum",
       "experiment": "Skolen som bare ville lønne seg",
       "prompt": "A modern school corridor seen from inside, with two classrooms side by side behind open doors. On the left, a dim, grey room where teenagers sit in straight rows bent silently over identical worksheets under a large wall clock. On the right, a warm, lamplit room where teenagers sit in a circle around a teacher, arguing with lively gestures, next to a small stage with old theatre costumes, a globe and shelves full of books. Strong contrast between cold grey and warm gold light."
+    },
+    {
+      "file": "han-feizi-hattevokteren",
+      "philosopherId": "han-feizi",
+      "experiment": "Hattevokteren",
+      "prompt": "Night inside a wooden hall of an ancient Chinese palace in the Warring States era, lit by bronze oil lamps. A middle-aged lord in dark silk robes has fallen asleep slumped over a low lacquered table with bronze wine vessels. A young attendant with a kind, worried face gently drapes a thick quilted robe over the lord's shoulders; tucked under his other arm is a tall black ceremonial cap, the only thing in his care. In the shadowy doorway a second attendant, the keeper of the robes, has dozed off against a pillar. Calm, uneasy mood. No signs, no writing anywhere."
+    },
+    {
+      "file": "han-feizi-bonden-ved-trestubben",
+      "philosopherId": "han-feizi",
+      "experiment": "Bonden ved trestubben",
+      "prompt": "A farmer in plain hemp clothing of ancient China sits idle on the ground beside an old tree stump in the middle of a half-ploughed millet field, chin in his hands, waiting hopefully. His wooden plough lies abandoned behind him and weeds are growing. Far off at the edge of the field a lively hare darts away, out of reach. On a path in the distance, villagers in straw hats point at him and chuckle. Thatched farmhouses and rolling hills, late afternoon light. No signs, no writing anywhere."
+    },
+    {
+      "file": "ban-zhao-bare-guttene-far-laere",
+      "philosopherId": "ban-zhao",
+      "experiment": "Bare guttene får lære",
+      "prompt": "A Han dynasty Chinese village school around 100 AD: under the tiled roof of a simple timber pavilion, a group of boys in plain hemp robes kneel on mats around an elderly teacher holding a rolled bundle of bamboo slips. Just outside, in the doorway of a farmhouse across the courtyard, a girl of about ten stands beside a wooden loom, a shuttle in her hand, watching the lesson with quiet longing. Clear contrast between the boys inside learning and the girl left outside working. No signs, no writing anywhere."
+    },
+    {
+      "file": "ban-zhao-brevet-til-dottrene",
+      "philosopherId": "ban-zhao",
+      "experiment": "Brevet til døtrene",
+      "prompt": "Interior of a Han dynasty Chinese house at night, lit by a bronze oil lamp. An elderly woman scholar in layered dark silk robes, looking tired but resolute, sits at a low lacquered table with a writing brush resting in her hand and tied bundles of bamboo slips beside her. Two young women in their late teens, in pale silk robes with their hair neatly pinned up, kneel before her and listen closely. Tender, serious, farewell mood. No signs, no writing anywhere."
+    },
+    {
+      "file": "mulla-sadra-den-unge-og-den-gamle-zayd",
+      "philosopherId": "mulla-sadra",
+      "experiment": "Den unge og den gamle Zayd",
+      "prompt": "On a stone arched bridge over a flowing river in 17th-century Persia, an old grey-bearded man and a young boy stand face to face. They wear matching long Safavid-era robes and small turbans of the same deep blue colour, as if they were the same person at two ages. The old man rests a hand on his heart, the boy looks up at him with curiosity. The water rushes beneath them, autumn leaves drift on it. Turquoise-tiled domes of Shiraz in the hazy distance. No signs, no writing anywhere."
+    },
+    {
+      "file": "mulla-sadra-sollys-og-stearinlys",
+      "philosopherId": "mulla-sadra",
+      "experiment": "Sollys og stearinlys",
+      "prompt": "A dim room in a 17th-century Persian house with plastered walls and a carpet on the floor. A young student sits by a single small candle on a low wooden stand. Beside him an older scholar in a robe and turban swings open a carved wooden shutter, and a broad beam of golden sunlight floods across the carpet, so the small candle flame and the strong sunlight shine side by side. Calm, wondering mood. No signs, no writing anywhere."
+    },
+    {
+      "file": "buber-treet-du-ser-pa",
+      "philosopherId": "buber",
+      "experiment": "Treet du ser på",
+      "prompt": "A large old oak tree in a quiet German country garden in the 1920s, late afternoon sunlight falling through its leaves. A bearded man in a dark three-piece suit has stopped in front of it with one palm resting on the rough bark, looking up into the crown in calm, wordless attention. On a wooden garden bench behind him lie a closed botany book, a measuring tape and a magnifying glass, set aside and forgotten. Contrast between the tools for studying the tree and the quiet meeting with it. No signs, no writing anywhere."
+    },
+    {
+      "file": "buber-personen-bak-disken",
+      "philosopherId": "buber",
+      "experiment": "Personen bak disken",
+      "prompt": "Interior of a small European bakery in the early twentieth century, wooden shelves with round loaves and a long wooden counter. A teenage boy in a wool cap and jacket has paused while paying and looks with concern into the face of the tired, sad-looking woman in an apron behind the counter, who meets his gaze. Behind him a queue of customers in coats look impatiently at their pocket watches. Contrast between the hurried queue and the still moment between the two. No signs, no writing anywhere."
+    },
+    {
+      "file": "hiratsuka-sol-eller-mane",
+      "philosopherId": "hiratsuka",
+      "experiment": "Sol eller måne?",
+      "prompt": "A young Japanese woman around 1911, in a plain kimono with a dark hakama skirt and her hair pinned up, stands alone on a rocky summit in the Japanese Alps at dawn. Behind her, low in the dark blue sky, a small pale white moon is fading. In front of her, a huge golden sun rises over the jagged peaks and bathes her face and figure in warm, radiant light. She faces the sun, calm and determined. A small white mountain bird, a rock ptarmigan, sits on the stones at her feet. Strong contrast between the cold pale moon and the blazing sun."
+    },
+    {
+      "file": "hiratsuka-mor-som-jobb",
+      "philosopherId": "hiratsuka",
+      "experiment": "Er det å være mor en jobb?",
+      "prompt": "Inside a Japanese textile mill around 1919: rows of simple wooden treadle looms with warp threads and shuttles under high windows, dusty shafts of light. A young mother in a simple cotton kimono with tied-back sleeves works at a loom and glances down at her baby asleep in a woven basket by her feet. Other women tend looms in the background. By the doorway a woman in a dark kimono watches quietly, serious and concerned. The scene shows the strain of working and caring for a child at once. The looms have no keys or keyboards. No signs, no writing anywhere.",
+      "seed": 4471,
+      "model": "qwen"
+    },
+    {
+      "file": "watsuji-robinson-er-aldri-helt-alene",
+      "philosopherId": "watsuji",
+      "experiment": "Robinson er aldri helt alene",
+      "prompt": "A shipwrecked sailor in the early 1700s alone on a remote tropical island beach, wearing rough clothes and a tall hat sewn from goat skins. A small green parrot sits on his shoulder. Behind him stands a sturdy hut built like a European cottage from driftwood and palm leaves, a wooden fence with goats, and a tall wooden post with rows of small carved notches counting the days. He shades his eyes with one hand and gazes hopefully at a tiny sailing ship far out on the horizon. Bright turquoise sea, white sand, calm and thoughtful mood. No signs, no writing anywhere."
+    },
+    {
+      "file": "watsuji-kulda-vi-kjenner-sammen",
+      "philosopherId": "watsuji",
+      "experiment": "Kulda vi kjenner sammen",
+      "prompt": "A cold, clear winter morning in a small Japanese town in the 1930s. Fresh snow lies on dark tiled roofs and wooden houses with sliding doors. In the narrow street, neighbours in thick wool coats, scarves and padded kimono stand close together, shoulders hunched, their breath rising as white clouds. Two of them point up at the pale grey sky as if talking about the weather, while an older woman warms her hands over a small charcoal brazier in an open doorway. Friendly, quiet mood, soft winter light. No signs, no writing anywhere."
+    },
+    {
+      "file": "ambedkar-vannet-i-mahad",
+      "philosopherId": "ambedkar",
+      "experiment": "Vannet i Mahad",
+      "prompt": "A large old stone water tank with wide stone steps in a small town in western India, 1927, morning light. A dignified bespectacled Indian man in his thirties, in a dark Western three-piece suit, kneels on the lowest step and calmly drinks water from his cupped hands. Behind him on the steps a large crowd of poor villagers, men in white cotton dhotis and caps and women in simple saris, wait calmly and with determination to drink after him. Quiet, peaceful, historic mood. No signs, no writing anywhere."
+    },
+    {
+      "file": "ambedkar-muren-ingen-kan-se",
+      "philosopherId": "ambedkar",
+      "experiment": "Muren ingen kan se",
+      "prompt": "A sunlit dusty village square in western India in the 1930s, with an old stone well and a large banyan tree. Two groups of villagers in simple cotton clothing stand on either side of the square, keeping a careful distance from each other, although nothing physical separates them: no wall, no fence, only an empty strip of bare ground. A boy of about ten stands alone in the empty middle and looks from one group to the other, puzzled. Calm, thoughtful mood. No signs, no writing anywhere."
+    },
+    {
+      "file": "mernissi-grensen-ved-porten",
+      "philosopherId": "mernissi",
+      "experiment": "Grensen ved porten",
+      "prompt": "Inside a large traditional house in the old medina of Fez in the 1940s. A girl of about nine in a simple long dress stands in a tiled courtyard, looking at a heavy carved wooden gate that stands slightly open. An old doorkeeper in a djellaba sits on a bench beside the gate. Through the narrow gap, a sunlit lane where a boy of the same age runs freely. Behind the girl, women in colourful kaftans sit by a fountain under arches with zellige tiles, some gazing up at the open sky above the courtyard. No signs, no writing anywhere."
+    },
+    {
+      "file": "mernissi-haremet-i-proverommet",
+      "philosopherId": "mernissi",
+      "experiment": "Haremet i prøverommet",
+      "prompt": "A present-day clothing store at evening. A teenage girl in ordinary casual clothes stands in front of a tall mirror, holding up a very small jacket on a hanger and looking at it with quiet doubt. Around her, tall clothing racks and rows of identical slim mannequins form a closed circle like the walls of an enclosure, with no visible way out. Soft golden shop lights, calm and thoughtful mood. No signs, no writing anywhere, no labels, no logos."
     }
   ]
 }

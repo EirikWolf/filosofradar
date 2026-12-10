@@ -1,0 +1,70 @@
+{
+  "id": "han-feizi",
+  "name": "Han Feizi",
+  "nameOriginal": "韓非子",
+  "born": {
+    "year": -280,
+    "approx": true
+  },
+  "died": {
+    "year": -233,
+    "approx": false
+  },
+  "tradition": "chinese",
+  "schools": [
+    "legalisme"
+  ],
+  "themes": {
+    "ethics": 2,
+    "metaphysics": 1,
+    "knowledge": 2,
+    "politics": 5,
+    "logic": 3,
+    "mind": 1,
+    "meaning": 0,
+    "beauty": 0
+  },
+  "themeNotes": "Nesten alt hos Han Feizi handler om hvordan en stat skal styres, med lover, belønning og straff (politikk). Han krevde at ord og gjerninger skulle stemme overens, og at påstander skulle prøves mot fakta (logikk og språk, erkjennelse), men han brydde seg lite om moral, sjel og det hellige.",
+  "keyIdeas": [
+    {
+      "title": "Lov, metode og makt",
+      "text": "Han Feizi samlet ideene til tre eldre tenkere. Staten trenger lover som er skrevet ned, kjent av alle og gjelder likt for høy og lav. Herskeren trenger metoder for å kontrollere embetsmennene, og han må holde fast på makten som følger med stillingen. Da kan også en helt vanlig hersker styre godt, uten å være spesielt klok eller god."
+    },
+    {
+      "title": "Belønning og straff",
+      "text": "Han Feizi mente at nesten alle mennesker, også ministre, først og fremst tenker på seg selv. Det nytter ikke å håpe på at de er gode. I stedet skal staten styre folk med to håndtak: belønning og straff. Den som lover noe, skal belønnes når resultatet stemmer med løftet, og straffes når det ikke gjør det."
+    },
+    {
+      "title": "Nye tider, nye løsninger",
+      "text": "Konfucianerne ville styre slik de vise kongene gjorde i gammel tid. Han Feizi svarte at samfunnet hadde forandret seg. Før var det få mennesker og nok til alle, men nå var folketallet vokst og folk måtte konkurrere om godene. Derfor nyttet det ikke å kopiere fortiden. Politikken må passe til sin egen tid."
+    }
+  ],
+  "quote": {
+    "text": "Den som hevder sikker kunnskap uten å ha undersøkt saken, er en tosk; den som bygger på det som ikke kan fastslås, er en bedrager.",
+    "work": "Han Feizi 50.1, kapittelet Berømte læreretninger (Xianxue)",
+    "source": "https://plato.stanford.edu/entries/chinese-legalism/",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Tenk deg at læreren alltid gjør unntak fra reglene for de elevene hun liker best. Er det bedre med regler som gjelder helt likt for alle, uten unntak? Eller finnes det situasjoner der en klok voksen bør kunne bøye reglene?",
+  "influencedBy": [
+    "xunzi",
+    "laozi"
+  ],
+  "wikidata": "Q28959",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Hanfeizi"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Han_Feizi"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy (legalismen)",
+      "url": "https://plato.stanford.edu/entries/chinese-legalism/"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": false
+}

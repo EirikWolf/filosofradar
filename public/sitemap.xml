@@ -61,6 +61,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://filosofradar.web.app/?f=ambedkar</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://filosofradar.web.app/?f=angela-davis</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -106,7 +111,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://filosofradar.web.app/?f=ban-zhao</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://filosofradar.web.app/?f=bentham</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filosofradar.web.app/?f=buber</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -201,6 +216,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://filosofradar.web.app/?f=han-feizi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://filosofradar.web.app/?f=hegel</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -217,6 +237,11 @@
   </url>
   <url>
     <loc>https://filosofradar.web.app/?f=hildegard</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filosofradar.web.app/?f=hiratsuka</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -336,6 +361,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://filosofradar.web.app/?f=mernissi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://filosofradar.web.app/?f=mill</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -347,6 +377,11 @@
   </url>
   <url>
     <loc>https://filosofradar.web.app/?f=mozi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filosofradar.web.app/?f=mulla-sadra</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -502,6 +537,11 @@
   </url>
   <url>
     <loc>https://filosofradar.web.app/?f=wang-yangming</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filosofradar.web.app/?f=watsuji</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -1,0 +1,73 @@
+{
+  "id": "mulla-sadra",
+  "name": "Mulla Sadra",
+  "nameOriginal": "ملا صدرا",
+  "born": {
+    "year": 1571,
+    "approx": true
+  },
+  "died": {
+    "year": 1641,
+    "approx": true
+  },
+  "tradition": "islamic-jewish",
+  "schools": [
+    "transcendent filosofi",
+    "Isfahan-skolen",
+    "nyplatonisme"
+  ],
+  "themes": {
+    "ethics": 3,
+    "metaphysics": 5,
+    "knowledge": 4,
+    "politics": 0,
+    "logic": 3,
+    "mind": 4,
+    "meaning": 5,
+    "beauty": 1
+  },
+  "themeNotes": "Mulla Sadra snudde opp ned på læren om væren i islamsk filosofi og mente at alt er i bevegelse helt inn i kjernen (metafysikk). Filosofi var for ham en reise mot Gud der fornuft og indre innsikt hører sammen, og han skrev mye om sjelen og om kunnskap, men nesten ingenting om politikk.",
+  "keyIdeas": [
+    {
+      "title": "At noe er, kommer før hva det er",
+      "text": "Ibn Sina skilte mellom hva en ting er, og at den finnes. Suhrawardi og senere Sadras lærer Mir Damad mente at det å finnes bare var et begrep i hodet. Sadra trodde det samme som ung, men snudde det: Det som virkelig finnes, er væren selv. Hva-et er grensene vi bruker for å skille ting fra hverandre når vi tenker og snakker."
+    },
+    {
+      "title": "Alt er i bevegelse",
+      "text": "Aristoteles og Ibn Sina mente at en ting kan endre størrelse, farge og plass, men at selve kjernen i den ligger fast. Sadra mente at også kjernen er i bevegelse. Han kalte det bevegelse i substansen. Verden blir dermed skapt på nytt i hvert øyeblikk, og tiden er ikke noe for seg selv, men en side ved denne bevegelsen."
+    },
+    {
+      "title": "Fornuft og innsikt hånd i hånd",
+      "text": "For Sadra var filosofi mer enn å argumentere. Det var en livsform og en reise der sjelen blir bedre og kommer nærmere Gud. Han krevde logiske bevis, men mente at de dypeste sannhetene også må erfares innenfra. Hovedverket hans er bygd opp som fire reiser: fra verden til Gud, i Gud, fra Gud tilbake til verden og i verden sammen med Gud."
+    }
+  ],
+  "quote": {
+    "text": "Vit at filosofien er fullkommengjøringen av menneskesjelen ved at den erkjenner den sanne naturen til de ting som finnes, slik de virkelig er.",
+    "work": "al-Asfar al-arba'a (De fire reisene), bind I, s. 23",
+    "source": "https://plato.stanford.edu/entries/mulla-sadra/",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Er du den samme personen som da du var fem år? Nesten alt ved deg har endret seg siden da. Hva er det i så fall som gjør at du fortsatt er deg?",
+  "influencedBy": [
+    "aristoteles",
+    "plotin",
+    "ibn-sina"
+  ],
+  "wikidata": "Q2010955",
+  "links": [
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mulla-sadra/"
+    },
+    {
+      "label": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/sadra/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mulla_Sadra"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": false
+}
