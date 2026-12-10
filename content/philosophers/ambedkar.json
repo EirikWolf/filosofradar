@@ -1,0 +1,72 @@
+{
+  "id": "ambedkar",
+  "name": "B.R. Ambedkar",
+  "nameOriginal": "भीमराव रामजी आंबेडकर",
+  "born": {
+    "year": 1891,
+    "approx": false
+  },
+  "died": {
+    "year": 1956,
+    "approx": false
+  },
+  "tradition": "indian",
+  "schools": [
+    "kastekritikk",
+    "navayana-buddhisme",
+    "pragmatisme"
+  ],
+  "themes": {
+    "ethics": 4,
+    "metaphysics": 1,
+    "knowledge": 2,
+    "politics": 5,
+    "logic": 1,
+    "mind": 1,
+    "meaning": 4,
+    "beauty": 0
+  },
+  "themeNotes": "Ambedkar var først og fremst opptatt av hvordan et samfunn kan bygges på frihet, likhet og brorskap, og av hvorfor kastesystemet hindrer det (politikk, etikk). Han mente at kastene hvilte på tro på hellige skrifter, og til slutt valgte han buddhismen, som han tolket som en lære om moral og likeverd (mening og det hellige).",
+  "keyIdeas": [
+    {
+      "title": "Kaste er en idé, ikke en mur",
+      "text": "Ambedkar skrev at kastesystemet ikke bare deler opp arbeidet, men deler opp arbeiderne i lukkede grupper rangert over hverandre, der fødselen bestemmer hvem du kan bli. Kaste er ingen mur man kan rive, men en forestilling i folks hoder. Den står støtt fordi folk tror at de hellige skriftene som lærer bort kastene, har autoritet. Derfor må nettopp den troen utfordres, mente han."
+    },
+    {
+      "title": "Demokrati er mer enn valg",
+      "text": "Fra læreren John Dewey tok Ambedkar med seg tanken om at demokrati er en måte å leve sammen på, ikke bare en styreform. I 1949 advarte han om at India fikk én person, én stemme, men fortsatt ikke én person, én verdi i hverdagen. Et politisk demokrati varer ikke uten et sosialt demokrati bygd på frihet, likhet og brorskap."
+    },
+    {
+      "title": "En buddhisme for denne verden",
+      "text": "Ambedkar kom fram til at dalitene ikke kunne bli likeverdige innenfor hinduismen. I 1956 gikk han over til buddhismen, sammen med flere hundre tusen tilhengere. Han leste Buddhas lære som en lære om moral og likeverd i denne verden og la bort tradisjonelle læresetninger som gjenfødsel. Mange buddhister og forskere mener at dette er en ny tolkning, ikke den opprinnelige læren."
+    }
+  ],
+  "quote": {
+    "text": "Politisk demokrati kan ikke vare med mindre det hviler på et sosialt demokrati.",
+    "work": "Tale i Indias grunnlovgivende forsamling 25. november 1949 (Constituent Assembly Debates, bind 11)",
+    "source": "https://www.constitutionofindia.net/debates/25-nov-1949/",
+    "translator": "egen oversettelse fra engelsk"
+  },
+  "thinkAbout": "Finnes det grenser på skolen din som ingen regel har laget, men som alle likevel holder seg til? Kan en lov fjerne slike grenser, eller må det skje noe i hodene våre også?",
+  "influencedBy": [
+    "buddha",
+    "john-dewey"
+  ],
+  "wikidata": "Q231690",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Bhimrao_Ramji_Ambedkar"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Bhimrao_Ramji_Ambedkar"
+    },
+    {
+      "label": "Wikipedia (engelsk)",
+      "url": "https://en.wikipedia.org/wiki/B._R._Ambedkar"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}

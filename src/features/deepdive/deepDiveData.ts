@@ -2475,6 +2475,366 @@ export const PHILOSOPHER_DEEP_DIVES: Record<string, PhilosopherDeepDive> = {
     receptionAndCritique: "Nussbaum regnes som en av de mest innflytelsesrike filosofene i vår tid, og hun har i flere år stått på tidsskriftet Foreign Policys liste over verdens viktigste intellektuelle. Kapabilitetstilnærmingen hennes og Sens brukes også av økonomer og samfunnsforskere, blant annet i forskning på fattigdom og utvikling. Andre forskere, blant dem Sen selv, har kritisert at hun legger fram en fast liste over evner, fordi de mener at folk selv må få diskutere og bestemme hva som er viktigst for dem. Teorier om at følelser er vurderinger, som hennes, har fått innvendinger fordi vi kan være redde for å fly selv om vi vet at det er trygt, og forskere på gresk litteratur har ment at hun leser tragediene for mye med Aristoteles sine briller."
   },
 
+  'han-feizi': {
+    philosopherId: "han-feizi",
+    historicalContext: "Han Fei, eller Han Feizi, som betyr Mester Han Fei, ble født rundt 280 f.Kr. i kongefamilien i den lille staten Han, midt i De stridende staters tid, da kinesiske stater kriget mot hverandre i over to hundre år. Ifølge historikeren Sima Qian studerte han hos konfucianeren Xunzi sammen med Li Si, som senere ble en mektig minister i staten Qin. Han Fei stammet og var dårlig til å tale ved hoffet, men han skrev desto bedre, og han sendte skrift etter skrift til kongen i Han uten at kongen ville høre på ham. Kongen av Qin, som senere ble Kinas første keiser, leste tekstene hans og fikk ham til Qin. Der ble han fengslet etter beskyldninger fra blant andre Li Si, og ifølge Sima Qian ble han tvunget til å ta gift i fengselet i 233 f.Kr. Forskere er uenige om hvor mye av denne dramatiske fortellingen som stemmer, og om Han Fei skrev hele boka som bærer navnet hans.",
+    majorWorks: [
+      {
+        title: "Han Feizi",
+        description: "Samling av 55 kapitler og det eneste skriftet fra legalistene som er bevart helt. Boka handler mest om hvordan en hersker skal kontrollere ministrene sine, og den er full av korte fortellinger fra Kinas historie. Stil og argumentasjon varierer mellom kapitlene, og derfor mener noen forskere at flere forfattere har skrevet den.",
+        url: "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90",
+        urlLabel: "Les originalteksten på kinesisk (Wikisource)"
+      },
+      {
+        title: "De to håndtakene (Erbing)",
+        description: "Kapittel 7. Herskeren skal holde fast på to håndtak, belønning og straff, og aldri la ministrene overta dem. Han Fei sammenligner herskeren med en tiger som blir underlegen hvis den lar hunden låne klørne og tennene. Her står også fortellingen om hattevokteren.",
+        url: "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E4%BA%8C%E6%9F%84",
+        urlLabel: "Les kapittelet på kinesisk (Wikisource)"
+      },
+      {
+        title: "De fem skadedyrene (Wudu)",
+        description: "Kapittel 49, om hvordan samfunnet forandrer seg. I gammel tid var det få mennesker og nok til alle, men når folketallet vokser, må folk konkurrere, og da holder ikke moral alene. Han Fei kaller fem grupper skadedyr for staten, blant dem de lærde som roser fortidens konger. Her står fortellingen om bonden ved trestubben.",
+        url: "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E4%BA%94%E8%A0%B9",
+        urlLabel: "Les kapittelet på kinesisk (Wikisource)"
+      },
+      {
+        title: "Vanskene ved å overtale (Shuinan)",
+        description: "Kapittel 12, et av essayene historikeren Sima Qian nevner. Det vanskelige med å gi råd til en hersker er ikke å ha gode argumenter, men å forstå hva herskeren egentlig vil. Sima Qian syntes det var tragisk at Han Fei, som kjente disse farene så godt, selv ikke slapp unna dem."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Hattevokteren",
+        icon: "🎩",
+        image: "/images/hooks/han-feizi-hattevokteren.webp",
+        description: "Fyrst Zhao av Han hadde drukket vin og sovnet. Tjeneren som hadde ansvar for fyrstens hatter, så at han frøs, og la en kappe over ham. Da fyrsten våknet, spurte han hvem som hadde gjort det. Så straffet han både tjeneren som hadde ansvar for klærne, og hattevokteren. Tenk deg at du gjør en oppgave som egentlig var en annens ansvar, fordi du ser at den ikke blir gjort. Fortjener du ros eller kjeft?",
+        takeaway: "Klærvokteren ble straffet fordi han ikke gjorde jobben sin, og hattevokteren fordi han gjorde en jobb som ikke var hans. Han Fei mente at det var farligere for staten at folk går utenfor rollen sin, enn at fyrsten fryser. Bare når alle gjør akkurat det de har ansvar for, kan herskeren holde oversikt og hindre at mektige folk samler makt. Straffen kan virke urimelig, og nettopp derfor er fortellingen god å diskutere: Hva er viktigst, faste roller eller omsorg for hverandre?"
+      },
+      {
+        title: "Bonden ved trestubben",
+        icon: "🐇",
+        image: "/images/hooks/han-feizi-bonden-ved-trestubben.webp",
+        description: "En bonde i staten Song pløyer åkeren sin. Plutselig løper en hare rett inn i en trestubbe midt på åkeren og dør. Bonden får middag gratis. Da legger han fra seg plogen og setter seg ved stubben for å vente på neste hare. Den kommer aldri, og hele Song ler av ham. Kanskje kjenner du igjen tanken: Noe virket én gang, så da bør det vel virke igjen?",
+        takeaway: "Han Fei brukte fortellingen mot dem som ville styre landet slik de vise kongene gjorde i gammel tid. Det som virket en gang, virker ikke nødvendigvis igjen, fordi tidene forandrer seg. Han mente at samfunnet hadde endret seg, blant annet fordi det var blitt mange flere mennesker, og at politikken måtte endres med det. Å vente ved stubben er å håpe at fortiden skal gjenta seg, i stedet for å se på hvordan verden er nå."
+      }
+    ],
+    receptionAndCritique: "Ideene til Han Fei fikk stor betydning i Qin, som samlet Kina i 221 f.Kr., og Li Si gjennomførte i 213 f.Kr. hans forslag om at private skulle fratas de gamle klassiske bøkene og at embetsmenn skulle være folkets lærere. Etter at Qin-dynastiet falt, fikk legalistene et svært dårlig rykte, og senere dynastier ville ikke innrømme at de brukte mange av ideene deres, for eksempel faste mål for å vurdere embetsmenn. Kritikere har kalt Han Fei en forsvarer av eneveldet og en tidlig totalitær tenker som bare ser mennesker som egoister, mens andre peker på at han ville binde også herskeren til upartiske regler, og at kravet om lover som er kjent for alle og gjelder likt, minner om tanken om rettsstaten. Han blir ofte sammenlignet med Machiavelli, og i en politisk kampanje i Kina på 1970-tallet ble legalistene plutselig hyllet."
+  },
+
+  'ban-zhao': {
+    philosopherId: "ban-zhao",
+    historicalContext: "Ban Zhao ble født rundt år 45 i Anling, nær dagens Xianyang i Kina, mens Han-dynastiet styrte landet. Hun vokste opp i en lærd familie: faren Ban Biao og den eldste broren Ban Gu var historikere, og den andre broren Ban Chao var en kjent general. Hun ble gift som fjortenåring med Cao Shishu, men han døde tidlig, og hun giftet seg aldri igjen. Da Ban Gu døde i fengsel i år 92 før han var ferdig med historieverket om Han-dynastiet, ga keiser He henne i oppdrag å fullføre det i det keiserlige biblioteket. Ved hoffet underviste hun keiserinnen og de andre kvinnene i palasset, og hun ble kjent som Cao Dagu, som betyr omtrent den ærverdige fru Cao. Da enkekeiserinne Deng styrte på vegne av en keiser som bare var et barn, var Ban Zhao en av rådgiverne hennes, og hun døde da hun var over 70 år gammel.",
+    majorWorks: [
+      {
+        title: "Hanshu (Boken om Han)",
+        description: "Den offisielle historien om Vest-Han-dynastiet. Faren Ban Biao begynte på verket, og broren Ban Gu skrev det meste. Etter at Ban Gu døde, fullførte Ban Zhao de delene som manglet, blant dem åtte tabeller. Verket var vanskelig å lese, og hun underviste andre lærde i det, blant dem Ma Rong, som senere ble en berømt lærd.",
+        url: "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8",
+        urlLabel: "Les originalteksten på kinesisk hos Wikisource"
+      },
+      {
+        title: "Nüjie (Formaninger for kvinner)",
+        year: 106,
+        description: "Sju korte kapitler med råd til døtrene hennes før de skulle gifte seg, om ydmykhet, livet som kone og forholdet til svigerfamilien. Boka ble en av de mest leste tekstene for kvinner i Kina i mange hundre år. Den inneholder også en oppfordring om at jenter skal få lære å lese, slik gutter gjør.",
+        url: "https://zh.wikisource.org/wiki/%E5%A5%B3%E8%AA%A1",
+        urlLabel: "Les originalteksten på kinesisk hos Wikisource"
+      },
+      {
+        title: "Dong zheng fu (Reisen østover)",
+        year: 113,
+        description: "Et dikt av typen fu om reisen hun gjorde østover sammen med sønnen Cao Cheng, da han fikk en stilling i Chenliu. Diktet er ett av få verk av henne som er bevart utenom Hanshu og Formaninger for kvinner.",
+        url: "https://zh.wikisource.org/wiki/%E6%9D%B1%E5%BE%81%E8%B3%A6_(%E7%8F%AD%E6%98%AD)",
+        urlLabel: "Les originalteksten på kinesisk hos Wikisource"
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Bare guttene får lære",
+        icon: "📜",
+        image: "/images/hooks/ban-zhao-bare-guttene-far-laere.webp",
+        description: "Tenk deg en landsby der guttene begynner hos læreren når de er åtte år, mens søstrene deres blir hjemme og lærer å veve og lage mat. Alle sier at slik har det alltid vært. Men både gutter og jenter skal få plikter i familien når de blir voksne. Hvorfor er det da bare guttene som får lære å lese?",
+        takeaway: "Ban Zhao godtok mye av sin tids syn på kvinner, men på dette punktet sa hun imot. Hun viste til de gamle reglene om at barn skal begynne å lære å lese som åtteåringer, og spurte hvorfor ikke jentene skulle følge samme regel. Formaninger for kvinner regnes som en av de eldste bevarte tekstene som ber om utdanning for kvinner."
+      },
+      {
+        title: "Brevet til døtrene",
+        icon: "🖌️",
+        image: "/images/hooks/ban-zhao-brevet-til-dottrene.webp",
+        description: "Lillesøsteren din skal begynne på en ny skole der reglene er strenge, og der de nye ofte blir behandlet urettferdig. Du skriver et brev til henne. Skal du gi råd om hvordan hun kan klare seg best innenfor reglene, eller skal du be henne protestere, selv om det kan gjøre livet hennes vanskeligere?",
+        takeaway: "Ban Zhao skrev Formaninger for kvinner til døtrene sine da hun var syk og redd for å dø. De skulle snart gifte seg og flytte inn hos en ny familie, der en ung kone hadde lite makt. Noen forskere leser rådene hennes som en måte å klare seg på i et system hun ikke kunne endre. Andre mener at rådene var med på å holde kvinner nede i mange hundre år."
+      }
+    ],
+    receptionAndCritique: "Ban Zhao er den første kjente kvinnelige historikeren i Kina, og etter sin død ble hun sett på som en læremester for kvinner, slik Konfucius var det for menn. Allerede i hennes egen tid fikk Formaninger for kvinner både ros og motbør: lærde Ma Rong lot kona og døtrene sine lære teksten, mens svigerinnen hennes, Cao Fengsheng, skrev et motinnlegg. På slutten av Ming-tiden ble boka tatt inn i samlingen Fire bøker for kvinner og fikk stor utbredelse. I dag er forskerne uenige: noen ser henne som en tidlig forkjemper for kvinners utdanning og som en kvinnelig filosof som fortjener mer plass, mens andre mener at tekstene hennes er brukt til å rettferdiggjøre urett mot kvinner, og at det er feil å kalle henne feminist."
+  },
+
+  'mulla-sadra': {
+    philosopherId: "mulla-sadra",
+    historicalContext: "Mulla Sadra ble født rundt 1571 i Shiraz i det sørlige Iran, som eneste barn i en velstående familie med tilknytning til hoffet. Iran ble da styrt av safavidene, landets første sjiamuslimske dynasti, og under sjah Abbas I fikk filosofien en ny oppblomstring. Sadra studerte i Qazvin og Isfahan, som var hovedsteder etter tur, hos de fremste lærde i sin tid, Mir Damad og Shaykh Baha'i. Da han kom hjem til Shiraz, møtte han motstand i en by han mente hadde glemt verdien av filosofi, og han trakk seg tilbake til landsbyen Kahak ved Qom for å tenke og skrive. Senere ble han den viktigste læreren ved Khan-skolen i Shiraz, og der fullførte han hovedverket sitt i 1628. Han levde altså samtidig med Descartes i Europa. Han døde i Basra på vei til sin sjuende pilegrimsreise til Mekka, tradisjonelt regnet til 1640 eller 1641, men nyere forskning peker på 1635 eller 1636.",
+    majorWorks: [
+      {
+        title: "De fire reisene (al-Asfar al-arba'a)",
+        year: 1628,
+        description: "Hovedverket, påbegynt i Kahak rundt 1606 og fullført i Shiraz. Det er bygd opp som sjelens reise fra verden til Gud og tilbake igjen, og tar for seg væren, Gud, naturen og sjelen. Verket er også et oppslagsverk over tidligere skoler i islamsk filosofi og teologi, og i dag trykkes det i ni bind."
+      },
+      {
+        title: "Metafysiske gjennomtrengninger (al-Masha'ir)",
+        description: "En kort og tett oppsummering av læren om væren. Her samlet Sadra argumentene for at væren er det eneste som virkelig finnes, og at den kommer i grader."
+      },
+      {
+        title: "Tronens visdom (al-Hikma al-'arshiyya)",
+        description: "Et verk om Gud, sjelen og livet etter døden. Her beskriver Sadra hvordan menneskesjelen begynner som noe kroppslig og gradvis vokser seg til noe åndelig som kan leve videre uten kroppen."
+      },
+      {
+        title: "De tre prinsippene (Risala-yi si asl)",
+        description: "Det eneste verket Sadra skrev på persisk; alt det andre skrev han på arabisk, som var de lærdes felles språk. Her bygger han på tre moralske prinsipper og gir råd om hvordan lærde og filosofer bør leve og arbeide."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Den unge og den gamle Zayd",
+        icon: "⏳",
+        image: "/images/hooks/mulla-sadra-den-unge-og-den-gamle-zayd.webp",
+        description: "Du finner et bilde av deg selv fra barnehagen. Du er mye høyere nå, stemmen er en annen, og du tenker helt andre tanker. Likevel sier du at det er deg på bildet. Men hva er det som er det samme? Har du bare fått nye egenskaper, eller har selve du forandret deg?",
+        takeaway: "Stanford Encyclopedia of Philosophy forklarer Sadras lære med en mann som heter Zayd og blir gammel. Aristoteles og Ibn Sina mente at Zayd bare får nye egenskaper, som grått hår, mens kjernen er den samme. Sadra mente at også kjernen er i bevegelse, og at verden blir skapt på nytt i hvert øyeblikk. Den unge og den gamle Zayd er derfor ikke helt den samme. Likevel holder sjelen sammen, mente han, fordi hvert nytt trinn legger seg oppå det forrige i stedet for å erstatte det."
+      },
+      {
+        title: "Sollys og stearinlys",
+        icon: "🕯️",
+        image: "/images/hooks/mulla-sadra-sollys-og-stearinlys.webp",
+        description: "Du sitter i et mørkt rom med ett stearinlys. Så trekker noen fra gardinene, og sola strømmer inn. Er lyset fra stearinlyset og sollyset to forskjellige ting? Eller er det det samme, bare lys, i to ulike styrker?",
+        takeaway: "Med nettopp dette bildet forklarer Internet Encyclopedia of Philosophy Sadras lære om væren i grader. Alt som finnes, fra en stein til et menneske, er den samme væren i ulik styrke, og Gud er den reneste og sterkeste. Da kan verden både være én og bestå av mange ulike ting. Den tidligere filosofen Suhrawardi hadde beskrevet virkeligheten som lys i mange trinn. Sadra beholdt trinnene, men byttet ut lyset med væren."
+      }
+    ],
+    receptionAndCritique: "Siden tidlig på 1800-tallet har tenkningen til Mulla Sadra vært den ledende filosofien ved de sjiamuslimske lærestedene, og i Iran dominerer skolen hans fortsatt. Han fikk også stor betydning i Sør-Asia, der en kommentar han skrev ble en hjørnestein i undervisningen ved indiske madrasaer fra 1700-tallet. Etter den iranske revolusjonen i 1979 har noen forsøkt å gjøre ham til en revolusjonens filosof, selv om han nesten ikke skrev om politikk. Allerede hans egen elev og svigersønn Lahiji forsvarte Ibn Sinas syn mot ham, senere filosofer har avvist læren om væren i grader, og en retning i Iran mener at han blandet troen med gresk vitenskap og tolket Koranen for fritt."
+  },
+
+  buber: {
+    philosopherId: "buber",
+    historicalContext: "Martin Buber ble født i Wien i 1878, men vokste opp hos besteforeldrene i Lemberg, som i dag heter Lviv og ligger i Ukraina. Bestefaren Salomon Buber var en kjent forsker på gamle jødiske tekster. Martin studerte filosofi, kunsthistorie og psykologi i Wien, Leipzig, Berlin og Zürich, og ble tidlig med i den sionistiske bevegelsen. Han ble først kjent for å gjenfortelle fortellinger fra hasidismen, en jødisk fromhetsbevegelse fra Øst-Europa, og i 1923 kom boka Ich und Du, som gjorde ham berømt som filosof. Han underviste ved universitetet i Frankfurt, men gikk av da nazistene tok makten i 1933, og arbeidet deretter med voksenopplæring for jøder i Tyskland mens forholdene ble stadig vanskeligere. I 1938 flyttet han til Jerusalem og ble professor ved Det hebraiske universitetet, og der bodde han til han døde i 1965.",
+    majorWorks: [
+      {
+        title: "Ich und Du (Jeg og du)",
+        year: 1923,
+        description: "En kort og poetisk bok om de to grunnordene Jeg–Du og Jeg–Det. Buber viser hvordan vi kan møte mennesker, dyr, natur, kunst og Gud som et Du, og hvordan alt likevel glir tilbake til å bli et Det. Boka kom på norsk i 1967, oversatt av Hedvig Wergeland.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2007051400026",
+        urlLabel: "Se boka hos Nasjonalbiblioteket (leses bare på biblioteket)"
+      },
+      {
+        title: "Die Schrift (bibeloversettelsen)",
+        year: 1925,
+        description: "Sammen med filosofen Franz Rosenzweig begynte Buber å oversette den hebraiske Bibelen til tysk. Målet var en tysk tekst der leseren kunne ane det hebraiske språket bak. Rosenzweig døde i 1929, og Buber gjorde arbeidet ferdig alene i 1961."
+      },
+      {
+        title: "Pfade in Utopia (Stier i Utopia)",
+        year: 1947,
+        description: "En bok om utopisk sosialisme. Buber skiller mellom makt som samles hos staten, og fellesskap som vokser nedenfra blant folk som samarbeider. Han advarte mot sosialisme som samler all makt på toppen, og trakk fram kibbutzene, de kollektive landsbyene i Palestina, som et forsøk på ekte fellesskap."
+      },
+      {
+        title: "Die Erzählungen der Chassidim (Fortellinger fra hasidismen)",
+        year: 1949,
+        description: "En stor samling korte fortellinger om hasidiske rabbinere og elevene deres, som Buber hadde samlet og skrevet om i mange år. Fortellingene handler om fellesskap, om forholdet mellom mennesker og om å finne mening i vanlige hverdagsgjøremål. Et utvalg kom på norsk i 1970 med tittelen Lengselens barn, oversatt av Aasmund Brynildsen og Karin Bang.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2009070600057",
+        urlLabel: "Les på norsk hos Nasjonalbiblioteket (nb.no)"
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Treet du ser på",
+        icon: "🌳",
+        image: "/images/hooks/buber-treet-du-ser-pa.webp",
+        description: "Du står foran et stort, gammelt tre. Du kan se det som et bilde av lys og grønt. Du kan tenke på saften som stiger og bladene som puster. Du kan slå opp hvilken art det er, eller regne ut hvor høyt det er. Men noen ganger skjer det noe annet: Du blir bare stående, og treet er ikke lenger noe du undersøker. Det er der, foran deg, og du er der sammen med det.",
+        takeaway: "Dette eksemplet bruker Buber selv i Jeg og du. Så lenge vi måler og sorterer treet, er det et Det for oss. Men vi kan også bli trukket inn i et forhold til det, og da blir det et Du. Buber sier at vi ikke trenger å glemme noe av det vi vet om treet. Han påstår heller ikke at treet har en sjel. Det er treet selv vi møter."
+      },
+      {
+        title: "Personen bak disken",
+        icon: "🥖",
+        image: "/images/hooks/buber-personen-bak-disken.webp",
+        description: "Hver lørdag kjøper du brød i det samme bakeriet. Hun som står bak disken, er for deg bare den som gir deg brødet og tar imot pengene. Det er ikke noe galt i det, for begge har dårlig tid. Men en dag ser du at hun har grått. Du blir stående, ser henne i øynene og spør hvordan det går. Et øyeblikk er hun ikke lenger bare ekspeditøren.",
+        takeaway: "Buber mente at vi ikke kan leve uten Jeg–Det. Det er slik vi får kunnskap, ordner hverdagen og får ting gjort. Men den som bare lever i Det-verdenen, går glipp av det som gjør oss til mennesker. Samtidig kan ingen holde fast et Jeg–Du-møte for alltid. Hvert Du blir et Det igjen, men vi kan leve slik at nye møter blir mulige."
+      }
+    ],
+    receptionAndCritique: "Jeg og du ble en klassiker som har påvirket teologi, pedagogikk og psykologi, og Martin Luther King viste til boka i et kjent brev fra fengselet i Birmingham i 1963. Psykologen Carl Rogers møtte Buber til en offentlig samtale i 1957, og Emmanuel Levinas regnet ham blant sine viktigste påvirkere, selv om de to var uenige. Kritikere har ment at språket hans er så poetisk og svevende at det er vanskelig å vite hva han egentlig påstår, og vennen Franz Rosenzweig klaget over at Jeg–Det-forholdet blir gjort for fattig. Gershom Scholem, som forsket på jødisk mystikk, mente at Buber ga et skjevt bilde av hasidismen, og i politikken ble han kalt urealistisk av sionistiske ledere, mens nyere kritikere har sagt at han ikke møtte palestinerne som likeverdige slik hans egen filosofi krevde."
+  },
+
+  hiratsuka: {
+    philosopherId: "hiratsuka",
+    historicalContext: "Hiratsuka Raichō ble født i Tokyo i 1886 som Hiratsuka Haru, datter av en høy embetsmann i Meiji-tidens Japan, der skolene lærte jenter at målet deres var å bli gode hustruer og kloke mødre. Hun studerte husholdningsfag ved en høyskole for kvinner i Tokyo, men leste helst filosofi og religion, og fra 1905 drev hun zenmeditasjon i en zenhall i Tokyo. I 1911 startet hun Seitō, det første litterære tidsskriftet i Japan laget av kvinner for kvinner, med penger fra moren sin, og hun tok pennenavnet Raichō, som betyr fjellrype, en fugl som lever høyt til fjells. Myndighetene forbød flere nummer av tidsskriftet, og i 1920 grunnla hun Foreningen for nye kvinner sammen med Ichikawa Fusae, som fikk endret en lov slik at kvinner fra 1922 fikk holde og gå på politiske møter. Japanske kvinner fikk likevel ikke stemmerett før etter andre verdenskrig. Etter krigen ble Hiratsuka en ledende stemme i fredsbevegelsen, og hun døde i Tokyo i 1971.",
+    majorWorks: [
+      {
+        title: "Genshi, josei wa taiyō de atta (I begynnelsen var kvinnen solen)",
+        year: 1911,
+        description: "Manifestet i første nummer av Seitō. Hun skriver at kvinner en gang lyste som solen, men nå skinner som månen i andres lys, og at hver kvinne bærer et skjult geni som må få komme fram. Åpningen er blitt et av de mest kjente slagordene i japansk kvinnekamp."
+      },
+      {
+        title: "Marumado yori (Fra det runde vinduet)",
+        year: 1913,
+        description: "Hennes første essaysamling, med blant annet teksten Den nye kvinnen, der hun selv tok i bruk skjellsordet avisene brukte om kvinnene i Seitō. Myndighetene forbød boka rett etter at den kom ut, fordi den angivelig truet familieordningen og god moral."
+      },
+      {
+        title: "Bosei hogo no shuchō wa irai-shugi ka (Er kravet om morsvern bare avhengighet?)",
+        year: 1918,
+        description: "Svaret til poeten Yosano Akiko i tidsskriftet Fujin Kōron. Hiratsuka argumenterer for at staten bør støtte kvinner som føder og oppdrar barn, fordi morsarbeidet er et arbeid for hele samfunnet. Striden som fulgte, er kjent som morsvern-debatten."
+      },
+      {
+        title: "Genshi, josei wa taiyō de atta (selvbiografi)",
+        year: 1971,
+        description: "Selvbiografien, som hun dikterte til det siste på sykehuset og som kom ut i fire bind fra 1971 til 1973. Den handler om oppveksten, zenmeditasjonen, årene med Seitō og kampen for kvinners rettigheter. En engelsk oversettelse kom ut i 2006.",
+        url: "https://cup.columbia.edu/book/in-the-beginning-woman-was-the-sun/9780231138123",
+        urlLabel: "Se den engelske utgaven hos Columbia University Press"
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Sol eller måne?",
+        icon: "☀️",
+        image: "/images/hooks/hiratsuka-sol-eller-mane.webp",
+        description: "Tenk på en gang du gjorde noe mest for å få ros: en tegning du visste at læreren ville like, eller et bilde som skulle få mange likerklikk. Da skinner du litt som månen, i lys du har lånt fra andre. Kjenner du også det motsatte, at du gjør noe fordi det kommer fra deg selv, uansett hva andre synes?",
+        takeaway: "I 1911 skrev Hiratsuka at kvinnen en gang hadde vært som solen, som lyser av seg selv, men at hun nå var som månen, som bare skinner i lys fra andre. Hun mente at alle kvinner bærer et skjult geni i seg. Utdanning, arbeid og stemmerett var viktige redskaper, skrev hun, men selve målet var at hver enkelt skulle finne sin egen kraft innenfra."
+      },
+      {
+        title: "Er det å være mor en jobb?",
+        icon: "👶",
+        image: "/images/hooks/hiratsuka-mor-som-jobb.webp",
+        description: "I Norge får foreldre penger fra staten i mange måneder når de får barn. Men tenk deg at en politiker sier at den som vil ha barn, får klare seg selv, og at ingen skal leve av staten. Er foreldrepenger en gave, eller betaling for et arbeid som hele samfunnet trenger?",
+        takeaway: "I 1918 havnet Hiratsuka i en berømt strid med poeten Yosano Akiko. Yosano mente at kvinner måtte klare seg selv økonomisk, og at støtte fra staten gjorde dem avhengige. Hiratsuka svarte at det å føde og oppdra barn er et arbeid for samfunnet, og at mødre ikke tar imot nåde når de får støtte, like lite som embetsmenn og offiserer gjør det når de får lønn. Sosialisten Yamakawa Kikue mente at begge overså det egentlige problemet: selve det kapitalistiske systemet, som presset mange kvinner ut i et hardt liv."
+      }
+    ],
+    receptionAndCritique: "Hiratsuka regnes som en pionér i den japanske kvinnebevegelsen, og hun inspirerte blant andre den koreanske forfatteren Na Hye-sok; nyere forskning regner henne også som filosof, ikke bare som aktivist. Allerede i samtiden fikk hun kritikk: Yosano Akiko mente at kravet om statsstøtte til mødre gjorde kvinner avhengige, og sosialisten Yamakawa Kikue og anarkisten Itō Noe mente at Foreningen for nye kvinner mest tok seg av kvinner fra middelklassen. Mest omstridt i dag er at hun støttet ideer fra rasehygienen (eugenikk), som var utbredt i mange land på den tiden: foreningen ville forby menn med kjønnssykdommer å gifte seg, og hun begrunnet det blant annet med at sykdommene skadet det japanske folket. Etter andre verdenskrig ble hun en samlende skikkelse i fredsbevegelsen, og en protest hun sendte til en internasjonal kvinneorganisasjon etter en amerikansk hydrogenbombeprøve i 1954, førte til den første verdenskongressen for mødre året etter."
+  },
+
+  watsuji: {
+    philosopherId: "watsuji",
+    historicalContext: "Watsuji Tetsurō ble født 1. mars 1889 i Himeji i Hyōgo-prefekturen, som sønn av en lege, i Meiji-tiden da landet raskt tok inn vestlig kunnskap. Som ung drømte han om å bli dikter som engelskmannen Byron, men han valgte filosofi ved universitetet i Tokyo; der ble oppgaven hans om Nietzsche avvist, og han måtte skrive en ny om Schopenhauer på kort tid. Fra 1913 var han med i en samtalegruppe hjemme hos forfatteren Natsume Sōseki, og rundt 1918 vendte han seg bort fra vestlig individualisme og begynte å studere japanske templer, kunst og gamle tekster. I 1925 ble han tilbudt jobb ved universitetet i Kyoto av blant andre Nishida Kitarō, og i 1927 reiste han til Tyskland, der han leste Heideggers helt nye bok Væren og tid. Fra 1934 til 1949 var han professor i etikk i Tokyo, gjennom årene med militarisme og krig, og han døde 26. desember 1960.",
+    majorWorks: [
+      {
+        title: "Koji junrei (Pilegrimsreise til de gamle templene)",
+        year: 1919,
+        description: "En bok om templene, statuene og kunstskattene i den gamle keiserbyen Nara, skrevet etter en reise dit. Boka viste fram skjønnheten i de gamle tempelbygningene og buddhastatuene og ble svært populær."
+      },
+      {
+        title: "Fūdo (Klima og kultur)",
+        year: 1935,
+        description: "Boka som kom ut av reisen til Europa. Watsuji viser hvordan vind, vær og landskap former hvordan folk bygger, kler seg og tenker, og han deler verden inn i tre typer klima: monsun, ørken og eng. Den regnes som en forløper for de mange bøkene om japansk særpreg som kom etter krigen."
+      },
+      {
+        title: "Rinrigaku (Etikk)",
+        year: 1937,
+        description: "Hovedverket, som kom i tre bind i 1937, 1942 og 1949. Her forklarer han mennesket som både enkeltperson og del av fellesskap, og etikk som læren om forholdene mellom oss. Verket handler også om familie, lokalsamfunn og stat, og i siste bind om forholdet mellom nasjoner.",
+        url: "https://sunypress.edu/Books/W/Watsuji-Tetsuro-s-Rinrigaku",
+        urlLabel: "Se den engelske oversettelsen hos forlaget (SUNY Press)"
+      },
+      {
+        title: "Sakoku: Nihon no higeki (Stengt land: Japans tragedie)",
+        year: 1950,
+        description: "En bok om tiden da Japan i over to hundre år nesten stengte seg for omverdenen. Watsuji mente at isolasjonen gjorde at landet visste for lite om resten av verden, og at det var en av grunnene til krigen. Boka ble en bestselger og fikk en litteraturpris."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Robinson er aldri helt alene",
+        icon: "🏝️",
+        image: "/images/hooks/watsuji-robinson-er-aldri-helt-alene.webp",
+        description: "I romanen om Robinson Crusoe fra 1719 strander en sjømann alene på en øde øy, der han blir i 28 år. Han bygger seg et hjem, holder geiter, skjærer merker i en stolpe for å holde styr på dagene og får en papegøye. Han leser i Bibelen. Og hele tiden speider han etter et skip som kan hente ham. Er han egentlig alene?",
+        takeaway: "Watsuji brukte selv Robinson som eksempel. Selv på øya snakker Robinson et språk han har lært av andre, og han bygger, lager mat og syr klær slik han har lært hjemme. Han håper at andre skal komme og redde ham. Derfor mente Watsuji at et menneske uten forhold til andre bare finnes i tanken, slik som Hobbes sin naturtilstand. I virkeligheten står vi alltid allerede i et mellom."
+      },
+      {
+        title: "Kulda vi kjenner sammen",
+        icon: "❄️",
+        image: "/images/hooks/watsuji-kulda-vi-kjenner-sammen.webp",
+        description: "En morgen i januar går du ut døra, og kulda biter i kinnene. Du kjenner den før du har sett på termometeret. Du trekker jakka tettere, og det første du sier til naboen, er at det er kaldt i dag. Huset ditt har tykke vegger, og klærne dine er laget for vinter, fordi folk der du bor har levd med slike vintre i hundrevis av år.",
+        takeaway: "Watsuji brukte kulde som eksempel i boka Fūdo. Kulda er ikke bare en ting der ute som vi måler. Vi er allerede ute i kulda, og vi kjenner den sammen med andre. Klimaet viser seg i hus, klær, mat og måten vi er sammen på, og gjennom det blir vi kjent med oss selv. Derfor mente han at mennesket må forstås i rom og landskap, ikke bare i tid, slik Heidegger gjorde."
+      }
+    ],
+    receptionAndCritique: "Watsuji regnes som en av de viktigste japanske filosofene i det 20. århundre, og Rinrigaku er blitt kalt det fremste verket i moderne japansk etikk. Han gjorde zenmunken Dōgen kjent igjen etter lang tids glemsel, og tanken om fūdo er tatt opp av blant andre den franske geografen Augustin Berque og brukes i dag i diskusjoner om miljø. Kritikere mener at Fūdo forklarer for mye ut fra klimaet, og etter krigen ble han sterkt kritisert fordi han hadde gitt staten og keiseren en høy plass og skrevet at japansk kultur var overlegen fordi den la vekt på å ofre seg for helheten. Andre peker på at han i siste bind av Rinrigaku skrev at ingen nasjon har rett til å tvinge sin kultur på andre, og at han i Sakoku forklarte krigen med at Japan hadde stengt seg inne og visste for lite om verden."
+  },
+
+  ambedkar: {
+    philosopherId: "ambedkar",
+    historicalContext: "Bhimrao Ramji Ambedkar ble født 14. april 1891 i garnisonsbyen Mhow i det britiskstyrte India, i mahar-kasten, som ble behandlet som urørlige. På skolen måtte han sitte på en sekk han tok med hjemmefra, og han fikk bare drikke når en skoleansatt helte vannet for ham fra høyt oppe, fordi han ikke fikk røre verken vannet eller karet det sto i. Med stipend fra fyrstestaten Baroda studerte han ved Columbia University i New York fra 1913, der han ble påvirket av filosofen John Dewey, og senere ved London School of Economics; han tok doktorgrader i økonomi begge steder og utdannet seg også til advokat i London. På 1920- og 1930-tallet ledet han kampen for de urørliges rettigheter, og han havnet i skarp strid med Gandhi om hvordan de skulle være representert i de folkevalgte forsamlingene. Etter at India ble selvstendig i 1947, ble han landets første justisminister og leder for komiteen som skrev utkastet til grunnloven, som forbød urørlighet og ble vedtatt 26. november 1949. Han gikk av som minister i 1951 da lovforslaget om ny familie- og arverett for hinduer ble stanset, gikk over til buddhismen i Nagpur i oktober 1956 og døde i Delhi 6. desember samme år.",
+    majorWorks: [
+      {
+        title: "Castes in India: Their Mechanism, Genesis and Development (Kaster i India)",
+        year: 1917,
+        description: "Et foredrag Ambedkar holdt som 25-åring på et seminar i antropologi ved Columbia University i 1916, trykt i tidsskriftet Indian Antiquary året etter. Han forklarer kastene med ekteskapsregler: En kaste oppstår når en gruppe bare lar medlemmene gifte seg innenfor gruppen. Han mente at brahminene, prestekasten, begynte med dette, og at andre grupper etterlignet dem."
+      },
+      {
+        title: "Annihilation of Caste (Utslettelsen av kastene)",
+        year: 1936,
+        description: "En tale Ambedkar skrev til et møte i Lahore arrangert av hinduiske reformvenner som var mot kastesystemet. Arrangørene syntes teksten var for krass mot hinduismen og avlyste hele møtet, og Ambedkar ga den ut selv. Her kritiserer han forsvaret av kastene og skriver at det ideelle samfunnet bygger på frihet, likhet og brorskap. Gandhi svarte på teksten, og Ambedkar svarte Gandhi i neste utgave i 1937."
+      },
+      {
+        title: "Waiting for a Visa (Venter på visum)",
+        description: "Korte selvbiografiske fortellinger, skrevet rundt 1935–1936 og utgitt først i 1990. Ambedkar forteller om hvordan han ble behandlet som urørlig, fra en reise som niåring til at han ble jaget fra et vertshus i Baroda etter studiene i utlandet, selv om han da var høyt utdannet. Han ville vise lesere utenfor India hva urørlighet var i praksis."
+      },
+      {
+        title: "The Buddha and His Dhamma (Buddha og hans lære)",
+        year: 1957,
+        description: "Ambedkars siste bok, fullført like før han døde og utgitt året etter. Han forteller om Buddhas liv og lære og leser den som en lære om moral og likeverd i denne verden. Boka regnes som den viktigste teksten for navayana-buddhistene, men den bryter med tradisjonelle buddhistiske skoler på flere punkter."
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Vannet i Mahad",
+        icon: "💧",
+        image: "/images/hooks/ambedkar-vannet-i-mahad.webp",
+        description: "Tenk deg at du er tørst på skolen. Det står vann der, men du har ikke lov å røre verken vannet eller koppen. Bare når en voksen har tid, heller han vann ned i hendene dine fra høyt oppe, så han ikke kommer borti deg. Har han ikke tid, får du ikke drikke. Slik var skoledagene for Ambedkar rundt år 1900. Tenk deg så at du er voksen og fortsatt ikke får hente vann fra brønnen alle andre i byen bruker. Hva ville du gjort?",
+        takeaway: "I 1927 ledet Ambedkar en ikkevoldelig aksjon i byen Mahad. Han gikk til det offentlige vannbassenget og drakk av vannet, og tusenvis av urørlige fulgte etter. Etterpå holdt noen fra de høyere kastene et renselsesritual for bassenget. For Ambedkar handlet vannet om menneskeverd: Retten til å bruke det som er felles, er en rett alle har. Ti år senere slo domstolen i Bombay fast at de urørlige hadde rett til vannet."
+      },
+      {
+        title: "Muren ingen kan se",
+        icon: "🧱",
+        image: "/images/hooks/ambedkar-muren-ingen-kan-se.webp",
+        description: "Se for deg en skolegård uten et eneste gjerde. Likevel vet alle hvem som sitter med hvem, og ingen fra den ene gjengen setter seg noen gang ved bordet til den andre. Rektor kan rive et gjerde på en dag. Men hvordan river man en grense som bare finnes i hodene til dem som holder seg til den?",
+        takeaway: "I Annihilation of Caste skrev Ambedkar at kaste ikke er en fysisk ting, som en mur av murstein eller et piggtrådgjerde, men en forestilling i folks hoder. Han mente at giftermål på tvers av kastene ville løse dem opp, men at folk ikke gjør det så lenge de tror at de hellige skriftene som lærer bort kastene, har autoritet. Det hjelper derfor lite å skjelle ut dem som holder på kastene. Det er troen på skriftene som må utfordres, mente han."
+      }
+    ],
+    receptionAndCritique: "Ambedkar er i dag en av de mest hedrede personene i India: I 1990, lenge etter at han døde, fikk han landets høyeste sivile utmerkelse, Bharat Ratna, og bursdagen hans er offentlig fridag i mange delstater. Arbeidet hans har formet Indias kvoteordninger, der plasser i skole og offentlige stillinger settes av til grupper fra de laveste kastene, og ved folketellingen i 2011 var rundt sju millioner indere navayana-buddhister, altså tilhengere av buddhismen han grunnla. Gandhi svarte på Annihilation of Caste at skriftene Ambedkar hadde valgt ut, ikke kunne godtas som ekte, og at en religion må bedømmes etter sine beste tilhengere, ikke de verste, og andre kritikere har ment at han satte kastespørsmålet foran samarbeidet med frigjøringsbevegelsen. Buddhologer som Richard Gombrich har påpekt at Buddha ikke var en samfunnsreformator, slik at Ambedkars buddhisme er en ny tolkning, mens Ambedkar selv mente at han bare vekket til live den opprinnelige læren."
+  },
+
+  mernissi: {
+    philosopherId: "mernissi",
+    historicalContext: "Fatima Mernissi ble født i 1940 i Fès i Marokko, som da var et fransk protektorat. Hun vokste opp i et stort hus der kvinnene i slekta bodde sammen bak murer, og selv om mora og bestemora ikke kunne lese, fikk hun gå på koranskole og på en skole drevet av den nasjonale frigjøringsbevegelsen. Hun studerte i Rabat og ved Sorbonne i Paris, og tok doktorgraden i sosiologi ved Brandeis University i USA. Deretter underviste hun ved Mohammed V-universitetet i Rabat og gjorde undersøkelser om kvinners liv og arbeid for blant andre UNESCO og Den internasjonale arbeidsorganisasjonen (ILO). På slutten av 1980-tallet ble det i Marokko diskutert å endre familieloven, og Mernissi gikk inn i et fagfelt som nesten bare menn hadde arbeidet i: tolkningen av islams religiøse tekster. Hun var også aktiv i det sivile samfunnet, blant annet med skriveverksteder og nettverket Caravane Civique, og døde i Rabat i 2015.",
+    majorWorks: [
+      {
+        title: "Beyond the Veil",
+        year: 1975,
+        description: "Doktoravhandlingen hennes om forholdet mellom kvinner og menn i et muslimsk samfunn i endring, med Marokko som eksempel. Her sammenlignet hun synet på kvinner hos psykoanalytikeren Sigmund Freud og den middelalderske lærde al-Ghazali. Boka regnes som en klassiker innen sosiologi og antropologi om kvinner i muslimske samfunn."
+      },
+      {
+        title: "Le harem politique (The Veil and the Male Elite)",
+        year: 1987,
+        description: "Den mest kjente boka hennes, om profeten Muhammeds hustruer og kvinnene i den første muslimske menigheten. Mernissi gransker hadith-fortellinger som har vært brukt til å holde kvinner utenfor politikk og offentlighet, og spør hvem som fortalte dem videre, og hvorfor. Boka ble utgitt i Frankrike og var lenge forbudt i Marokko."
+      },
+      {
+        title: "Sultanes oubliées (The Forgotten Queens of Islam)",
+        year: 1990,
+        description: "En bok om kvinner som styrte stater og hadde politisk makt i den muslimske verdens historie. Mernissi ville hente fram en historie som var glemt, og vise at kvinner har hatt ledende roller, selv om mange har ment at religionen utelukker det."
+      },
+      {
+        title: "Drømmer om frihet: fra min oppvekst i harem (Dreams of Trespass)",
+        year: 1994,
+        description: "En delvis oppdiktet fortelling om barndommen i Fès på 1940-tallet, fortalt av jenta Fatima. Kvinnene i huset drømmer om å krysse grensene som holder dem inne, og flere av dem mener at reglene ikke kommer fra islam, men fra mennesker. Boka er oversatt til mer enn 20 språk, og kom på norsk samme år, oversatt av Kari Kemény.",
+        url: "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013052706016",
+        urlLabel: "Les på norsk hos Nasjonalbiblioteket (nb.no)"
+      }
+    ],
+    thoughtExperiments: [
+      {
+        title: "Grensen ved porten",
+        icon: "🚪",
+        image: "/images/hooks/mernissi-grensen-ved-porten.webp",
+        description: "Du er ni år og bor i et stort hus sammen med mange slektninger. Ved porten sitter en vakt som passer på at kvinnene i huset ikke går ut uten lov. Fetteren din på samme alder får løpe ut på gata. Når du spør hvorfor, får du høre at grensen er hellig og at det alltid har vært slik. Hvordan kan du finne ut om grensen kommer fra Gud, fra naturen eller fra noen mennesker som en gang bestemte den?",
+        takeaway: "Situasjonen ligner Mernissis fortelling om barndommen i Fès på 1940-tallet. Der forklarer faren at Gud har satt grenser, hudud på arabisk, mellom kvinner og menn. Men kvinnene i huset drømmer om å krysse dem, og mora og bestemora mener at reglene ikke kommer fra islam. For Mernissi ble slike grenser et bilde på skiller som mennesker har laget, og som derfor kan endres. Spørsmålet om hvem som har trukket en grense, går igjen i hele forfatterskapet hennes."
+      },
+      {
+        title: "Haremet i prøverommet",
+        icon: "👗",
+        image: "/images/hooks/mernissi-haremet-i-proverommet.webp",
+        description: "Du finner en jakke du liker, men butikken har den bare i de minste størrelsene. På vei hjem ser du reklamebilder der alle modellene er unge, slanke og ser nesten like ut. Ingen har forbudt deg noe, og ingen holder deg inne. Men er du helt fri når du hele tiden måles mot et bilde du ikke har valgt selv?",
+        takeaway: "Mange i Vesten har sett på haremet som et bilde på muslimske kvinner som er stengt inne. I boka Scheherazade Goes West (2001) snudde Mernissi spørsmålet. Hun mente at vestlige kvinner også lever i et harem, men at murene er krav om ungdom, skjønnhet og en liten klesstørrelse. Allerede i sin første bok skrev hun at vestlige kvinner er tildekket av ungdom og skjønnhet, og at de blir nesten usynlige når de mister dem. Poenget hennes var at begrensninger kan være både synlige og usynlige, og at ingen kultur bør tro at bare de andre er ufrie."
+      }
+    ],
+    receptionAndCritique: "Mernissi regnes som en av grunnleggerne av islamsk feminisme, en retning som argumenterer for likestilling ut fra islams egne kilder, og hun har inspirert senere muslimske feminister og organisasjoner som Musawah. For forfatterskapet fikk hun Prinsen av Asturias' pris for litteratur sammen med Susan Sontag i 2003 og Erasmusprisen i 2004. Le harem politique utfordret konservative religiøse lærde og var lenge forbudt i Marokko, Iran og flere av golfstatene. Forskeren Ibtissam Bouachrine har kritisert henne for å granske hadith, som er overlevert av mennesker, men ikke vanskelige vers i Koranen, og for å gi et for lyst bilde av islams første tid, mens andre har påpekt at erindringsboka Dreams of Trespass er delvis oppdiktet og har ord og detaljer som ikke passer helt med Marokko på 1940-tallet."
+  },
+
   konfucius: {
     philosopherId: 'konfucius',
     historicalContext:

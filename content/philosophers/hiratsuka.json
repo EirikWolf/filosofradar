@@ -1,0 +1,67 @@
+{
+  "id": "hiratsuka",
+  "name": "Hiratsuka Raichō",
+  "nameOriginal": "平塚らいてう",
+  "born": {
+    "year": 1886,
+    "approx": false
+  },
+  "died": {
+    "year": 1971,
+    "approx": false
+  },
+  "tradition": "japanese-korean",
+  "schools": [
+    "feminisme",
+    "zenbuddhisme",
+    "pasifisme"
+  ],
+  "themes": {
+    "ethics": 4,
+    "metaphysics": 2,
+    "knowledge": 1,
+    "politics": 5,
+    "logic": 0,
+    "mind": 3,
+    "meaning": 4,
+    "beauty": 2
+  },
+  "themeNotes": "Kjernen hos Hiratsuka er kvinners frihet, i samfunnet og i loven (politikk) og i synet på ekteskap, kjærlighet og morsrollen (etikk). Frigjøringen skulle også skje innenfra, og her bygde hun på zenmeditasjon og tanken om et dypeste selv som verken er mann eller kvinne (sinn, mening).",
+  "keyIdeas": [
+    {
+      "title": "Kvinnen var en gang solen",
+      "text": "Da tidsskriftet Seitō kom ut i 1911, skrev Hiratsuka at kvinnen en gang hadde vært som solen, som lyser av seg selv. Nå var hun som månen, som bare skinner i lys fra andre. Hun mente at hver eneste kvinne bærer et skjult geni i seg. Fra zenmeditasjonen hadde hun lært at det dypeste selvet verken er mann eller kvinne."
+    },
+    {
+      "title": "Den nye kvinnen",
+      "text": "Den japanske staten lærte jenter at de skulle bli gode hustruer og kloke mødre. Hiratsuka avviste dette idealet. Hun mente at et ekteskap uten kjærlighet gjør kvinnen til en tjener. Utdanning, arbeid og stemmerett var viktig, skrev hun, men bare som redskaper. Ekte frihet måtte komme innenfra, og kvinner skulle ikke bare etterligne menn og gå i sporene deres."
+    },
+    {
+      "title": "Morsarbeid er samfunnsarbeid",
+      "text": "Hiratsuka mente at det å føde og oppdra barn ikke bare er en privat sak, men et arbeid for hele samfunnet. Derfor burde staten støtte mødre med penger. Det var ikke nåde, mente hun, like lite som lønn til embetsmenn og offiserer er nåde. Poeten Yosano Akiko var uenig og mente at slik støtte gjorde kvinner avhengige av staten."
+    }
+  ],
+  "quote": {
+    "text": "I begynnelsen var kvinnen i sannhet solen. Hun var et ekte menneske. Nå er kvinnen månen, en måne som lever av andre og skinner i andres lys, med et ansikt blekt som en sykes.",
+    "work": "Genshi, josei wa taiyō de atta (I begynnelsen var kvinnen solen), Seitō nr. 1, september 1911",
+    "source": "https://bungeikan.japanpen.or.jp/3518/",
+    "translator": "egen oversettelse fra japansk"
+  },
+  "thinkAbout": "Gjør du ting fordi de kommer fra deg selv, eller for å skinne i lyset fra andres ros? Hva ville det bety for deg å lyse som en sol?",
+  "influencedBy": [
+    "buddha"
+  ],
+  "wikidata": "Q508522",
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hiratsuka_Raich%C5%8D"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy (Japansk filosofi)",
+      "url": "https://plato.stanford.edu/entries/japanese-philosophy/"
+    }
+  ],
+  "gender": "kvinne",
+  "reviewed": true
+}

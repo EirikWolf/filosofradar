@@ -1,0 +1,76 @@
+{
+  "id": "buber",
+  "name": "Martin Buber",
+  "nameOriginal": "מרטין בובר",
+  "born": {
+    "year": 1878,
+    "approx": false
+  },
+  "died": {
+    "year": 1965,
+    "approx": false
+  },
+  "tradition": "islamic-jewish",
+  "schools": [
+    "dialogfilosofi",
+    "jødisk religionsfilosofi"
+  ],
+  "themes": {
+    "ethics": 4,
+    "metaphysics": 3,
+    "knowledge": 2,
+    "politics": 3,
+    "logic": 2,
+    "mind": 4,
+    "meaning": 5,
+    "beauty": 2
+  },
+  "themeNotes": "Kjernen hos Buber er møtet mellom mennesker og mellom mennesket og Gud (mening og det hellige, etikk), og tanken om at et jeg blir til gjennom et du (sinn). Han skrev også om fellesskap og om jøder og arabere i Palestina (politikk), og om hvordan vi møter natur og kunst.",
+  "keyIdeas": [
+    {
+      "title": "Jeg–Du og Jeg–Det",
+      "text": "Buber mente at vi har to grunnleggende måter å forholde oss til verden på. I et Jeg–Det-forhold ser vi noe som en ting vi kan måle, sortere og bruke. I et Jeg–Du-forhold møter vi den andre som en hel og levende helhet, uten å putte den i en bås. Et Du kan være et menneske, men også et dyr, et tre eller Gud."
+    },
+    {
+      "title": "Jeget blir til i møtet",
+      "text": "Ifølge Buber finnes det ikke noe jeg helt for seg selv. Et menneske blir seg selv gjennom forholdet til andre, og det viktigste skjer ikke inni hver av oss, men i rommet mellom oss. Han mente også at hvert ekte møte peker mot et evig Du, som han forbandt med Gud."
+    },
+    {
+      "title": "Dialog også i politikken",
+      "text": "Buber var sionist, men mente at jøder og arabere i Palestina måtte leve side om side som likeverdige. Han gikk inn for én felles stat for begge folkene. Etter at Israel ble opprettet i 1948, godtok han staten, men kritiserte hvordan de arabiske flyktningene ble behandlet. Mange av lederne syntes han var urealistisk."
+    }
+  ],
+  "quote": {
+    "text": "Alt virkelig liv er møte.",
+    "work": "Ich und Du (Jeg og du, 1923), første del",
+    "source": "https://de.wikiquote.org/wiki/Martin_Buber",
+    "translator": "egen oversettelse fra tysk"
+  },
+  "thinkAbout": "Tenk på noen du ser nesten hver dag uten egentlig å se dem, for eksempel en bussjåfør eller en i kantina. Hva skulle til for at du møtte dem som et Du, og ikke bare som en som gjør en jobb for deg?",
+  "influencedBy": [
+    "kant",
+    "kierkegaard",
+    "nietzsche"
+  ],
+  "wikidata": "Q84423",
+  "links": [
+    {
+      "label": "Store norske leksikon",
+      "url": "https://snl.no/Martin_Buber"
+    },
+    {
+      "label": "Wikipedia (norsk)",
+      "url": "https://no.wikipedia.org/wiki/Martin_Buber"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/buber/"
+    },
+    {
+      "label": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/buber/"
+    }
+  ],
+  "gender": "mann",
+  "reviewed": true
+}
