@@ -83,8 +83,10 @@
 - [x] Komplette dypdykk for samtlige 80 filosofer: Historisk kontekst, hovedverker, klassiske tankeeksperimenter og resepsjon/kritikk
 - [x] Tester for Ex.phil og dypdykk grønne (`tests/exphil.test.ts`, `tests/deepdive.test.ts`)
 
-## Fase 11 (valgfri) – «Spør filosofen» ⬜
+## Fase 11 (valgfri) – «Spør filosofen» ⏸️ lagt bort inntil videre
+Lagt bort 2026-12-11, se B-024 i `docs/BESLUTNINGER.md`. Punktene under gjelder hvis fasen tas opp igjen.
+
 Krever Blaze-plan, Cloud Functions og API-nøkkel (prosjekteierens, lagret som Firebase secret – aldri i koden).
 - [ ] Budsjettvarsel og hard grense satt; antall spørsmål per besøk begrenset
 - [ ] Svarene er tydelig merket som AI-simulering, bygger på filosof-filen, og er alderstilpasset
-- [ ] Beslutning om dette er verdt kostnaden loggført
+- [x] Beslutning om dette er verdt kostnaden loggført (B-024: ikke nå)
