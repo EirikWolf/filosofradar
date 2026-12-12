@@ -1,0 +1,35 @@
+name: Dependabot automatisk merge
+
+# ADR 0080 (homelab-vault): Dependabot sine sikkerhets-PR-er merges automatisk
+# når CI er grønn, men bare patch og minor. Major-versjoner, vanlige
+# versjons-PR-er og actions-oppdateringer merges fortsatt for hånd.
+#
+# Jobben slår bare på GitHubs auto-merge. Selve mergen venter på at de
+# påkrevde sjekkene i grenbeskyttelsen er grønne. Ingenting rulles ut: merge
+# til main publiserer ikke i dette repoet.
+#
+# Merk: en merge gjort med GITHUB_TOKEN starter ikke nye arbeidsflyter, så CI
+# kjører ikke på main etter en automatisk merge. CI har kjørt på PR-en.
+
+on: pull_request
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  automerge:
+    # Bare PR-er Dependabot har åpnet. En PR fra en fork får uansett et
+    # lesebart token, så den kan ikke slå på auto-merge.
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Les hva Dependabot oppdaterer
+        id: meta
+        uses: dependabot/fetch-metadata@v2
+      - name: Slå på automatisk merge for sikkerhetsgruppen, patch og minor
+        if: steps.meta.outputs.dependency-group == 'sikkerhetsoppdateringer' && steps.meta.outputs.update-type != 'version-update:semver-major'
+        run: gh pr merge --auto --squash "$PR_URL"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
