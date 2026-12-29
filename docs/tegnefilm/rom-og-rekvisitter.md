@@ -171,6 +171,10 @@ Veska er viktig: i episode 4 er det i den yoghurtboksen ligger.
 | Sartre og de Beauvoir | to kaffekopper | ep. 6 |
 | Popper | svart fjær | ep. 7 |
 
+Vedøksa, voksbiten og lommeuret synes i bildene i episode 1, men står ikke i manuset
+til den. Voksbiten ser litt smeltet ut allerede der. Episode 1 er låst, så i episode 4
+har Descartes en ny, hel bit.
+
 ## Stjernekartet
 
 Stjernene i skråtaket står der beboerne bodde. Taket er tegningen fra episode 1
