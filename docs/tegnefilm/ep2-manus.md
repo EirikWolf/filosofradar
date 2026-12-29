@@ -5,8 +5,7 @@ Skrevet etter skrivereglene i `docs/tegnefilm/episoder.md`: ett BILDE er én
 handling på 5–6 sekunder, én replikk per bilde, høyst tre figurer i bildet og
 stillestående kamera. Rom, klær og gjenstander: `docs/tegnefilm/rom-og-rekvisitter.md`.*
 
-*(Revidert 2026-12-29 etter gjennomgangen av andre utkast. Endringene er merket
-«Endret 2026-12-29» eller står i lista «Endret i denne runden» til slutt.)*
+*(Status: til ekstern revisjon. Hva som er endret og hvorfor, står i `docs/tegnefilm/endringslogg.md`.)*
 
 **Hvordan manuset leses:**
 - **BILDE** er det seeren ser. Replikkene står under figurnavnet. *(V.O.)*
@@ -21,24 +20,28 @@ stillestående kamera. Rom, klær og gjenstander: `docs/tegnefilm/rom-og-rekvisi
   gjør at de andre opptakene beholder nummeret sitt.
 - Maja står til venstre og ser mot høyre. Platon står til høyre og ser mot
   venstre. Aristoteles står bak arbeidsbordet mellom dem.
+- **INT.** er en scene inne, **EKST.** en scene ute.
 - *(Lyd: …)* er en lydeffekt. *(Pause.)* betyr at bildet står ett sekund ekstra.
 
 **Der vi slapp:** Sokrates er borte fra gangen. Platon og Aristoteles har
-begynt å krangle ved kjøkkenbordet (episode 1, scene 8).
+begynt å krangle på kjøkkenet (episode 1, scene 8).
 
 ---
 
-## 1. INT. KJØKKENET – TORSDAG KVELD *(ca. 45 s)*
+## 1. INT. KJØKKENET – TORSDAG KVELD *(ca. 35 s)*
 
 **TITTELKORT:** *Kollektivet. Den perfekte pizzaen.*
 
-**BILDE:** Et grønt, ryddig kjøkken. Krukkene står på hver sin hylle med en
-kort lapp: MEL, SALT, GJÆR. Det er mørkt utenfor vinduet. **ARISTOTELES**
-setter melkrukka tilbake på plassen sin. *(Navneskilt: Aristoteles. Lyd: glass
+**BILDE:** Hele kjøkkenet: grønt og ryddig, med ild i vedovnen til venstre og et
+mørkt vindu til høyre. **ARISTOTELES** står med ryggen halvt til og setter
+melkrukka tilbake på plassen sin. *(Navneskilt: Aristoteles. Lyd: glass
 mot tre, ild som knitrer i vedovnen.)*
 
-**BILDE:** Maja kommer inn fra venstre med en full handlepose og legger en lapp
-på arbeidsbordet: *Innflyttingsfest fredag*. *(Lyd: papirpose.)*
+**BILDE (stillbilde):** Tre krukker på rad på hylla, hver med en kort lapp: MEL,
+SALT, GJÆR.
+
+**BILDE:** Maja kommer inn fra venstre med en full handlepose og setter den på
+arbeidsbordet. *(Lyd: papirpose.)*
 
 > **MAJA**
 > Jeg lager pizza til festen. Den perfekte pizzaen.
@@ -54,15 +57,17 @@ på arbeidsbordet: *Innflyttingsfest fredag*. *(Lyd: papirpose.)*
 > **ARISTOTELES**
 > Av hvem? En sulten student trenger mer enn en trøtt filosof. [2]
 
-**BILDE:** Maja skriver «12 sultne» på lappen.
+**BILDE:** Maja skriver på en lapp på arbeidsbordet.
+
+**BILDE (stillbilde):** Lappen: *Innflyttingsfest fredag. 12 sultne.*
 
 > **ARISTOTELES**
-> Ikke for mye og ikke for lite. Hva som er passe, kommer an på hvem som spiser. [2]
+> Ikke for mye, ikke for lite. Det avhenger av hvem som spiser. [2]
 
-## 2. INT. KJØKKENET – TORSDAG KVELD *(ca. 65 s)*
+## 2. INT. KJØKKENET – TORSDAG KVELD *(ca. 50 s)*
 
-**BILDE:** **PLATON** kommer inn fra gangen med den tykke notatboka under
-armen. Han ser på melposen. *(Navneskilt: Platon.)*
+**BILDE:** **PLATON** kommer inn fra gangen, fra venstre, med den tykke notatboka
+under venstre arm. *(Navneskilt: Platon.)*
 
 > **PLATON**
 > Du kommer ikke til å klare det.
@@ -75,7 +80,7 @@ armen. Han ser på melposen. *(Navneskilt: Platon.)*
 > **PLATON**
 > Ingen klarer det. Har du noen gang sett en pizza som er en perfekt sirkel? [3]
 
-**BILDE:** Maja kjevler ut deigen på benken. Kanten blir bulkete.
+**BILDE:** Maja kjevler ut deigen på arbeidsbordet. Kanten blir bulkete.
 *(Lyd: kjevle mot tre.)*
 
 > **MAJA**
@@ -92,9 +97,11 @@ den med en kniv.
 > **PLATON**
 > Den perfekte sirkelen finnes bare som idé. Den kan tenkes, ikke bakes. [3] [4]
 
-**BILDE:** Platon legger en flat pappeske fra pizzeriaen på arbeidsbordet. Midt
-på lokket er det en tegning av en rund pizza. Den synes i hvert bilde esken er
-med i. *(Lyd: papp mot tre.)*
+**BILDE:** Platon legger en flat pappeske fra pizzeriaen på arbeidsbordet. Det er
+restene av middagen hans. *(Lyd: papp mot tre.)*
+
+**BILDE (stillbilde):** Lokket på esken. Midt på er det en tegning av en rund
+pizza. Den synes i hvert bilde der esken er lukket.
 
 > **PLATON**
 > Bakeren ser på idéen om pizza og lager en kopi av den. [5]
@@ -110,9 +117,9 @@ med i. *(Lyd: papp mot tre.)*
 > **PLATON**
 > Noen er bedre kopier enn andre. Ingen av dem er idéen. [4]
 
-## 3. INT. KJØKKENET – TORSDAG KVELD *(ca. 90 s)*
+## 3. INT. KJØKKENET – TORSDAG KVELD *(ca. 75 s)*
 
-**BILDE:** Aristoteles legger hånden flatt ned på benken, rett ved siden av
+**BILDE:** Aristoteles legger hånden flatt ned på arbeidsbordet, rett ved siden av
 deigen. [10]
 
 > **ARISTOTELES**
@@ -148,12 +155,12 @@ overstrykningstusj.
 > Akt og potens. Det står i boka.
 
 > **ARISTOTELES**
-> Ja. Nå står det på benken også.
+> Ja. Nå ligger det på bordet også.
 
 **BILDE:** Aristoteles drysser mel på deigklumpen og klapper den flat.
 
 > **ARISTOTELES**
-> Formen henger ikke i en egen himmel. Den sitter i deigen. [7]
+> Formen henger ikke i en egen himmel. Den sitter i pizzaen. [7]
 
 > **ARISTOTELES**
 > Melet og vannet er stoffet. Formen er det som gjør dem til pizza. [7]
@@ -166,8 +173,8 @@ overstrykningstusj.
 > **ARISTOTELES**
 > Jeg har sett tusen pizzaer. Det allmenne finner vi i de mange tingene. [8]
 
-**BILDE:** Aristoteles åpner Platons pizzaeske, tar ut to kalde skiver og legger
-dem på arbeidsbordet, side om side.
+**BILDE:** Platons pizzaeske står åpen på enden av arbeidsbordet. Aristoteles
+legger to kalde skiver fra den på bordet, side om side.
 
 > **ARISTOTELES**
 > Disse to ligner hverandre fordi begge ligner idéen, sier du. [9]
@@ -193,13 +200,14 @@ sirklene forsvinner ut av bildet.
 > **PLATON** *(tørt)*
 > Det argumentet har jeg skrevet selv. [9]
 
-## 4. INT. KJØKKENET – SENERE SAMME KVELD *(ca. 35 s)*
+## 4. INT. KJØKKENET – SENERE SAMME KVELD *(ca. 25 s)*
 
-**BILDE:** Maja skyver en rund pizza med saus, ost og pepperoni inn i vedovnen.
+**BILDE:** Maja skyver en rå, helt rund pizza med saus, ost og pepperoni inn i
+vedovnen.
 *(Lyd: ovnsdør i støpejern.)*
 
-**BILDE (stillbilde):** Den lukkede vedovnen. Bak glasset i ovnsdøra hever
-pizzaen seg, og kanten bulker seg ut på høyre side.
+**BILDE (stillbilde):** Den lukkede vedovnen. Bak glassrutene hever pizzaen seg,
+og kanten bulker seg ut på høyre side.
 
 > **MAJA**
 > Den var rund da jeg satte den inn.
@@ -207,11 +215,16 @@ pizzaen seg, og kanten bulker seg ut på høyre side.
 > **PLATON**
 > Den var nesten rund. [3]
 
-**BILDE:** Maja står mellom dem. Platon peker opp. Aristoteles holder hånden
-flatt ned mot benken.
+**BILDE:** Platon peker opp.
 
-**BILDE:** De to står stille i gestusene fra Raffaels *Skolen i Athen*,
-tegnet i den samme flate stilen. [10]
+**BILDE:** Aristoteles holder hånden flatt ned mot arbeidsbordet.
+
+**BILDE:** Maja ser først opp dit Platon peker, så ned mot Aristoteles' hånd.
+Øynene hennes blir store.
+
+**BILDE (stillbilde):** De to står stille side om side i gestusene fra Raffaels
+*Skolen i Athen*. Platon står her til venstre og Aristoteles til høyre, slik de
+gjør i maleriet, og ikke slik de ellers står i scenen. [10]
 
 *(Tekst nederst: Raffael: Skolen i Athen, 1509–1511.)*
 
@@ -224,8 +237,10 @@ tegnet i den samme flate stilen. [10]
 kjøkkenet. *(Lyd: musikk og stemmer fra stua, dempet av veggen. Lyden fortsetter
 lavt gjennom hele scenen.)*
 
-**BILDE:** Maja sitter på det nederste trinnet i hovedtrappa med en
-pizzaskive. Platon setter seg ved siden av henne og ser kritisk på skiva si.
+**BILDE:** Maja sitter til venstre i hovedtrappa og tygger på en pizzaskive.
+
+**BILDE:** Platon sitter til høyre på det samme trinnet, med notatboka på knærne,
+og ser kritisk på skiva si.
 
 > **PLATON**
 > En god kopi.
@@ -247,7 +262,8 @@ ord, og det er det som gjør at rommet tømmes.
 > **MAJA**
 > Og å lære er å minnes det sjelen så før vi ble født. [11]
 
-**BILDE:** Platon smiler og lukker notatboka.
+**BILDE:** Platon har åpnet notatboka på knærne og lytter. Så lukker han den, og
+han smiler varmt.
 
 > **MAJA**
 > Men jeg tror Aristoteles har et poeng med deigen.
@@ -255,7 +271,7 @@ ord, og det er det som gjør at rommet tømmes.
 > **PLATON**
 > Han var eleven min i tjue år. Det merkes ikke alltid. [12]
 
-## 6. REPETISJONSSCENEN – NATT *(ca. 25 s)*
+## 6. REPETISJONSSCENEN – NATT *(ca. 30 s)*
 
 **BILDE:** Maja ligger i senga. Nærbilde: hun lukker øynene.
 
@@ -277,23 +293,19 @@ midt på muren.
 > Kjelleren. Platon. *Skyggene er kopier, idéene er det virkelige. Å lære er å
 > minnes.* Nå skjønner jeg den.
 
-**BILDE (skisse):** Kjøkkenet. En flat hånd på benken, og alt rundt den er
-uklart.
+**BILDE (skisse, stillbilde):** Kjøkkenet. En flat hånd på arbeidsbordet, og alt
+rundt den er uklart.
 
 > **MAJA** *(V.O.)*
-> Kjøkkenet. Aristoteles. *Formen sitter i deigen.* Den skal jeg tenke mer på.
+> Kjøkkenet. Aristoteles. *Formen sitter i pizzaen.* Den skal jeg tenke mer på.
 
 **BILDE:** Skissen blekner, og senga dukker fram av papiret. Hun sover.
 
-*(Bildene fra gangen og kjelleren brukes om igjen i episode 3–8, så de lages én
-gang og skal være rene: samme lys, samme utsnitt, bare Maja sin stemme.)*
+*(Bildene fra gangen og kjelleren brukes om igjen i episode 3–7, så de lages én
+gang. Fra episode 3 vises kjelleren i et større utsnitt, der også notatboka på
+trappa er med.)*
 
-*(Endret 2026-12-09 etter gjennomsynet av episode 1. Scenen sa «Kjøkkenet. Ikke
-ennå.», som ville blitt hørt som at hun ikke har vært der, slik «Kjelleren ikke
-ennå» ble i episode 1. Kjelleren svarer nå på «Den har jeg ikke skjønt ennå»
-fra episode 1, og overgangen til skissen er den samme som der.)*
-
-## 7. INT. HUSET – MORGEN *(ca. 30 s)*
+## 7. INT. HUSET – MORGEN *(ca. 20 s)*
 
 **BILDE:** Maja våkner i grå T-skjorte og ser opp i skråtaket. Der er det nå to gylne
 stjerner, med en tynn gull-linje mellom dem.
@@ -302,9 +314,9 @@ stjerner, med en tynn gull-linje mellom dem.
 det øverste trinnet, midt i bildet. Bildet står i fire sekunder.
 
 **BILDE:** Kjøkkenet. Aristoteles spiser kald pizza med den andre hånden flatt
-på benken. Blikket hans er på skiva.
+på arbeidsbordet.
 
-**BILDE:** Han holder skiva opp mot lyset og ser på den bulkete kanten.
+**BILDE:** Han holder skiva opp mot lyset fra vinduet og ser på den bulkete kanten.
 
 > **ARISTOTELES** *(fornøyd)*
 > God pizza. Helt realisert. [6]
@@ -315,35 +327,19 @@ på benken. Blikket hans er på skiva.
 
 ## Lengde og produksjon
 
-Med de nye replikkene og pausene blir episoden ca. 4 min 30 s. Andre utkast var
-3 min 35 s.
+Ca. **4 min 35 s**, som er summen av sceneoverskriftene. Tallet er regnet ut fra
+klipplista for episoden, der hvert klipp har en lengde. Manuset har
+47 replikker (440 ord) og 43 BILDE-beskrivelser.
 
 Ingen bilder har mer enn tre figurer. Festen høres bare fra stua, slik at
 episoden ikke trenger en folkemengde.
 
-**Bilder med flere figurer.** Bilder der to eller tre figurer er med («Maja står
-mellom dem», «Platon setter seg ved siden av henne»), lages som tette bilder av
-én figur om gangen. Unntaket er *Skolen i Athen*-bildet i scene 4, som er et
-stillbilde med begge figurene og langsom zoom. I tillegg prøves ett klipp over
-skulderen på Maja med Platon i bildet. Holder det, brukes flere slike.
+**Bilder med flere figurer.** Bilder der to eller tre figurer er med lages som tette
+bilder av én figur om gangen. Unntaket er *Skolen i Athen*-bildet i scene 4, som
+er et stillbilde med begge figurene.
 
 **Tekst** legges på i etterarbeidet: krukkelappene, lappen på bordet,
 navneskiltene, bildeteksten og tittelkortet.
-
-## Endret i denne runden
-
-| Scene | Endret | Hvorfor |
-|---|---|---|
-| 1–3 | Ettermiddag er blitt torsdag kveld | Vinduet viser natt i alle klipp. Festen er fredag, så dette er prøvepizzaen |
-| 1 | «Midten er ikke et gjennomsnitt …» er skrevet om | Ingen hadde snakket om noen midte, så replikken var uforståelig |
-| 2 | Platon peker opp på «Ingen av dem er idéen» | Gesten må sees flere ganger for at *Skolen i Athen* skal virke |
-| 3 | Bilde av treklossen med Hermes-figuren | Seeren så bare Aristoteles snakke |
-| 3 | Gull-linjer og to nye replikker | Tredjemann-argumentet var for tett til å forstås ved å høre det én gang |
-| 4 | Maja setter pizzaen i vedovnen | Pizzaen dukket opp ferdig i en moderne ovn |
-| 4 | Navn på maleriet | «Bildet i boka» forutsatte at seeren kjente det |
-| 6 | Tydelig sirkelskygge | Den syntes ikke |
-| 6 | Hele linja for Platon, også «Å lære er å minnes» | Linjene skal være like i alle episodene, og Maja har nettopp forklart det |
-| 7 | Lysere bilde av notatboka, fire sekunder | Den forsvant i mørket |
 
 ## Kilder
 
@@ -358,8 +354,8 @@ navneskiltene, bildeteksten og tittelkortet.
    altså følelser og handlinger. Maten er Aristoteles' egen analogi. Appen
    advarer mot å lese middelveien som et matematisk gjennomsnitt
    (`exphilData.ts`, Aristoteles, `commonPitfall`). Hele dydsetikken kommer i
-   episode 5. *(2026-12-29: Replikken i scene 1 sier det nå uten ordene «midte» og
-   «gjennomsnitt».)*
+   episode 5. Replikken i scene 1 sier
+   det uten ordene «midte» og «gjennomsnitt».
 3. **Sirkelen:** Ingen tegnet sirkel er perfekt, men den perfekte sirkelen
    finnes som idé. Appen: debatten `platon-vs-aristoteles`, `classicExample`.
    Platon skriver at geometerne tegner figurer, men tenker på kvadratet selv og
@@ -384,7 +380,9 @@ navneskiltene, bildeteksten og tittelkortet.
 7. **Form og stoff (hylomorfisme):** En enkeltting er sammensatt av stoff og
    form. Aristoteles' eksempel er en statue: bronsen er stoffet, skikkelsen er
    formen, og statuen er det sammensatte (*Metafysikken* VII.3, 1029a2–5;
-   *Fysikken* II.3, 194b23–26). Appen bruker en marmorstatue som eksempel.
+   *Fysikken* II.3, 194b23–26). Den rå deigen har pizzaformen bare i mulighet
+   (*Metafysikken* IX.8). Derfor sier replikken at formen sitter i pizzaen, ikke
+   i deigen. Appen bruker en marmorstatue som eksempel.
    Aristoteles' kritikk av idéer som finnes atskilt fra tingene står i
    *Metafysikken* I.9 (990a33–991b9). Appen: debatten
    `platon-vs-aristoteles`, «Hylomorfisme».

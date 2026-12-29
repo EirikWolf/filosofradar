@@ -1,5 +1,9 @@
 # Design: tegnefilmserien «Kollektivet»
 
+> **Historisk designnotat fra 17.11.2026. Skal ikke revideres.** Ved uenighet gjelder
+> `seriebibel.md`, `episoder.md`, `rom-og-rekvisitter.md` og manusene. Titler,
+> repetisjonslinjer og grennavn her er ikke oppdatert.
+
 Dato: 2026-11-17 · Status: godkjent 2026-11-17, justert etter faktasjekk samme dag (se siste avsnitt)
 
 ## Hensikt

@@ -3,7 +3,11 @@
 *Manus. Mål: 4–6 minutter. Figurer og regler: `docs/tegnefilm/seriebibel.md`.
 Skrevet etter skrivereglene i `docs/tegnefilm/episoder.md`: ett BILDE er én
 handling på 5–6 sekunder, én replikk per bilde, høyst tre figurer i bildet og
-stillestående kamera. Rom, klær og gjenstander: `docs/tegnefilm/rom-og-rekvisitter.md`.*
+stillestående kamera. Rom, klær og gjenstander:
+`docs/tegnefilm/rom-og-rekvisitter.md`.*
+
+*(Status: til ekstern revisjon. Hva som er endret og hvorfor, står i
+`docs/tegnefilm/endringslogg.md`.)*
 
 **Hvordan manuset leses:**
 - **BILDE** er det seeren ser. Replikkene står under figurnavnet. *(V.O.)*
@@ -16,13 +20,18 @@ stillestående kamera. Rom, klær og gjenstander: `docs/tegnefilm/rom-og-rekvisi
 - En replikk uten eget BILDE vises som et nærbilde av den som snakker, alene,
   i samme rom og lys som bildet før. Det er ett klipp per replikk.
 - *(Merknad: …)* er til produksjonen og skal ikke inn i bildet.
+- **INT.** er en scene inne, **EKST.** en scene ute.
+- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet nede i hjørnet første
+  gang en beboer er i bildet.
 
 **Der vi slapp:** Descartes og Hume er borte. Det er sju stjerner i taket.
 Døra til Kant gikk opp på slaget (episode 4).
 
 ---
 
-## 1. EKST. HAGEN – ETTERMIDDAG *(ca. 25 s)*
+## 1. EKST. HAGEN – ETTERMIDDAG *(ca. 10 s)*
+
+**TITTELKORT:** *Kollektivet. Noen ringer på.*
 
 **BILDE:** En liten, gjengrodd hage bak huset. **ARISTOTELES** står
 uten forkle med foten på en fotball og ser målbevisst mot hekken.
@@ -31,10 +40,10 @@ uten forkle med foten på en fotball og ser målbevisst mot hekken.
 
 **BILDE:** Aristoteles står helt stille. Lyden av glass som knuser.
 
-## 2. INT. KJØKKENET – ETTERMIDDAG *(ca. 25 s)*
+## 2. INT. KJØKKENET – ETTERMIDDAG *(ca. 15 s)*
 
-**BILDE:** Maja sitter ved kjøkkenbordet med ex.phil-boka. Ved vedovnen står
-en vedøks lent mot veggen.
+**BILDE:** Maja sitter ved arbeidsbordet med ex.phil-boka. Et svart
+servitørforkle henger over stolryggen. Vedøksa står lent mot vedovnen.
 
 **BILDE:** Aristoteles kommer løpende inn bakdøra.
 
@@ -51,7 +60,7 @@ en vedøks lent mot veggen.
 
 **BILDE:** Døra til spiskammeret lukker seg.
 
-## 3. INT. GANGEN – ETTERMIDDAG *(ca. 80 s)*
+## 3. INT. GANGEN – ETTERMIDDAG *(ca. 70 s)*
 
 **BILDE:** Det ringer på. **KANT** kommer ned hovedtrappa med rak rygg og et
 lommeur i hånden.
@@ -67,11 +76,17 @@ lov for alle?*
 > **KANT**
 > Regelen din er: Lyv når det passer deg. [1]
 
-> **KANT**
+**BILDE (stillbilde):** Mange gule lapper på rad med ordene *Jeg lover*. Alle er
+strøket over.
+
+> **KANT** *(V.O.)*
 > Hvis alle gjorde det, ville ingen tro på noe som ble sagt. [1]
 
 > **KANT**
 > Da virker ikke løgnen engang. Regelen opphever seg selv. [1]
+
+> **KANT**
+> Følg bare regler som kan bli lov for alle: *det kategoriske imperativ*. [1]
 
 > **MAJA**
 > Det er bare én liten løgn.
@@ -108,7 +123,7 @@ stor og rød i ansiktet og holder fotballen.
 > **KANT**
 > Jo. Men lyve kan jeg ikke. [9]
 
-## 4. INT. SPISKAMMERET – ETTERMIDDAG *(ca. 80 s)*
+## 4. INT. SPISKAMMERET – ETTERMIDDAG *(ca. 55 s)*
 
 **BILDE:** Maja åpner døra til spiskammeret. Aristoteles sitter mellom
 melsekkene.
@@ -136,7 +151,7 @@ melsekkene.
 > Mot ligger mellom de to. Ikke midt på en linjal, men riktig her og nå. [5] [6]
 
 > **ARISTOTELES**
-> Å frykte til rett tid, på rett måte, overfor rett person. [6]
+> Det gjelder å være redd for det rette, på rett måte, til rett tid. [6]
 
 > **MAJA**
 > Hvordan vet du hva som er riktig her?
@@ -151,7 +166,7 @@ melsekkene.
 > **ARISTOTELES**
 > «Vi blir … modige ved å gjøre modige handlinger.» [8]
 
-## 5. INT. GANGEN – ETTERMIDDAG *(ca. 35 s)*
+## 5. INT. GANGEN – ETTERMIDDAG *(ca. 15 s)*
 
 **BILDE:** Aristoteles går fram til ytterdøra. Naboen står fortsatt i
 døråpningen med ballen.
@@ -171,7 +186,7 @@ døråpningen med ballen.
 
 **BILDE:** Aristoteles lukker ytterdøra.
 
-## 6. INT. HOVEDTRAPPA – KVELD *(ca. 40 s)*
+## 6. INT. HOVEDTRAPPA – KVELD *(ca. 35 s)*
 
 **BILDE:** Maja og Kant sitter på hvert sitt trinn i hovedtrappa.
 
@@ -179,10 +194,10 @@ døråpningen med ballen.
 > Og hvis det sto en morder i døra og spurte etter Aristoteles?
 
 > **KANT**
-> Jeg måtte sagt sannheten. Det skrev jeg i 1797. [9]
+> Må jeg svare, kan jeg ikke lyve. Det skrev jeg i 1797. [9]
 
 > **MAJA**
-> Benjamin Constant mente at ingen har rett til en sannhet som skader andre. [9]
+> Boka siterer Constant: Ingen har rett til en sannhet som skader andre. [9]
 
 > **KANT**
 > Lyver jeg, er jeg ansvarlig for det som skjer etterpå. [9]
@@ -196,9 +211,9 @@ døråpningen med ballen.
 > **KANT**
 > De fleste. Plikten bryr seg ikke om flertallet. [11]
 
-## 7. INT. KJØKKENET – KVELD *(ca. 45 s)*
+## 7. INT. KJØKKENET – KVELD *(ca. 55 s)*
 
-**BILDE:** Maja sitter ved kjøkkenbordet. Kant og Aristoteles sitter på hver
+**BILDE:** Maja sitter ved arbeidsbordet. Kant og Aristoteles sitter på hver
 sin side av henne.
 
 > **MAJA**
@@ -210,7 +225,13 @@ sin side av henne.
 > Den er til for å hogge. En god øks hogger godt. [12]
 
 > **MAJA**
-> Perfekt til hva. Som pizzaen.
+> Så formen er det den kan. Og den sitter i øksa. [12]
+
+> **ARISTOTELES** *(fornøyd)*
+> Endelig.
+
+> **MAJA**
+> Perfekt til hva? Det spurte du om pizzaen også.
 
 > **ARISTOTELES**
 > Og et menneske er til for å bruke fornuften godt. Hele livet. [12]
@@ -251,8 +272,8 @@ muren.
 > Kjelleren. Platon. *Skyggene er kopier, idéene er det virkelige. Å lære er
 > å minnes.*
 
-**BILDE (skisse):** Kjøkkenet. En flat hånd på benken og vedøksa ved ovnen.
-Nå er alt rundt hånden skarpt.
+**BILDE (skisse):** Kjøkkenet. En flat hånd på arbeidsbordet og vedøksa ved
+ovnen. Nå er alt rundt hånden skarpt.
 
 > **MAJA** *(V.O.)*
 > Kjøkkenet. Aristoteles. *Formen sitter i tingen, alt har et formål, og dyd
@@ -283,17 +304,17 @@ bordet.
 **BILDE (skisse):** Spillrommet. To biljardkuler like ved hverandre.
 
 > **MAJA** *(V.O.)*
-> Spillrommet. Hume. *Jeg ser kula treffe, men aldri årsaken. Årsak er en
-> vane i hodet.*
+> Spillrommet. Hume. *Jeg ser kula treffe, men aldri kraften. At den
+> andre ruller, venter jeg av vane.*
 
-**BILDE (skisse):** Hovedtrappa opp til andre etasje. Skiltet på døra og et
-lommeur.
+**BILDE (skisse):** Andre etasje. Skiltet på den hvite døra, og lommeuret
+hengende på dørhåndtaket.
 
 > **MAJA** *(V.O.)*
-> Andre etasje. Kant. *Gjør bare det du kan ville at alle gjorde, og bruk
-> aldri noen bare som et middel.*
+> Andre etasje. Kant. *Følg bare regler du kan ville som lov for alle.
+> Bruk aldri noen bare som et middel.*
 
-## 9. INT. HUSET – MORGEN *(ca. 35 s)*
+## 9. INT. HUSET – MORGEN *(ca. 15 s)*
 
 **BILDE:** Maja våkner og ser opp i skråtaket. Der er det nå ni gylne
 stjerner.
@@ -303,7 +324,7 @@ stjernene, Aristoteles og Kant. [10]
 
 **BILDE:** Kants rom står tomt. På pulten ligger lommeuret.
 
-**BILDE:** Kjøkkenet står tomt. Vedøksa står lent mot veggen ved vedovnen.
+**BILDE:** Kjøkkenet står tomt. Vedøksa står lent mot vedovnen.
 
 **BILDE:** Loftstrappa. **KIERKEGAARD** sitter alene på den midterste avsatsen
 og sukker.
@@ -314,15 +335,14 @@ og sukker.
 
 ## Lengde og produksjon
 
-Ca. 520 ord med replikker og fortellerstemme (talt 2026-12-29), fordelt på
-54 replikker og 40 BILDE-beskrivelser. Det blir rundt 70 klipp, eller ca. 5,5
-minutter. Repetisjonsscenen har nå ni linjer og ti skissebilder (åtte rom),
-og den tar ca. 70 sekunder.
+Ca. **5 min 40 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
+ut fra antall ord og bilder med taletempoet fra episode 1 og 2 (se `README.md`).
+Det blir først nøyaktig når stemmene er tatt opp. Manuset har
+57 replikker (556 ord) og 41 BILDE-beskrivelser.
 
-Tre repetisjonslinjer er lengre enn 15 ord: Locke (18), Descartes (16) og
-Kant (20). Alle står fast i tabellen i `episoder.md`. De er fortellerstemme
-over skissebilder og kan fordeles over to klipp. Vanlige replikker har høyst
-15 ord.
+Repetisjonen har 9 linjer over 8 skissebilder. Der kan en linje være lengre enn 15
+ord, fordi den er fortellerstemme og kan fordeles over to klipp. Alle andre
+replikker har høyst 15 ord.
 
 Ingen bilder har mer enn tre figurer. Naboen fyller døråpningen alene, og Maja
 står i et eget bilde.
@@ -335,28 +355,18 @@ står i et eget bilde.
   lov for alle?* legges inn i etterarbeidet.
 - Melsekkene i spiskammeret: brune papirsekker.
 
-## Endret 2026-12-29
-
-Gjennomgang før innspilling, etter erfaringene fra episode 2.
-
-| Scene | Endret | Hvorfor |
-|---|---|---|
-| 1 | Et spark i stedet for sjonglering | Ball og føtter i samspill er det KI-modellen er dårligst på |
-| 6 | Morderen spør etter Aristoteles | Uten et offer i huset var eksempelet uforståelig for den som ikke kjenner det |
-| 7 | Øksa og formålet, fire nye replikker | Repetisjonen sier «alt har et formål», og øksa blir igjen, men ingen hadde forklart noen av delene. Svarer på «Perfekt til hva?» fra episode 2 |
-| 7 | Maja forklarer i hele setninger | Som i episode 3 |
-| Repetisjonen | Hobbes og Locke deler ett bilde, og morgenkåpen er blitt strikkejakke | Hobbes har strikkejakke i episode 1. Ett bilde brukes likt i alle episodene |
-
 ## Kilder
 
-1. **Universaliserbarhet:** Handle bare etter den regelen (maksimen) du
-   samtidig kan ville skal bli en allmenn lov (Kant, *Grunnlegging av
-   moralens metafysikk*, 1785, 4:421). Kants eget eksempel er det falske
-   løftet: Hvis alle lovet falskt når de trengte det, ville ingen tro på
-   løfter, og regelen ville oppheve seg selv (4:422). At løgn generelt gjør at
-   utsagn ikke lenger blir trodd, skriver Kant selv i 1797 (8:426). Overføringen
-   fra løftet til løgn er derfor vanlig i faglitteraturen. Skiltet er vår egen
-   formulering (se `seriebibel.md`). Appen: debatten `kant-vs-aristoteles`,
+1. **Universaliserbarhet:** Handle bare etter den regelen (maksimen) du samtidig
+   kan ville skal bli en allmenn lov (Kant, *Grunnlegging av moralens
+   metafysikk*, 1785, 4:421). Kants eget eksempel er det falske løftet: Hvis
+   alle lovet falskt når de trengte det, ville ingen tro på løfter, og regelen
+   ville oppheve seg selv (4:422). Kant bruker også selve løgnen som eksempel:
+   Jeg kan ville løgnen, men ikke en allmenn lov om å lyve, for da ville regelen
+   ødelegge seg selv (4:403). At løgn generelt gjør at utsagn ikke lenger blir
+   trodd, skriver han også i 1797 (8:426). Navnet *det kategoriske imperativ*
+   bruker Kant om nettopp denne regelen (4:421). Skiltet er vår egen formulering
+   (se `seriebibel.md`). Appen: debatten `kant-vs-aristoteles`,
    «Universaliserbarhet».
 2. **Humanitetsformuleringen:** Behandle menneskeheten, i deg selv og i
    andre, alltid samtidig som et formål og aldri bare som et middel (4:429).
@@ -392,21 +402,21 @@ Gjennomgang før innspilling, etter erfaringene fra episode 2.
 8. **Sitatet:** *Den nikomakiske etikk* II.1: Vi blir rettferdige ved å gjøre
    rettferdige handlinger, måteholdne ved å gjøre måteholdne handlinger og
    modige ved å gjøre modige handlinger (1103a34–b2). Replikken gjengir siste
-   ledd av setningen og markerer utelatelsen med «…». Oversettelsen er appens egen, se `aristoteles.json`, feltet
-   `quote`.
-9. **Morderen ved døren:** Benjamin Constant skrev i *Des réactions
-   politiques* at plikten til å si sannheten bare gjelder overfor dem som har
-   rett til sannheten, og at ingen har rett til en sannhet som skader andre
-   (*nul homme n'a droit à la vérité qui nuit à autrui*). Kant svarte den tyske
-   oversettelsen, trykt i *Frankreich im Jahr 1797*, i *Om en påstått rett til
-   å lyve av menneskekjærlighet* (1797, 8:425–430). Sannferdighet er en plikt
+   ledd av setningen og markerer utelatelsen med «…». Oversettelsen er appens
+   egen, se `aristoteles.json`, feltet `quote`.
+9. **Morderen ved døren:** Benjamin Constant skrev i *Des réactions politiques*
+   at plikten til å si sannheten bare gjelder overfor dem som har rett til
+   sannheten, og at ingen har rett til en sannhet som skader andre (*nul homme
+   n'a droit à la vérité qui nuit à autrui*). Kant svarte den tyske
+   oversettelsen, trykt i *Frankreich im Jahr 1797*, i *Om en påstått rett til å
+   lyve av menneskekjærlighet* (1797, 8:425–430). Sannferdighet er en plikt
    overfor alle. Den som lyver, er ansvarlig for følgene av løgnen, også de
-   uforutsette. Den som sier sant, er det ikke (8:427). Plikten gjelder
-   utsagn man ikke kan unngå (8:426). Kant krever altså ikke at man forteller
-   alt, bare at man ikke lyver. Derfor svarer han «Han er hjemme», og innrømmer
-   at han kunne tidd. Appen:
-   dilemmaet `morderen` og debatten `kant-vs-aristoteles`, `classicExample`.
-   At de fleste synes Kant tar feil her, er en vurdering, ikke fagstoff.
+   uforutsette. Den som sier sant, er det ikke (8:427). Plikten gjelder utsagn
+   man ikke kan unngå (8:426). Kant krever altså ikke at man forteller alt, bare
+   at man ikke lyver. Derfor svarer han «Han er hjemme», og innrømmer at han
+   kunne tidd. Appen: dilemmaet `morderen` og debatten `kant-vs-aristoteles`,
+   `classicExample`. At de fleste synes Kant tar feil her, er en vurdering, ikke
+   fagstoff.
 10. **Gull-linjene:** Følger `influencedBy` i appens filosof-filer. Platon og
     Sokrates har påvirket Aristoteles. Aristoteles har påvirket Hobbes,
     Descartes og Kant. Platon, Descartes og Hume har påvirket Kant. Det blir
@@ -418,8 +428,10 @@ Gjennomgang før innspilling, etter erfaringene fra episode 2.
 11. **Plikten og flertallet:** Vår formulering. Den bygger på at moralloven
     ikke kan utledes av eksempler eller av hva folk flest gjør (*Grunnlegging*
     4:408–409).
-12. **Øksa og menneskets oppgave:** Hadde øksa vært en levende kropp, ville det
-    å være øks vært sjelen dens (*Om sjelen* II.1, 412b11–15). Menneskets egen
-    oppgave (*ergon*) er sjelens virksomhet i samsvar med fornuften, og den gode
-    utfører den godt (*Den nikomakiske etikk* I.7, 1097b22–1098a18). Det gjelder
-    gjennom et helt liv (1098a18–20).
+12. **Øksa og menneskets oppgave:** Hadde øksa vært en naturlig kropp, ville det
+    å være øks vært sjelen dens (*Om sjelen* II.1, 412b11–15). Litt lenger ned
+    sammenlignes hoggingen med det å være våken og å se (412b27–413a1). Majas
+    «formen er det den kan» er en forenkling av dette. Menneskets egen oppgave
+    (*ergon*) er sjelens virksomhet i samsvar med fornuften, og den gode utfører
+    den godt, slik en god lyrespiller spiller godt (*Den nikomakiske etikk* I.7,
+    1097b22–1098a18). Det gjelder gjennom et helt liv (1098a18–20).

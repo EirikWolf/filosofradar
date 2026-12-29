@@ -87,8 +87,9 @@ som fagstoff.
 - **Særtrekk:** Barbeint hele året. Svarer aldri, spør bare. Hyggelig og
   irriterende på samme tid. Har aldri skrevet ned noe.
 - **Pensum:** sokratisk samtale (han stiller spørsmål helt til samtalepartneren
-  selv ser svakheten i sin egen tanke), å ikke tro at man vet det man ikke vet,
-  og at ingen gjør galt med vilje.
+  selv ser svakheten i sin egen tanke), og å ikke tro at man vet det man ikke
+  vet.
+- **Ikke med i serien, se appen:** at ingen gjør galt med vilje.
 - **Kilde:** Platon, *Apologien* (21d, 38a) og *Euthyfron*; *Protagoras*
   345d–e og 358c–d (ingen gjør galt med vilje). Sokrates' egne idéer kjenner
   vi bare gjennom andre, særlig Platon og Xenofon.
@@ -114,7 +115,7 @@ som fagstoff.
 ### Aristoteles · kjøkkenet
 
 - **Knagg:** Alt på kjøkkenet har en hylle, en merkelapp og et formål. Han
-  holder hånden flatt ned mot benken (gestusen fra Raffael).
+  holder hånden flatt ned mot arbeidsbordet (gestusen fra Raffael).
 - **Særtrekk:** Var Platons elev i 20 år, og er nå uenig med ham om mye.
   Systematiker. Lager mat etter prinsippet om middelveien: ikke for lite, ikke
   for mye chili. Kjenner teknikken med å huske ved hjelp av steder.
@@ -149,7 +150,7 @@ som fagstoff.
 
 ### Wollstonecraft · hybelen ved siden av stua
 
-- **Knagg:** Hun står ikke på listen over dem som får stemme om vaskelista.
+- **Knagg:** Hun står ikke på vaskelista, og ingen har spurt henne.
 - **Særtrekk:** Skarp og morsom. Har lest det de andre har skrevet og funnet
   hullene.
 - **Pensum:** fornuften har ikke kjønn; et samfunn som holder halvparten
@@ -167,7 +168,9 @@ som fagstoff.
   (*anekdote*). Tviler på om Maja finnes. Har en bit bivoks på nattbordet som
   myknes av varmen.
 - **Pensum:** metodisk tvil, *cogito*, voksstykket (det er forstanden, ikke
-  sansene, som vet at det er samme voks), medfødte idéer og dualisme.
+  sansene, som vet at det er samme voks), og forskjellen på fornuft og
+  sanser som kilde til viten.
+- **Ikke med i serien, se appen:** medfødte idéer og dualisme.
 - **Kilde:** *Discours de la méthode* (1637) del 2 (det oppvarmede rommet og
   metodereglene) og del 4 (*cogito*); *Meditasjoner* (1641), 2. meditasjon
   (voksen); debatten `descartes-vs-hume`.
@@ -177,13 +180,15 @@ som fagstoff.
 
 ### Hume · spillrommet
 
-- **Knagg:** Biljardbordet. Vi ser kula treffe, men vi ser aldri årsaken.
+- **Knagg:** Biljardbordet. Vi ser kula treffe, men vi ser aldri kraften som
+  får den andre til å rulle. Hume sier ikke at årsaker ikke finnes.
 - **Særtrekk:** Den hyggeligste i huset, glad i mat og selskap (*anekdote*).
   Er sikker på at det var Kant som spiste yoghurten, fordi vanen sier det, men
   innrømmer gladelig at han ikke kan bevise det med fornuften.
 - **Pensum:** inntrykk og idéer, kritikk av årsaksbegrepet,
-  induksjonsproblemet (mange like tilfeller gir ingen logisk garanti), vanen
-  som livets veileder, og skillet mellom er og bør.
+  induksjonsproblemet (mange like tilfeller gir ingen logisk garanti) og vanen
+  som livets veileder.
+- **Ikke med i serien, se appen:** skillet mellom er og bør.
 - **Kilde:** *Abstract* (1740); *An Enquiry concerning Human Understanding*
   (1748 som *Philosophical Essays*, med tittelen *Enquiry* fra 1758) seksjon IV (biljardkulene) og V (vanen); *A Treatise of Human Nature*
   3.1.1 (er og bør); debatten `descartes-vs-hume`.
@@ -214,8 +219,8 @@ som fagstoff.
   psevdonym på hver avsats: «A» nederst, assessor Wilhelm i midten og Johannes
   de silentio øverst. Stadiene er livsformer man går inn i ved å velge, ikke
   humørskifter.
-- **Pensum:** de tre stadiene, angst som frihetens svimmelhet og at
-  subjektiviteten er sannheten.
+- **Pensum:** de tre stadiene, og angst som frihetens svimmelhet.
+- **Ikke med i serien, se appen:** at subjektiviteten er sannheten.
 - **Kilde:** *Enten – Eller* (1843); *Frygt og Bæven* (1843); *Begrebet
   Angest* (1844) kap. 2; *Stadier paa Livets Vei* (1845); *Afsluttende
   uvidenskabelig Efterskrift* (1846); `kierkegaard.json`.
@@ -239,6 +244,7 @@ som fagstoff.
 ### Popper · loftet (Kuhn på besøk)
 
 - **Knagg:** Hvite svaner på takrenna utenfor takvinduet, helt til én er svart.
+  Popper leter etter den som ikke er hvit. Han teller ikke de hvite.
 - **Popper:** Prøver hele tiden å motbevise sine egne teorier, og blir glad når
   han lykkes.
 - **Kuhn:** Kommer på besøk med flyttekasser og innreder hele loftet på nytt.
@@ -258,7 +264,8 @@ som fagstoff.
    Maja har forklart idéen med egne ord. Bare én ting som minner om beboeren
    står igjen, og det kommer en ny gyllen stjerne i skråtaket hennes.
 2. **Ingen forklarer huset.** Beboerne vet ikke hvorfor de bor der, og de
-   kommenterer ikke at noen forsvinner. Det skal føles naturlig, ikke skummelt.
+   kommenterer ikke at noen forsvinner. Maja legger merke til det (episode 4 og
+   6), men får ikke noe svar. Det skal føles naturlig, ikke skummelt.
    Unntaket er episode 8: Der er beboerne Majas minner og kan nevne huset.
 3. **Det finnes ingen huseier, ingen brev og ingen lærer bak kulissene.**
    Mysteriet er bare dette: rommene tømmes, og stjernene kommer.
@@ -277,13 +284,13 @@ som fagstoff.
   akkurat som i Filosofradaren. Maja blir stadig flinkere til å forklare, men
   også stadig mer ensom i et hus som tømmes.
 - **Episode 7, slutt:** Huset er tomt. Det er kvelden før eksamen, og Maja
-  får panikk. Hun ligger i senga og ser opp. Stjernene i taket danner et
-  mønster hun ikke har lagt merke til før: omrisset av huset.
+  får panikk. Hun ligger i senga og ser opp. En ny strek tegner seg rundt
+  stjernene, og hun ser noe hun ikke har lagt merke til før: omrisset av huset.
 - **Episode 8:** Eksamenslokalet. Oppgaven er Platon mot Aristoteles. Hun
   lukker øynene og står i gangen, og alle beboerne er der igjen, nå i hennes
   egen hukommelse. I kjelleren sier Platon at å lære er å minnes. Aristoteles
-  retter ham: Platon mente at sjelen husker det den så før fødselen. Det Maja
-  gjør nå, er noe annet. Hun husker fordi hun har *steder* å henge idéene på.
+  sier ham imot: Maja er født med evnen til å lære, ikke med kunnskapen. Og det
+  hun gjør nå, er noe annet enn det Platon mente. Hun husker fordi hun har *steder* å henge idéene på.
   Vendingen: huset var hennes eget minnepalass. Hun åpner øynene og skriver.
   Siste bilde: taket fullt av stjerner som i en overtoning blir til
   Filosofradaren.

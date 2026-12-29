@@ -3,7 +3,11 @@
 *Manus. Mål: 4–6 minutter. Figurer og regler: `docs/tegnefilm/seriebibel.md`.
 Skrevet etter skrivereglene i `docs/tegnefilm/episoder.md`: ett BILDE er én
 handling på 5–6 sekunder, én replikk per bilde, høyst tre figurer i bildet og
-stillestående kamera. Rom, klær og gjenstander: `docs/tegnefilm/rom-og-rekvisitter.md`.*
+stillestående kamera. Rom, klær og gjenstander:
+`docs/tegnefilm/rom-og-rekvisitter.md`.*
+
+*(Status: til ekstern revisjon. Hva som er endret og hvorfor, står i
+`docs/tegnefilm/endringslogg.md`.)*
 
 **Hvordan manuset leses:**
 - **BILDE** er det seeren ser. Replikkene står under figurnavnet. *(V.O.)*
@@ -15,13 +19,18 @@ stillestående kamera. Rom, klær og gjenstander: `docs/tegnefilm/rom-og-rekvisi
   er idéene deres med våre ord.
 - En replikk uten eget BILDE vises som et nærbilde av den som snakker, alene,
   i samme rom og lys som bildet før. Det er ett klipp per replikk.
+- **INT.** er en scene inne, **EKST.** en scene ute.
+- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet nede i hjørnet første
+  gang en beboer er i bildet.
 
 **Der vi slapp:** Sokrates og Platon er borte. Aristoteles bor fortsatt på
 kjøkkenet. Det er to stjerner i taket (episode 2).
 
 ---
 
-## 1. INT. KJØKKENET – MORGEN *(ca. 35 s)*
+## 1. INT. KJØKKENET – MORGEN *(ca. 25 s)*
+
+**TITTELKORT:** *Kollektivet. Vaskelista.*
 
 **BILDE:** Benken er full av skitne tallerkener og tomme pizzafat fra
 festen. Øverst står en kjele med brent grøt.
@@ -42,7 +51,7 @@ krus tett inntil brystet og ser seg over skulderen.
 > **HOBBES**
 > Det begynner alltid med oppvask. Uten en husformann blir det alles krig mot alle. [1]
 
-## 2. INT. STUA – FORMIDDAG – HUSMØTE *(ca. 80 s)*
+## 2. INT. STUA – FORMIDDAG – HUSMØTE *(ca. 60 s)*
 
 **BILDE:** En rødbrun stue. Maja, Hobbes og **LOCKE** sitter rundt
 sofabordet. På stueveggen bak dem henger et tomt ark med overskriften
@@ -55,7 +64,7 @@ VASKELISTA.
 > Derfor stoler ingen på noen. Alle prøver å slå til først. [2]
 
 > **HOBBES**
-> Uten en felles makt blir livet «ensomt, fattigslig, ekkelt, brutalt og kort». [2]
+> Uten en felles makt blir livet «ensomt, fattig, ekkelt, brutalt og kort». [2]
 
 > **LOCKE**
 > Thomas. Det er en kjele med grøt.
@@ -72,7 +81,7 @@ lyser bak den, og en skygge beveger seg. Ingen i stua ser dit.
 **BILDE:** Hobbes holder en tusj fram over sofabordet.
 
 > **HOBBES**
-> Alle gir fra seg retten til å bestemme selv. Vi gir den til én. [4]
+> Vi lager en samfunnskontrakt. Alle gir retten til å bestemme til én. [4]
 
 > **HOBBES**
 > Maja er ny. Hun har ingen allierte. Hun blir husformann. [4]
@@ -82,6 +91,9 @@ lyser bak den, og en skygge beveger seg. Ingen i stua ser dit.
 
 **BILDE:** Hobbes og Locke skriver navnene sine på vaskelista på stueveggen.
 
+> **LOCKE**
+> Jeg skriver under. Men makten er bare til låns. [9]
+
 **BILDE:** Hobbes holder tusjen høyt over hodet, så ingen rekker den.
 
 > **HOBBES**
@@ -90,7 +102,7 @@ lyser bak den, og en skygge beveger seg. Ingen i stua ser dit.
 > **HOBBES**
 > Da kan du heller aldri bryte den. [5]
 
-## 3. MONTASJE – STUA – UKA ETTER *(ca. 30 s)*
+## 3. MONTASJE – STUA – UKA ETTER *(ca. 10 s)*
 
 **BILDE (stillbilde):** En gul lapp på stueveggen: *Oppvask innen 10 min.*
 
@@ -106,14 +118,17 @@ fanget og zapper.
 > **MAJA** *(V.O.)*
 > Det var ikke meningen. Men det var veldig praktisk.
 
-## 4. INT. KJØKKENET – KVELD *(ca. 45 s)*
+## 4. INT. KJØKKENET – KVELD *(ca. 40 s)*
 
 **BILDE:** Locke kommer inn med et spann fullt av blåbær. Han har lyng i håret
 og en tursekk på ryggen.
 
-**BILDE:** Han rører blåbær inn i en bolle yoghurt.
+**BILDE:** Han heller hvit, hjemmelaget yoghurt fra en stor glasskrukke over
+blåbærene i en bolle.
 
 **BILDE:** Han skriver LOCKE på lokket til en yoghurtboks med tusj.
+
+**BILDE:** Maja står ved kjøleskapet med en gul lapp i hånden.
 
 > **MAJA**
 > Ny regel. Alt i kjøleskapet tilhører huset.
@@ -135,7 +150,7 @@ og en tursekk på ryggen.
 
 **BILDE:** Locke setter boksen inn på den øverste hylla i kjøleskapet.
 
-## 5. INT. STUA – NATT – NYTT HUSMØTE *(ca. 75 s)*
+## 5. INT. STUA – NATT – NYTT HUSMØTE *(ca. 45 s)*
 
 **BILDE:** Locke slår en teskje mot et glass. Maja og Hobbes ser opp fra
 sofaen.
@@ -147,10 +162,10 @@ sofaen.
 > Den som bruker makten mot det, har brutt tilliten. Da kan vi avsette henne. [9]
 
 > **MAJA**
-> For fjernkontrollen?
+> For yoghurten?
 
 > **LOCKE**
-> Ikke for én feil. For en lang rekke overgrep i samme retning. [9]
+> Ikke for én yoghurt. For en lang rekke overgrep i samme retning. [9]
 
 **BILDE:** Locke peker på lappene på veggen, én etter én.
 
@@ -173,13 +188,14 @@ sofaen.
 **BILDE:** Locke rekker opp hånden. Hobbes har hendene dypt i lommene på
 strikkejakka.
 
-## 6. INT. STUA – NATT *(ca. 75 s)*
+## 6. INT. STUA – NATT *(ca. 65 s)*
 
 **BILDE:** Det banker på døra til hybelen ved siden av stua. Maja, Hobbes og
 Locke snur seg.
 
-**BILDE:** **MARY WOLLSTONECRAFT** står i døråpningen med en blyant bak øret.
-Hybelen bak henne er lilla og full av bøker.
+**BILDE:** **MARY WOLLSTONECRAFT** står i døråpningen med en blyant bak øret
+og en tykk bok under armen. Hybelen bak henne er lilla og full av bøker.
+*(Navneskilt: Wollstonecraft · hybelen.)*
 
 > **WOLLSTONECRAFT**
 > Jeg står ikke på vaskelista. Glemte dere meg, eller holdt dere meg utenfor? [11]
@@ -219,7 +235,14 @@ full av gule lapper.
 > **WOLLSTONECRAFT**
 > «Jeg ønsker ikke at kvinner skal ha makt over menn, men over seg selv.» [14]
 
-## 7. INT. STUA – NATT *(ca. 45 s)*
+## 7. INT. STUA – NATT *(ca. 35 s)*
+
+**BILDE:** Wollstonecraft, Locke og Maja rekker opp hånden, én etter én.
+
+> **MAJA**
+> Tre mot én. Da er jeg avsatt.
+
+**BILDE:** Hobbes stikker hendene enda dypere i lommene på strikkejakka.
 
 **BILDE:** Maja river ned den gamle vaskelista og henger et blankt ark på
 stueveggen.
@@ -239,7 +262,7 @@ gjør at rommene tømmes.)*
 > Og Mary har rett: Alle har fornuft, så avtalen må gjelde alle i huset. [11] [12]
 
 > **MAJA**
-> Og husformannen tar oppvasken selv på mandag.
+> Og jeg tar oppvasken på mandag.
 
 **BILDE:** Hobbes og Locke skriver navnene sine på det nye arket. Hobbes nøler
 med tusjen. Locke skriver pent.
@@ -264,11 +287,11 @@ muren.
 > Kjelleren. Platon. *Skyggene er kopier, idéene er det virkelige. Å lære er
 > å minnes.*
 
-**BILDE (skisse):** Kjøkkenet. En flat hånd på benken, og alt rundt den er
-uklart.
+**BILDE (skisse):** Kjøkkenet. En flat hånd på arbeidsbordet, og alt rundt den
+er uklart.
 
 > **MAJA** *(V.O.)*
-> Kjøkkenet. Aristoteles. *Formen sitter i deigen.* Den skal jeg tenke mer på.
+> Kjøkkenet. Aristoteles. *Formen sitter i pizzaen.* Den skal jeg tenke mer på.
 
 **BILDE (skisse):** Stua. Den beige strikkejakka på sofaen og blåbærspannet på
 bordet.
@@ -286,7 +309,7 @@ bordet.
 > Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så kontrakten må gjelde
 > hele huset.*
 
-## 9. INT. HUSET – MORGEN *(ca. 35 s)*
+## 9. INT. HUSET – MORGEN *(ca. 15 s)*
 
 **BILDE:** Maja våkner og ser opp i skråtaket. Der er det nå fem gylne
 stjerner. En ny tynn gull-linje går fra den første stjernen til en av de nye.
@@ -308,16 +331,14 @@ På lokket står det LOCKE.
 
 ## Lengde og produksjon
 
-Ca. 530 ord med replikker og fortellerstemme (talt 2026-12-29), fordelt på
-50 replikker og 41 BILDE-beskrivelser. Mange
-replikker er korte («For fjernkontrollen?», «Det er oppvask.») og trenger
-kortere klipp enn 5–6 sekunder. Til sammen blir
-det rundt 70 klipp, eller ca. 5,5 minutter. Det er nær taket på 6 minutter,
-fordi episoden har tre filosofer.
+Ca. **5 min 35 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
+ut fra antall ord og bilder med taletempoet fra episode 1 og 2 (se `README.md`).
+Det blir først nøyaktig når stemmene er tatt opp. Manuset har
+52 replikker (539 ord) og 44 BILDE-beskrivelser.
 
-Alle replikker har høyst 15 ord. Unntaket er Lockes repetisjonslinje (18 ord),
-som står fast i tabellen i `episoder.md`. Den er fortellerstemme over et
-skissebilde og kan fordeles over to klipp.
+Repetisjonen har 6 linjer over 5 skissebilder. Der kan en linje være lengre enn 15
+ord, fordi den er fortellerstemme og kan fordeles over to klipp. Alle andre
+replikker har høyst 15 ord.
 
 Ingen bilder har mer enn tre figurer. Derfor er Majas forklaring i scene 7
 skrevet med Maja alene, og underskriftene etterpå er delt på to bilder.
@@ -333,20 +354,6 @@ skrevet med Maja alene, og underskriftene etterpå er delt på to bilder.
   etterarbeidet.
 - *Émile*: en tykk, slitt bok med brun rygg og mange gule lapper.
 
-## Endret 2026-12-29
-
-Gjennomgang før innspilling, etter erfaringene fra episode 2.
-
-| Scene | Endret | Hvorfor |
-|---|---|---|
-| 1 | Hobbes sier hva naturtilstanden er | Ordet ble brukt uten forklaring |
-| 2 | Den lilla døra vises, med lys bak | Wollstonecraft kom ut av ingenting i scene 6. Nå kan seeren ha sett at noen ble glemt |
-| 3 | Lappene er ett stillbilde som fylles opp | Teksten blir lesbar, og tre opptak spares |
-| 5 | Én Hobbes-replikk er strøket | Den gjentok replikken før. Episoden var nær maks lengde |
-| 7 | Maja forklarer i hele setninger | «Hobbes: …» hørtes ut som stikkord lest høyt |
-| Repetisjonen | Hobbes og Locke deler ett bilde, og morgenkåpen er blitt strikkejakke | Hobbes har strikkejakke i episode 1. Ett bilde brukes likt i alle episodene |
-| Repetisjonen | «Kjøkkenet. Ikke ennå.» er byttet med linja fra episode 2 | Det hørtes ut som om hun ikke hadde vært der. Vitsen gjentas til hun forstår ham i episode 5 |
-
 ## Kilder
 
 1. **Naturtilstanden og alles krig mot alle:** Uten en felles makt som holder
@@ -358,14 +365,14 @@ Gjennomgang før innspilling, etter erfaringene fra episode 2.
 2. **Likheten og mistilliten:** Selv den svakeste har krefter nok til å drepe
    den sterkeste, med list eller sammen med andre. Av likheten kommer
    mistillit, og av mistilliten kommer det å slå til først (*Leviathan* kap.
-   13). Sitatet «ensomt, fattigslig, ekkelt, brutalt og kort» er appens egen
+   13). Sitatet «ensomt, fattig, ekkelt, brutalt og kort» er appens egen
    oversettelse av *solitary, poor, nasty, brutish, and short* (samme kapittel;
    `hobbes.json`, `keyIdeas`).
-3. **Lockes naturtilstand er ikke lovløs:** Naturtilstanden har en naturlov,
-   og den er fornuften. Den lærer at ingen skal skade en annen i liv, helse,
-   frihet eller eiendom (Locke, *Den annen avhandling om styreformen*, 1689,
-   tittelbladet sier 1690, kap. 2 § 6). Appens eksamensfelle: Lockes naturtilstand er ikke Hobbes'
-   (`exphilData.ts`, Locke, `commonPitfall`).
+3. **Lockes naturtilstand er ikke lovløs:** Naturtilstanden har en naturlov, og
+   den er fornuften. Den lærer at ingen skal skade en annen i liv, helse, frihet
+   eller eiendom (Locke, *Den annen avhandling om styreformen*, 1689,
+   tittelbladet sier 1690, kap. 2 § 6). Appens eksamensfelle: Lockes
+   naturtilstand er ikke Hobbes' (`exphilData.ts`, Locke, `commonPitfall`).
 4. **Samfunnskontrakten hos Hobbes:** Alle overlater retten til å styre seg
    selv til én person eller én forsamling, suverenen (*Leviathan* kap. 17).
    At Maja blir valgt fordi hun er ny, er vår vits. Hobbes sier ingenting om
@@ -402,21 +409,25 @@ Gjennomgang før innspilling, etter erfaringene fra episode 2.
     mannen til eneste dommer, når kvinnen har den samme fornuften. Replikken er
     en parafrase, ikke et sitat. Kravet om politisk representasjon nevner hun
     bare kort, i kap. 9: kvinner bør ha representanter. Boka handler først og
-    fremst om oppdragelse og utdanning. Vaskelista er altså vår knagg, ikke en
-    sak om stemmerett i hennes egen tid. Appen: `wollstonecraft.json`,
-    «Fornuft kjenner ikke kjønn».
+    fremst om oppdragelse og utdanning. I tilegnelsen skriver hun også at
+    kvinner ikke kan stenges ute fra menneskehetens naturlige rettigheter uten
+    en stemme («without having a voice»), med mindre man først beviser at de
+    mangler fornuft. Det er det nærmeste belegget for scenen med vaskelista.
+    Avstemningen er likevel vår knagg, ikke en sak om stemmerett i hennes egen
+    tid. Appen: `wollstonecraft.json`, «Fornuft kjenner ikke kjønn».
 12. **Holdt uvitende og så klandret:** Kvinnenes svakheter kommer av
     oppdragelsen og utdanningen de får, ikke av naturen (*Vindication* kap.
     2–4). Et samfunn som holder halvparten uvitende og avhengig, kan ikke bli
-    rettferdig. Appen: `wollstonecraft.json`, «Selvstendighet fremfor
+    rettferdig (se også tilegnelsen til Talleyrand, kilde 11). Appen:
+    `wollstonecraft.json`, «Selvstendighet fremfor
     avhengighet».
 13. **Kritikken av Rousseau:** I *Émile* (1762), bok V, skal jenta Sophie
-    oppdras til å behage mannen. Wollstonecraft går imot dette i
-    *Vindication* kap. 5. Replikken «Å være pen og hyggelig?» er hennes
-    poeng: Jenter læres opp til å bli likt, ikke til å tenke. Appen: `exphilData.ts`, Wollstonecraft,
-    `commonPitfall`.
-14. **Sitatet:** *Vindication* kap. 4: «I do not wish them [women] to have
-    power over men; but over themselves.» Oversettelsen er appens egen, se
+    oppdras til å behage mannen. Wollstonecraft går imot dette i *Vindication*
+    kap. 5. Replikken «Å være pen og hyggelig?» er hennes poeng: Jenter læres
+    opp til å bli likt, ikke til å tenke. Appen: `exphilData.ts`,
+    Wollstonecraft, `commonPitfall`.
+14. **Sitatet:** *Vindication* kap. 4: «I do not wish them [women] to have power
+    over men; but over themselves.» Oversettelsen er appens egen, se
     `content/philosophers/wollstonecraft.json`, feltet `quote`. Setningen er
     svaret hennes på Rousseau, som skrev at jo mer kvinner lignet menn, desto
     mindre makt ville de ha over dem. Derfor kommer den rett etter

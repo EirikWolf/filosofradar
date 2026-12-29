@@ -1,5 +1,9 @@
 # Plan: tegnefilmserien «Kollektivet»
 
+> **Historisk arbeidsplan fra 17.11.2026. Skal ikke revideres.** Ved uenighet gjelder
+> `seriebibel.md`, `episoder.md`, `rom-og-rekvisitter.md` og manusene. Titler,
+> repetisjonslinjer og grennavn her er ikke oppdatert.
+
 **Mål:** Seriebibel, episodeoversikt og pilotmanus som en produksjon kan starte på.
 **Design:** `docs/tegnefilm/design.md` (godkjent 2026-11-17).
 **Kilde for fagstoff:** `content/philosophers/*.json` og `src/features/exphil/exphilData.ts`.
