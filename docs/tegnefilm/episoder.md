@@ -10,8 +10,8 @@ Hver episode har samme oppbygning:
    sammen.
 2. **Maja forklarer** (ca. 30 s): hun sier idéen med egne ord. Det er det som
    gjør at rommet tømmes.
-3. **Repetisjonsscenen** (ca. 20 s i episode 1, og vokser til ca. 90 s
-   i episode 6 og 7): Maja går ruten gjennom huset med lukkede øyne og sier
+3. **Repetisjonsscenen** (ca. 20 s i episode 1, og vokser til ca. 75 s
+   i episode 5): Maja går ruten gjennom huset med lukkede øyne og sier
    én linje per rom.
 4. **Morgenen etter** (ca. 15 s): rommet står tomt med én ting igjen, og det
    har kommet en ny stjerne i taket.
@@ -52,6 +52,13 @@ filosofens egne formuleringer. Da står kilden i høyre kolonne, slik at ingen
 tror at et ekte sitat er Majas påfunn, eller omvendt. Linjene er like hver
 gang, så seeren lærer dem utenat. Derfor spilles hver linje inn én gang, og hvert
 skissebilde lages én gang og brukes i alle episodene etter.
+
+**Kortform i episode 6 og 7.** Der sier Maja bare rommet og navnet for de eldste
+rommene, for eksempel *Gangen. Sokrates.* Så er det stille i halvannet sekund, og seeren kan
+svare selv. Hele linja sies for rommene fra episoden og den forrige: i episode 6 fra
+kjøkkenet, andre etasje, loftstrappa og balkongen, og i episode 7 fra loftstrappa,
+balkongen og loftet. I episode 8 sies alle linjene helt ut. Kortformene spilles
+også inn én gang.
 
 Unntaket er Aristoteles. Maja forstår ham først i episode 5. I episode 2–4 sier hun
 *Formen sitter i pizzaen.* «Den skal jeg tenke mer på.»

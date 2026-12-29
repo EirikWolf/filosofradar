@@ -51,7 +51,7 @@ funn får et svar: rettet, eller ikke rettet med grunn.
 |---|---|---|
 | Episode 4 er ca. 6 min 10 s, målet er 4–6 | Descartes og Hume trenger begge plass, og krimhistorien bærer det | Den har 66 replikker, flest i serien. Kuttforslag står i manuset |
 | Episode 8 er ca. 3 min 35 s | Finalen gjentar mer enn den forklarer | Den er kortere enn målet |
-| Repetisjonen sier hele linja for alle rom, hver gang | Gjentakelsen er selve metoden | I episode 6 og 7 tar den 85–100 sekunder. Den eksterne revisoren foreslår å korte ned de eldste rommene. Ikke avgjort |
+| I episode 6 og 7 sies de eldste rommene bare med rom og navn, og så en kort pause | Seeren får svare selv, og scenen tar ikke en tredjedel av episoden | De eldste linjene høres ikke i sin helhet igjen før i episode 8 |
 | Fagordene *samfunnskontrakt*, *rasjonalist*, *empirist*, *kategorisk imperativ*, *induksjonsproblemet*, *falsifisere*, *normalvitenskap*, *anamnese* og *hylomorfisme* sies høyt | Studenten trenger dem på eksamen | De gjør enkelte replikker mindre muntlige |
 | Maja sier *induksjonsproblemet*, ikke Hume | Navnet er yngre enn ham | |
 | Kuhn er gjest og får ingen stjerne | Han finnes ikke som filosof i appen | Han kan virke mindre viktig enn Popper |
@@ -88,7 +88,7 @@ dem riktige. Disse gjenstår, og her er en ekstern kontroll mest verdt:
 
 Tallene i sceneoverskriftene er anslag: 0,42 sekunder per ord, 0,85 sekunder luft
 per replikk, 2,5 sekunder per bilde uten replikk, 4 sekunder tittelkort og 3 sekunder
-slutt-tekst. Satsene er tilpasset klipplista til episode 2, der hvert klipp har en
+slutt-tekst. I episode 6 og 7 kommer 1,5 sekund i tillegg per rom i kortform. Satsene er tilpasset klipplista til episode 2, der hvert klipp har en
 målt eller planlagt lengde. Avrundet til fem sekunder. Lengden i et manus er summen
 av overskriftene.
 
@@ -98,8 +98,8 @@ av overskriftene.
 | 3 | 5 min 40 s | 52 | 543 |
 | 4 | 6 min 10 s | 66 | 603 |
 | 5 | 5 min 45 s | 57 | 565 |
-| 6 | 5 min 15 s | 53 | 532 |
-| 7 | 5 min 10 s | 51 | 533 |
+| 6 | 4 min 50 s | 54 | 449 |
+| 7 | 4 min 30 s | 51 | 415 |
 | 8 | 3 min 35 s | 30 | 364 |
 
 ## Ordliste

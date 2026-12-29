@@ -103,9 +103,9 @@ holder hånden flatt ned mot det.
 
 ## 5. RESTEN AV RUTEN – I HUKOMMELSEN *(ca. 75 s)*
 
-*(Merknad: Raskt tempo, som i episode 7. Hvert skissebilde står bare så lenge
-linja varer, og de to linjene i stua, på balkongen og på loftet deler bilde.
-Beboerne sier ingenting, men gjør hver sin bevegelse.)*
+*(Merknad: Raskt tempo, men her sies hele linja for alle rom igjen. Hvert
+skissebilde står bare så lenge linja varer, og de to linjene i stua, på balkongen og
+på loftet deler bilde. Beboerne sier ingenting, men gjør hver sin bevegelse.)*
 
 **BILDE (skisse):** Stua. **HOBBES** i strikkejakke på sofaen og **LOCKE** med
 blåbærspannet. Vaskelista henger på veggen over dem. Hobbes ser engstelig på Locke.

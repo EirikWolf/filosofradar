@@ -179,11 +179,12 @@ tømmes.)*
 
 **BILDE:** Popper rekker Kuhn hånden. Kuhn tar den.
 
-## 5. REPETISJONSSCENEN – NATT *(ca. 100 s)*
+## 5. REPETISJONSSCENEN – NATT *(ca. 60 s)*
 
-*(Merknad: Fra denne episoden går scenen i raskere tempo. Hvert skissebilde
-står bare så lenge linja varer. De to linjene i stua, på balkongen og på loftet
-deler bilde.)*
+*(Merknad: Rommene fra episode 1–5 sies i kortform, som i episode 6: rommet og navnet,
+og så halvannet sekund stille mens bildet står. Loftstrappa, balkongen og loftet har hele
+linja. Skissebildene står bare så lenge linja og pausen varer. De to linjene i stua, på
+balkongen og på loftet deler bilde.)*
 
 **BILDE:** Maja ligger i senga med lukkede øyne. Bildet skifter til
 skissestilen med gull-linjer.
@@ -191,56 +192,49 @@ skissestilen med gull-linjer.
 **BILDE (skisse):** Gangen. Skohylla med leirbegeret.
 
 > **MAJA** *(V.O., rolig)*
-> Gangen. Sokrates. *Innrøm at du ikke vet, og spør hva ordene betyr.*
+> Gangen. Sokrates.
 
 **BILDE (skisse):** Kjelleren. Notatboka på trappa og skyggen av en sirkel på
 muren.
 
 > **MAJA** *(V.O.)*
-> Kjelleren. Platon. *Skyggene er kopier, idéene er det virkelige. Å lære er
-> å minnes.*
+> Kjelleren. Platon.
 
 **BILDE (skisse):** Kjøkkenet. En flat hånd på arbeidsbordet og vedøksa ved
 ovnen.
 
 > **MAJA** *(V.O.)*
-> Kjøkkenet. Aristoteles. *Formen sitter i tingen, alt har et formål, og dyd
-> er middelveien.*
+> Kjøkkenet. Aristoteles.
 
 **BILDE (skisse):** Stua. Den beige strikkejakka på sofaen, blåbærspannet på
 bordet og vaskelista på veggen over.
 
 > **MAJA** *(V.O.)*
-> Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
+> Stua. Hobbes.
 
 > **MAJA** *(V.O.)*
-> Locke. *Det jeg har plukket og laget selv, er mitt, og en husformann som
-> misbruker makten, kan avsettes.*
+> Locke.
 
 **BILDE (skisse):** Hybelen. En bokstabel og en blyant.
 
 > **MAJA** *(V.O.)*
-> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så både utdanning og
-> kontrakt må gjelde hele huset.*
+> Hybelen. Wollstonecraft.
 
 **BILDE (skisse):** Fyrrommet. Voksbiten på nattbordet.
 
 > **MAJA** *(V.O.)*
-> Fyrrommet. Descartes. *Jeg kan tvile på alt, men ikke på at jeg tviler.
-> Altså finnes jeg.*
+> Fyrrommet. Descartes.
 
 **BILDE (skisse):** Spillrommet. To biljardkuler like ved hverandre.
 
 > **MAJA** *(V.O.)*
-> Spillrommet. Hume. *Jeg ser kula treffe, men aldri kraften. At den
-> andre ruller, venter jeg av vane.*
+> Spillrommet. Hume.
 
 **BILDE (skisse):** Andre etasje. Skiltet på den hvite døra, og lommeuret
 hengende på dørhåndtaket.
 
 > **MAJA** *(V.O.)*
-> Andre etasje. Kant. *Følg bare regler du kan ville som lov for alle.
-> Bruk aldri noen bare som et middel.*
+> Andre etasje. Kant.
 
 **BILDE (skisse):** Loftstrappa. Tre avsatser med et manus på hver.
 
@@ -311,10 +305,10 @@ etasjer og kjeller. Hver stjerne står der beboeren bodde.
 
 ## Lengde og produksjon
 
-Ca. **5 min 10 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
+Ca. **4 min 30 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
 ut fra antall ord og bilder med taletempoet fra episode 1 og 2 (se `README.md`).
 Det blir først nøyaktig når stemmene er tatt opp. Manuset har
-51 replikker (533 ord) og 34 BILDE-beskrivelser.
+51 replikker (415 ord) og 34 BILDE-beskrivelser.
 
 Repetisjonen har 14 linjer over 11 skissebilder. Der kan en linje være lengre enn 15
 ord, fordi den er fortellerstemme og kan fordeles over to klipp. Alle andre

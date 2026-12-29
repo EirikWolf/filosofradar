@@ -136,6 +136,7 @@ Revisoren leverte 27 funn. Tabellen viser det som er endret. Resten står under
 | Episode 5, scene 7 | Aristoteles går bort til øksa | Den står ved vedovnen, ikke ved bordet |
 | Episode 5, scene 7 | «Så formen er det som gjør at den kan hogge» | Den gamle linja kunne blande form og formål |
 | Episode 6, scene 5 | Idéen kommer før fagordet, og Maja kommer ut på balkongen med boka | Uttrykket kom brått, og det gjorde forflytningen også |
+| Episode 6 og 7, repetisjonen | De eldste rommene sies bare med rom og navn, og så en kort pause. Episode 6 har fått linja «De første rommene kan jeg nå» | Scenen tok nesten en tredjedel av episode 7. Pausen gir seeren tid til å svare selv |
 | Episode 7, scene 1 | Maja legger bort telefonen og går til Popper | De to replikkene sto rett etter hverandre |
 | Episode 7 | Kuhn har én flyttekasse i alle scener | Den var én i scene 3 og flere i scene 6 |
 | Episode 8, scene 7 | *Anamnese* og *hylomorfisme* sies i eksamenssvaret | Det ene står i oppgaven, det andre er et eksamensord i appen |
@@ -151,4 +152,3 @@ Revisoren leverte 27 funn. Tabellen viser det som er endret. Resten står under
 | La Maja svare på «Hva er et hjem?» i episode 8 | Sokrates svarer aldri. Sirkelen er meningen |
 | Flytte Popper-sitatet i episode 7 til avsnitt XVII (ekstern revisor) | I foredraget fra 1960 avslutter sitatet den siste tesen i avsnitt XVI, rett før XVII begynner. Den trykte boka er ikke kontrollert |
 | La Platon beholde notatboka under armen til midt i scene 2, episode 2 (ekstern revisor) | Vi klipper til Maja imellom. Det kontrolleres i montasjen |
-| Korte ned de eldste rommene i repetisjonen i episode 6 og 7 (ekstern revisor) | Ikke avgjort |

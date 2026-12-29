@@ -226,22 +226,28 @@ mot den åpne balkongdøra.
 
 **BILDE:** Sartre og de Beauvoir skåler med kaffekoppene.
 
-## 6. REPETISJONSSCENEN – NATT *(ca. 85 s)*
+## 6. REPETISJONSSCENEN – NATT *(ca. 60 s)*
+
+*(Merknad: Rommene fra episode 1–4 sies i kortform: rommet og navnet, og så halvannet
+sekund stille mens bildet står. Da kan seeren svare selv. Kjøkkenet og andre etasje har
+hele linja, fordi de kom i episode 5. Se `episoder.md`.)*
 
 **BILDE:** Maja ligger i senga med lukkede øyne. Bildet skifter til
 skissestilen med gull-linjer.
 
+> **MAJA** *(V.O., rolig)*
+> De første rommene kan jeg nå.
+
 **BILDE (skisse):** Gangen. Skohylla med leirbegeret.
 
 > **MAJA** *(V.O., rolig)*
-> Gangen. Sokrates. *Innrøm at du ikke vet, og spør hva ordene betyr.*
+> Gangen. Sokrates.
 
 **BILDE (skisse):** Kjelleren. Notatboka på trappa og skyggen av en sirkel på
 muren.
 
 > **MAJA** *(V.O.)*
-> Kjelleren. Platon. *Skyggene er kopier, idéene er det virkelige. Å lære er
-> å minnes.*
+> Kjelleren. Platon.
 
 **BILDE (skisse):** Kjøkkenet. En flat hånd på arbeidsbordet og vedøksa ved
 ovnen.
@@ -254,29 +260,25 @@ ovnen.
 bordet og vaskelista på veggen over.
 
 > **MAJA** *(V.O.)*
-> Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
+> Stua. Hobbes.
 
 > **MAJA** *(V.O.)*
-> Locke. *Det jeg har plukket og laget selv, er mitt, og en husformann som
-> misbruker makten, kan avsettes.*
+> Locke.
 
 **BILDE (skisse):** Hybelen. En bokstabel og en blyant.
 
 > **MAJA** *(V.O.)*
-> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så både utdanning og
-> kontrakt må gjelde hele huset.*
+> Hybelen. Wollstonecraft.
 
 **BILDE (skisse):** Fyrrommet. Voksbiten på nattbordet.
 
 > **MAJA** *(V.O.)*
-> Fyrrommet. Descartes. *Jeg kan tvile på alt, men ikke på at jeg tviler.
-> Altså finnes jeg.*
+> Fyrrommet. Descartes.
 
 **BILDE (skisse):** Spillrommet. To biljardkuler like ved hverandre.
 
 > **MAJA** *(V.O.)*
-> Spillrommet. Hume. *Jeg ser kula treffe, men aldri kraften. At den
-> andre ruller, venter jeg av vane.*
+> Spillrommet. Hume.
 
 **BILDE (skisse):** Andre etasje. Skiltet på den hvite døra, og lommeuret
 hengende på dørhåndtaket.
@@ -319,12 +321,12 @@ stjernene: Kierkegaard, Sartre og de Beauvoir. [12]
 
 ## Lengde og produksjon
 
-Ca. **5 min 15 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
+Ca. **4 min 50 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
 ut fra antall ord og bilder med taletempoet fra episode 1 og 2 (se `README.md`).
 Det blir først nøyaktig når stemmene er tatt opp. Manuset har
-53 replikker (532 ord) og 37 BILDE-beskrivelser.
+54 replikker (449 ord) og 37 BILDE-beskrivelser.
 
-Repetisjonen har 12 linjer over 10 skissebilder. Der kan en linje være lengre enn 15
+Repetisjonen har 13 linjer over 10 skissebilder. Der kan en linje være lengre enn 15
 ord, fordi den er fortellerstemme og kan fordeles over to klipp. Alle andre
 replikker har høyst 15 ord.
 
