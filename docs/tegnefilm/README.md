@@ -4,7 +4,7 @@ En animert serie i åtte episoder for elever på videregående og ex.phil-studen
 Maja flytter inn i et kollektiv der romkameratene er filosofer, og oppdager på
 eksamensdagen at huset har vært hennes eget minnepalass.
 
-**Status 2026-12-29:** Episode 1 er ferdig og låst. Episode 2 er spilt inn én gang
+**Status 2026-12-29:** Episode 1 er ferdig, og 25 av 112 klipp skal rettes. Episode 2 er spilt inn én gang
 og skal lages om. Episode 3–8 er bare skrevet. Den eksterne
 revisjonen er ferdig, og alle funnene er besvart.
 
@@ -15,7 +15,7 @@ revisjonen er ferdig, og alle funnene er besvart.
 | 1 | `seriebibel.md` | premisset, figurene, universets regler, buen | ja |
 | 2 | `episoder.md` | skrivereglene, repetisjonslinjene og ett sammendrag per episode | ja |
 | 3 | `rom-og-rekvisitter.md` | hvor alt står, hvordan figurene ser ut, stjernekartet, røde tråder | ja |
-| 4 | `pilot-ep1-manus.md` | episode 1 | bare som bakgrunn, den er låst |
+| 4 | `pilot-ep1-manus.md` | episode 1 | bare som bakgrunn. Replikkene er spilt inn og endres ikke |
 | 5 | `ep2-manus.md` til `ep8-manus.md` | manusene, med kilder til slutt | ja |
 | 6 | `endringslogg.md` | hva som er endret 2026-12-29, og hvorfor | ved behov |
 | 7 | `lydkilder.md` | hvor lydeffektene hentes, med lisens | nei |
