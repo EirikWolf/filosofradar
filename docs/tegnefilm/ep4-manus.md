@@ -3,7 +3,7 @@
 *Manus. Mål: 4–6 minutter. Figurer og regler: `docs/tegnefilm/seriebibel.md`.
 Skrevet etter skrivereglene i `docs/tegnefilm/episoder.md`: ett BILDE er én
 handling på 5–6 sekunder, én replikk per bilde, høyst tre figurer i bildet og
-stillestående kamera.*
+stillestående kamera. Rom, klær og gjenstander: `docs/tegnefilm/rom-og-rekvisitter.md`.*
 
 **Hvordan manuset leses:**
 - **BILDE** er det seeren ser. Replikkene står under figurnavnet. *(V.O.)*
@@ -39,10 +39,13 @@ etterforskers notatbok.
 > **MAJA** *(V.O.)*
 > Noen i dette huset har spist den. Jeg skal finne ut hvem.
 
+**BILDE:** Maja slenger veska over skulderen og går. *(Lyd: Det klirrer av metall
+i veska. Hun hører det ikke.)*
+
 ## 2. INT. FYRROMMET – FORMIDDAG *(ca. 85 s)*
 
 **BILDE:** Et lite rom i glødende rødt. Varmtvannsberederen summer. **DESCARTES**
-ligger i senga under dyna. På nattbordet ligger en gylden bit bivoks.
+ligger i senga under dyna. På nattbordet ligger en hel, kantet bit bivoks.
 
 > **MAJA**
 > Noen har spist yoghurten.
@@ -67,7 +70,10 @@ ligger i senga under dyna. På nattbordet ligger en gylden bit bivoks.
 > **DESCARTES**
 > Kanskje en ond ånd lurer oss begge, hele tiden. [1]
 
-> **DESCARTES**
+**BILDE (skisse, stillbilde):** Et hus viskes ut, fra taket og nedover, til bare
+grunnmuren står igjen.
+
+> **DESCARTES** *(V.O.)*
 > Så jeg river ned alt jeg tror jeg vet, og begynner fra grunnmuren. [1]
 
 > **MAJA**
@@ -85,14 +91,14 @@ ligger i senga under dyna. På nattbordet ligger en gylden bit bivoks.
 > **DESCARTES**
 > Først må vi vite hva vi kan vite. Så kommer yoghurten.
 
-**BILDE:** Descartes tar voksbiten fra nattbordet. Varmen har smeltet den
-til en blank, flytende klump i hånden hans.
+**BILDE:** Descartes tar voksbiten fra nattbordet. Varmen har gjort den
+til en myk, blank klump i hånden hans.
 
 > **DESCARTES**
 > I går var den hard og kald, smakte honning og luktet blomster. [3]
 
 > **DESCARTES**
-> Nå er den flytende og varm, og lukten er borte. Alt sansene sa, er forandret. [3]
+> Nå er den myk og varm, og lukten er borte. Alt sansene sa, er forandret. [3]
 
 > **DESCARTES**
 > Likevel vet jeg at det er den samme voksen. [3]
@@ -132,8 +138,9 @@ kø i den ene hånden og en kanelbolle i den andre.
 
 **BILDE:** Hume sikter med køen.
 
-**BILDE:** Den hvite kula ruller over filten og treffer den røde. Den røde
-ruller videre mot hullet.
+**BILDE (tegnes i etterarbeidet):** Bordet rett ovenfra. Den hvite kula ruller
+over filten og treffer den røde. Den hvite stopper, og den røde ruller videre.
+*(Lyd: to kuler som møtes.)*
 
 > **HUME**
 > Hva så du?
@@ -170,7 +177,10 @@ ruller videre mot hullet.
 > **HUME**
 > Fra hvilket inntrykk? [7]
 
-> **HUME**
+**BILDE (stillbilde):** En kanelbolle i skarpe farger. Ved siden av den ligger
+den samme bollen som en blek blyantskisse.
+
+> **HUME** *(V.O.)*
 > En idé er en blek kopi av noe du har sett eller følt. [7]
 
 > **HUME**
@@ -184,7 +194,7 @@ ruller videre mot hullet.
 
 **BILDE:** Kant drikker et glass melk.
 
-**BILDE:** Kant setter glasset i oppvaskmaskinen.
+**BILDE:** Kant setter det tomme glasset på benken og retter det inn mot kanten.
 
 **BILDE:** Kant går ut av kjøkkenet.
 
@@ -231,9 +241,9 @@ står det LOCKE.
 *(Merknad: Dette er et frø til slutten av serien. Hun husker ikke det hun
 gjør uten å tenke.)*
 
-## 6. INT. GANGEN – KVELD *(ca. 50 s)*
+## 6. INT. BAKGANGEN – KVELD *(ca. 50 s)*
 
-**BILDE:** Maja står i gangen mellom døra til fyrrommet og døra til
+**BILDE:** Maja står i den smale bakgangen mellom døra til fyrrommet og døra til
 spillrommet. Descartes og Hume står i hver sin døråpning.
 
 > **MAJA**
@@ -242,20 +252,26 @@ spillrommet. Descartes og Hume står i hver sin døråpning.
 > **HUME** *(fornøyd)*
 > Et inntrykk! Endelig.
 
+> **MAJA**
+> Så vanen tok feil om Kant.
+
+> **HUME**
+> Det kan den alltid. Jeg kommer til å stole på den i morgen også. [6]
+
 *(Merknad: Her forklarer Maja med egne ord. Det er det som gjør at rommene
 tømmes.)*
 
 > **MAJA**
-> Descartes: Sansene kan lure meg, men tvilen beviser at jeg finnes. [2]
+> Descartes sier at sansene kan lure meg, men tvilen beviser at jeg finnes. [2]
 
 > **MAJA**
 > Det er forstanden, ikke sansene, som vet at voksen er den samme. [3]
 
 > **MAJA**
-> Hume: All kunnskap om verden begynner med inntrykk. [7]
+> Hume sier at alt vi vet om verden, begynner med inntrykk. [7]
 
 > **MAJA**
-> Forbindelsen ser vi aldri. Det er vanen som sier at det skjer igjen. [5] [6]
+> Årsaken ser vi aldri. Det er vanen som sier at det skjer igjen. [5] [6]
 
 **BILDE:** Hume rekker en kanelbolle mot Descartes.
 
@@ -290,14 +306,13 @@ muren.
 uklart.
 
 > **MAJA** *(V.O.)*
-> Kjøkkenet. Ikke ennå.
+> Kjøkkenet. Aristoteles. *Formen sitter i deigen.* Den skal jeg tenke mer på.
 
-**BILDE (skisse):** Stua. Morgenkåpen på sofaen.
+**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen og blåbærspannet på
+bordet.
 
 > **MAJA** *(V.O.)*
 > Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
-
-**BILDE (skisse):** Stua. Blåbærspannet på sofabordet.
 
 > **MAJA** *(V.O.)*
 > Locke. *Det jeg har plukket og laget selv, er mitt, og en husformann som
@@ -343,8 +358,8 @@ biljardkule.
 
 ## Lengde og produksjon
 
-Ca. 550 ord med replikker og fortellerstemme (talt 2026-11-17, etter
-faktasjekken), fordelt på 62 replikker og 41 BILDE-beskrivelser. Mange replikker er svært korte, for
+Ca. 580 ord med replikker og fortellerstemme (talt 2026-12-29), fordelt på
+64 replikker og 43 BILDE-beskrivelser. Mange replikker er svært korte, for
 eksempel «Det var Kant.» og «Flott. Men yoghurten?». Til sammen blir det
 rundt 75 klipp, eller ca. 5,5–6 minutter.
 
@@ -364,6 +379,24 @@ ingenting, slik at han kan bli presentert ordentlig i episode 5.
 - Kjøkkenklokka: rund, med svarte visere på hvit skive og uten tall.
 - Yoghurtboksen: den hvite plastboksen fra episode 3. LOCKE legges inn i
   etterarbeidet.
+
+## Endret 2026-12-29
+
+Gjennomgang før innspilling, etter erfaringene fra episode 2.
+
+| Scene | Endret | Hvorfor |
+|---|---|---|
+| 1 | Det klirrer i veska til Maja | Løsningen kom uten spor. Nå kan seeren oppdage den selv |
+| 2 | Huset som rives, vises som skisse | Sytten replikker i samme seng trenger et bilde av selve tanken |
+| 2 | Voksen er «myk», ikke «flytende» | Den ligger i hånden hans. Seeren må se det samme som blir sagt |
+| 3 | Kulestøtet animeres med kode | Hele poenget hviler på at støtet ser riktig ut, og det klarer ikke KI-modellen sikkert |
+| 3 | Inntrykk og idé vises side om side | Skillet er det sensor belønner, og det ble bare sagt |
+| 4 | Ingen oppvaskmaskin | Kjøkkenet har ikke noen. Glasset som rettes inn, sier mer om Kant |
+| 6 | Gangen er blitt bakgangen | Rommene ligger bak stua og kan ikke ha dør ut i gangen |
+| 6 | Hume får svar på at Kant var uskyldig | Historien slapp mistanken uten et ord, og her ligger hele induksjonsproblemet |
+| 6 | Maja forklarer i hele setninger | Som i episode 3 |
+| Repetisjonen | Hobbes og Locke deler ett bilde, og morgenkåpen er blitt strikkejakke | Hobbes har strikkejakke i episode 1. Ett bilde brukes likt i alle episodene |
+| Repetisjonen | «Kjøkkenet. Ikke ennå.» er byttet med linja fra episode 2 | Det hørtes ut som om hun ikke hadde vært der. Vitsen gjentas til hun forstår ham i episode 5 |
 
 ## Kilder
 

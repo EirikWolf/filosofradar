@@ -53,9 +53,12 @@ LOFTSTRAPPA    Kierkegaard – bratt, med tre avsatser
 2. ETASJE      Kant · Majas rom (skråtak, tomt, mørkt)
 1. ETASJE      gangen (Sokrates) · kjøkkenet (Aristoteles)
                stua (Hobbes og Locke) · hybelen ved stua (Wollstonecraft)
-               fyrrommet bak stua (Descartes) · spillrommet innerst (Hume)
+               bakgangen bak stua: fyrrommet (Descartes) · spillrommet (Hume)
 KJELLEREN      Platon – trapp ned fra gangen
 ```
+
+Hvor alt står i hvert rom, hvem som har på seg hva og hvor stjernene sitter, står
+i `rom-og-rekvisitter.md`. Den er fasit ved uenighet.
 
 **Ruten** gjennom huset er alltid den samme, både i repetisjonsscenene og på
 eksamen. Den er en naturlig gåtur:
@@ -125,7 +128,7 @@ som fagstoff.
 
 ### Hobbes og Locke · stua
 
-- **Knagg:** Vaskelista på kjøleskapet er samfunnskontrakten.
+- **Knagg:** Vaskelista på veggen i stua er samfunnskontrakten.
 - **Hobbes:** Engstelig og overbevist om at huset uten en sjef blir alles krig
   mot alle. Vil ha én husformann med absolutt makt. *Anekdote:* han skrev selv
   at mora hans fødte tvillinger, ham og frykten, fordi hun gikk i fødsel av

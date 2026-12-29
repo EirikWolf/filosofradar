@@ -3,7 +3,7 @@
 *Manus. Mål: 4–6 minutter. Figurer og regler: `docs/tegnefilm/seriebibel.md`.
 Skrevet etter skrivereglene i `docs/tegnefilm/episoder.md`: ett BILDE er én
 handling på 5–6 sekunder, én replikk per bilde, høyst tre figurer i bildet og
-stillestående kamera.*
+stillestående kamera. Rom, klær og gjenstander: `docs/tegnefilm/rom-og-rekvisitter.md`.*
 
 **Hvordan manuset leses:**
 - **BILDE** er det seeren ser. Replikkene står under figurnavnet. *(V.O.)*
@@ -141,16 +141,16 @@ side av teleskopet.
 tømmes.)*
 
 > **MAJA**
-> Popper: En teori må kunne motbevises. Tusen hvite svaner beviser ingenting, én svart motbeviser. [1] [2] [3]
+> Popper sier at en teori må kunne motbevises. Én svart svane er nok. [1] [2] [3]
 
 > **MAJA**
 > Han sier hvordan vitenskap bør drives. [8]
 
 > **MAJA**
-> Kuhn: Til vanlig løser forskerne puslespill i et paradigme. [9]
+> Kuhn sier hva forskerne faktisk gjør. De løser puslespill i et paradigme. [8] [9]
 
 > **MAJA**
-> Hoper avvikene seg opp, kommer krise og paradigmeskifte. Han beskriver hvordan det faktisk skjer. [8] [10]
+> Helt til avvikene hoper seg opp. Da kommer krisen, og så et paradigmeskifte. [10]
 
 **BILDE:** Popper rekker Kuhn hånden. Kuhn tar den.
 
@@ -181,7 +181,8 @@ muren.
 > Kjøkkenet. Aristoteles. *Formen sitter i tingen, alt har et formål, og dyd
 > er middelveien.*
 
-**BILDE (skisse):** Stua. Morgenkåpen på sofaen og blåbærspannet på bordet.
+**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen og blåbærspannet på
+bordet.
 
 > **MAJA** *(V.O.)*
 > Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
@@ -272,8 +273,9 @@ overstrykningstusj.
 **BILDE:** Maja ligger i senga og ser opp i skråtaket. De tretten stjernene
 lyser.
 
-**BILDE:** Gull-linjene lyser sterkere. Stjernene og linjene danner sammen
-omrisset av huset: taket, etasjene og kjellertrappa.
+**BILDE (tegnes i etterarbeidet):** Gull-linjene lyser sterkere. Så tegner en ny,
+tynn strek seg rundt de tretten stjernene, og vi ser omrisset av huset med tak,
+etasjer og kjeller. Hver stjerne står der beboeren bodde.
 
 **SVART. TEKST:** *Siste episode: Eksamen.*
 
@@ -281,8 +283,8 @@ omrisset av huset: taket, etasjene og kjellertrappa.
 
 ## Lengde og produksjon
 
-Ca. 505 ord med replikker og fortellerstemme (talt 2026-11-18, etter
-faktasjekken), fordelt på 49 replikker og 32 BILDE-beskrivelser. Det blir rundt
+Ca. 510 ord med replikker og fortellerstemme (talt 2026-12-29), fordelt på
+49 replikker og 31 BILDE-beskrivelser. Det blir rundt
 70 klipp, eller ca. 5,5–6 minutter. Repetisjonsscenen har fjorten linjer og
 elleve skissebilder (elleve rom, der stua, balkongen og loftet har to linjer
 hver på samme bilde). I raskere tempo tar den ca. 85 sekunder.
@@ -313,6 +315,16 @@ Ingen bilder har mer enn tre figurer. På loftet er det Maja, Popper og Kuhn.
 - Den svarte fjæra: én lang, blanksvart svanefjær.
 - Stjernene i siste bilde: de tretten stjernene står der rommene ligger i
   huset, slik at gull-linjene tegner husets omriss.
+
+## Endret 2026-12-29
+
+Gjennomgang før innspilling, etter erfaringene fra episode 2.
+
+| Scene | Endret | Hvorfor |
+|---|---|---|
+| 4 | Maja forklarer i hele setninger | Som i episode 3 |
+| Repetisjonen | Hobbes og Locke deler ett bilde, og morgenkåpen er blitt strikkejakke | Hobbes har strikkejakke i episode 1. Ett bilde brukes likt i alle episodene |
+| 7 | Omrisset av huset tegnes som en egen strek | Linjene mellom stjernene viser hvem som påvirket hvem, og blir ikke til et hus av seg selv. Stjernekartet står i `rom-og-rekvisitter.md` |
 
 ## Kilder
 

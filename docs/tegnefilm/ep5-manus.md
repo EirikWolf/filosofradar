@@ -3,7 +3,7 @@
 *Manus. Mål: 4–6 minutter. Figurer og regler: `docs/tegnefilm/seriebibel.md`.
 Skrevet etter skrivereglene i `docs/tegnefilm/episoder.md`: ett BILDE er én
 handling på 5–6 sekunder, én replikk per bilde, høyst tre figurer i bildet og
-stillestående kamera.*
+stillestående kamera. Rom, klær og gjenstander: `docs/tegnefilm/rom-og-rekvisitter.md`.*
 
 **Hvordan manuset leses:**
 - **BILDE** er det seeren ser. Replikkene står under figurnavnet. *(V.O.)*
@@ -24,10 +24,10 @@ Døra til Kant gikk opp på slaget (episode 4).
 
 ## 1. EKST. HAGEN – ETTERMIDDAG *(ca. 25 s)*
 
-**BILDE:** En liten, gjengrodd hage bak huset. **ARISTOTELES** sjonglerer en
-fotball på vristen.
+**BILDE:** En liten, gjengrodd hage bak huset. **ARISTOTELES** står
+uten forkle med foten på en fotball og ser målbevisst mot hekken.
 
-**BILDE:** Han sparker ballen høyt opp. Den flyr over hekken.
+**BILDE:** Han sparker. Ballen flyr ut av bildet, oppe til høyre.
 
 **BILDE:** Aristoteles står helt stille. Lyden av glass som knuser.
 
@@ -176,13 +176,13 @@ døråpningen med ballen.
 **BILDE:** Maja og Kant sitter på hvert sitt trinn i hovedtrappa.
 
 > **MAJA**
-> Hadde du sagt sannheten hvis det sto en morder i døra?
+> Og hvis det sto en morder i døra og spurte etter Aristoteles?
 
 > **KANT**
-> Ja. Det skrev jeg i 1797. [9]
+> Jeg måtte sagt sannheten. Det skrev jeg i 1797. [9]
 
 > **MAJA**
-> Constant mente at ingen har rett til en sannhet som skader andre. [9]
+> Benjamin Constant mente at ingen har rett til en sannhet som skader andre. [9]
 
 > **KANT**
 > Lyver jeg, er jeg ansvarlig for det som skjer etterpå. [9]
@@ -201,17 +201,31 @@ døråpningen med ballen.
 **BILDE:** Maja sitter ved kjøkkenbordet. Kant og Aristoteles sitter på hver
 sin side av henne.
 
+> **MAJA**
+> Hvorfor står øksa alltid der?
+
+**BILDE:** Aristoteles legger hånden på økseskaftet.
+
+> **ARISTOTELES**
+> Den er til for å hogge. En god øks hogger godt. [12]
+
+> **MAJA**
+> Perfekt til hva. Som pizzaen.
+
+> **ARISTOTELES**
+> Og et menneske er til for å bruke fornuften godt. Hele livet. [12]
+
 *(Merknad: Her forklarer Maja med egne ord. Det er det som gjør at rommene
 tømmes.)*
 
 > **MAJA**
-> Kant: Spør om regelen din kan bli lov for alle uten å oppheve seg selv. [1]
+> Kant spør om regelen din kan bli lov for alle uten å oppheve seg selv. [1]
 
 > **MAJA**
 > Og bruk aldri noen bare som et middel. Det er plikt, uansett følger. [2] [3]
 
 > **MAJA**
-> Aristoteles: Spør hva slags menneske du bør være. [4]
+> Aristoteles spør hva slags menneske du bør være. [4]
 
 > **MAJA**
 > Dyd er midten mellom to ytterpunkter. Den finner du med klokskap og øvelse. [5] [7]
@@ -244,12 +258,11 @@ Nå er alt rundt hånden skarpt.
 > Kjøkkenet. Aristoteles. *Formen sitter i tingen, alt har et formål, og dyd
 > er middelveien.*
 
-**BILDE (skisse):** Stua. Morgenkåpen på sofaen.
+**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen og blåbærspannet på
+bordet.
 
 > **MAJA** *(V.O.)*
 > Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
-
-**BILDE (skisse):** Stua. Blåbærspannet på sofabordet.
 
 > **MAJA** *(V.O.)*
 > Locke. *Det jeg har plukket og laget selv, er mitt, og en husformann som
@@ -301,8 +314,8 @@ og sukker.
 
 ## Lengde og produksjon
 
-Ca. 480 ord med replikker og fortellerstemme (talt 2026-11-18, etter
-faktasjekken), fordelt på 50 replikker og 40 BILDE-beskrivelser. Det blir rundt 70 klipp, eller ca. 5,5
+Ca. 520 ord med replikker og fortellerstemme (talt 2026-12-29), fordelt på
+54 replikker og 40 BILDE-beskrivelser. Det blir rundt 70 klipp, eller ca. 5,5
 minutter. Repetisjonsscenen har nå ni linjer og ti skissebilder (åtte rom),
 og den tar ca. 70 sekunder.
 
@@ -321,6 +334,18 @@ står i et eget bilde.
 - Skiltet på Kants dør: et lite hvitt emaljeskilt. Teksten *Kan regelen din bli
   lov for alle?* legges inn i etterarbeidet.
 - Melsekkene i spiskammeret: brune papirsekker.
+
+## Endret 2026-12-29
+
+Gjennomgang før innspilling, etter erfaringene fra episode 2.
+
+| Scene | Endret | Hvorfor |
+|---|---|---|
+| 1 | Et spark i stedet for sjonglering | Ball og føtter i samspill er det KI-modellen er dårligst på |
+| 6 | Morderen spør etter Aristoteles | Uten et offer i huset var eksempelet uforståelig for den som ikke kjenner det |
+| 7 | Øksa og formålet, fire nye replikker | Repetisjonen sier «alt har et formål», og øksa blir igjen, men ingen hadde forklart noen av delene. Svarer på «Perfekt til hva?» fra episode 2 |
+| 7 | Maja forklarer i hele setninger | Som i episode 3 |
+| Repetisjonen | Hobbes og Locke deler ett bilde, og morgenkåpen er blitt strikkejakke | Hobbes har strikkejakke i episode 1. Ett bilde brukes likt i alle episodene |
 
 ## Kilder
 
@@ -393,3 +418,8 @@ står i et eget bilde.
 11. **Plikten og flertallet:** Vår formulering. Den bygger på at moralloven
     ikke kan utledes av eksempler eller av hva folk flest gjør (*Grunnlegging*
     4:408–409).
+12. **Øksa og menneskets oppgave:** Hadde øksa vært en levende kropp, ville det
+    å være øks vært sjelen dens (*Om sjelen* II.1, 412b11–15). Menneskets egen
+    oppgave (*ergon*) er sjelens virksomhet i samsvar med fornuften, og den gode
+    utfører den godt (*Den nikomakiske etikk* I.7, 1097b22–1098a18). Det gjelder
+    gjennom et helt liv (1098a18–20).

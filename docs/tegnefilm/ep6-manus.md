@@ -3,7 +3,7 @@
 *Manus. Mål: 4–6 minutter. Figurer og regler: `docs/tegnefilm/seriebibel.md`.
 Skrevet etter skrivereglene i `docs/tegnefilm/episoder.md`: ett BILDE er én
 handling på 5–6 sekunder, én replikk per bilde, høyst tre figurer i bildet og
-stillestående kamera.*
+stillestående kamera. Rom, klær og gjenstander: `docs/tegnefilm/rom-og-rekvisitter.md`.*
 
 **Hvordan manuset leses:**
 - **BILDE** er det seeren ser. Replikkene står under figurnavnet. *(V.O.)*
@@ -40,11 +40,11 @@ servitørsmil.
 
 ## 2. INT. LOFTSTRAPPA – KVELD *(ca. 15 s)*
 
-**BILDE:** Maja går opp den bratte loftstrappa med et brett med to
-kaffekopper. **KIERKEGAARD** sitter på den midterste avsatsen med et manus på
-fanget.
+**BILDE:** **KIERKEGAARD** sitter alene på den midterste avsatsen med et manus på
+fanget. *(Lyd: raske skritt og kopper som klirrer på et brett.)*
 
-**BILDE:** Kierkegaard løfter blikket fra manuset og ser etter henne.
+**BILDE:** Kierkegaard løfter blikket fra manuset og ser oppover trappa, etter
+henne.
 
 ## 3. EKST. ARKBALKONGEN – KVELD *(ca. 100 s)*
 
@@ -178,19 +178,19 @@ Forkleet henger over stolryggen hennes.
 tømmes.)*
 
 > **MAJA**
-> Sartre: Først finnes vi, så velger vi hva vi blir. [2]
+> Sartre sier at vi finnes først, og så velger vi hva vi blir. [2]
 
 > **MAJA**
 > Å gjemme seg bak en rolle er ond tro. [1]
 
 > **MAJA**
-> De Beauvoir: Situasjonen kan gjøre friheten trang, og ulikt for ulike folk. [4]
+> De Beauvoir sier at situasjonen kan gjøre friheten trang, og ulikt for ulike folk. [4]
 
 **BILDE:** Loftstrappa. Kierkegaard sitter på den midterste avsatsen og lytter
 mot den åpne balkongdøra.
 
 > **MAJA**
-> Kierkegaard: Tre stadier, og videre kommer du bare ved å velge selv. [8]
+> Kierkegaard sier at det er tre stadier, og at du må velge deg videre selv. [8]
 
 > **MAJA**
 > Og angsten er tegnet på at jeg er fri. [9]
@@ -220,12 +220,11 @@ muren.
 > Kjøkkenet. Aristoteles. *Formen sitter i tingen, alt har et formål, og dyd
 > er middelveien.*
 
-**BILDE (skisse):** Stua. Morgenkåpen på sofaen.
+**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen og blåbærspannet på
+bordet.
 
 > **MAJA** *(V.O.)*
 > Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
-
-**BILDE (skisse):** Stua. Blåbærspannet på sofabordet.
 
 > **MAJA** *(V.O.)*
 > Locke. *Det jeg har plukket og laget selv, er mitt, og en husformann som
@@ -289,8 +288,8 @@ stjernene: Kierkegaard, Sartre og de Beauvoir. [12]
 
 ## Lengde og produksjon
 
-Ca. 480 ord med replikker og fortellerstemme (talt 2026-11-18, etter
-faktasjekken), fordelt på 49 replikker og 37 BILDE-beskrivelser. Det blir rundt
+Ca. 490 ord med replikker og fortellerstemme (talt 2026-12-29), fordelt på
+49 replikker og 35 BILDE-beskrivelser. Det blir rundt
 70 klipp, eller ca. 5,5 minutter. Repetisjonsscenen har nå tolv linjer og
 elleve skissebilder (ti rom), og den tar ca. 90 sekunder. Fra episode 7 bør den
 få et raskere tempo, ellers blir den for lang før finalen.
@@ -312,6 +311,16 @@ Beauvoir. Kierkegaard får et eget bilde i scene 5.
   silentio*) legges inn i etterarbeidet.
 - Papirhatten: en spiss festhatt av glanset, stripete papp med strikk.
 - Fjæra: en enkelt hvit, myk fjær, omtrent på lengde med en hånd.
+
+## Endret 2026-12-29
+
+Gjennomgang før innspilling, etter erfaringene fra episode 2.
+
+| Scene | Endret | Hvorfor |
+|---|---|---|
+| 2 | Maja høres, men ses ikke i trappa | Brett, kopper og bratt trapp i ett klipp går nesten alltid galt |
+| 5 | Maja forklarer i hele setninger | Som i episode 3 |
+| Repetisjonen | Hobbes og Locke deler ett bilde, og morgenkåpen er blitt strikkejakke | Hobbes har strikkejakke i episode 1. Ett bilde brukes likt i alle episodene |
 
 ## Kilder
 

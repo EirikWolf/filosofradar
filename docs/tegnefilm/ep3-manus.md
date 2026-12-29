@@ -3,7 +3,7 @@
 *Manus. Mål: 4–6 minutter. Figurer og regler: `docs/tegnefilm/seriebibel.md`.
 Skrevet etter skrivereglene i `docs/tegnefilm/episoder.md`: ett BILDE er én
 handling på 5–6 sekunder, én replikk per bilde, høyst tre figurer i bildet og
-stillestående kamera.*
+stillestående kamera. Rom, klær og gjenstander: `docs/tegnefilm/rom-og-rekvisitter.md`.*
 
 **Hvordan manuset leses:**
 - **BILDE** er det seeren ser. Replikkene står under figurnavnet. *(V.O.)*
@@ -26,15 +26,15 @@ kjøkkenet. Det er to stjerner i taket (episode 2).
 **BILDE:** Benken er full av skitne tallerkener og tomme pizzafat fra
 festen. Øverst står en kjele med brent grøt.
 
-**BILDE:** Maja åpner skapet. Krushylla er tom.
+**BILDE:** Maja åpner det grønne skapet under benken. Det er tomt.
 
 **BILDE:** Maja skyller et krus hun har fisket opp av oppvasken.
 
-**BILDE:** **HOBBES** står i døråpningen i en brun morgenkåpe. Han holder et
+**BILDE:** **HOBBES** står i døråpningen i beige strikkejakke. Han holder et
 krus tett inntil brystet og ser seg over skulderen.
 
 > **HOBBES**
-> Ser du? Dette er naturtilstanden. [1]
+> Ser du? Slik blir det når ingen bestemmer. Naturtilstanden. [1]
 
 > **MAJA**
 > Det er oppvask.
@@ -66,6 +66,9 @@ VASKELISTA.
 > **HOBBES**
 > Fornuften vasker ikke opp.
 
+**BILDE (stillbilde):** Den lilla døra ved siden av sofaen står på gløtt. Det
+lyser bak den, og en skygge beveger seg. Ingen i stua ser dit.
+
 **BILDE:** Hobbes holder en tusj fram over sofabordet.
 
 > **HOBBES**
@@ -79,8 +82,7 @@ VASKELISTA.
 
 **BILDE:** Hobbes og Locke skriver navnene sine på vaskelista på stueveggen.
 
-**BILDE:** Maja strekker seg etter tusjen. Hobbes holder den høyt over hodet
-hennes.
+**BILDE:** Hobbes holder tusjen høyt over hodet, så ingen rekker den.
 
 > **HOBBES**
 > Du skriver ikke under. Husformannen står utenfor avtalen. [5]
@@ -90,12 +92,13 @@ hennes.
 
 ## 3. MONTASJE – STUA – UKA ETTER *(ca. 30 s)*
 
-**BILDE:** Maja henger en lapp på veggen: *Oppvask innen 10 min.*
+**BILDE (stillbilde):** En gul lapp på stueveggen: *Oppvask innen 10 min.*
 
-**BILDE:** En ny lapp: *Stille etter kl. 18.* Hobbes nikker fornøyd.
+**BILDE:** Hobbes nikker fornøyd. *(Så samme stillbilde med en lapp til: Stille
+etter kl. 18.)*
 
-**BILDE:** En ny lapp: *Husformannen bestemmer.* Locke leser den med armene i
-kors.
+**BILDE:** Locke leser på veggen med armene i kors. *(Så samme stillbilde med den
+tredje lappen: Husformannen bestemmer.)*
 
 **BILDE:** Maja sitter alene i sofaen med fjernkontrollen fra episode 1 i
 fanget og zapper.
@@ -161,9 +164,6 @@ sofaen.
 > **HOBBES**
 > Én rett gir jeg aldri fra meg: å forsvare livet mitt. [10]
 
-> **HOBBES**
-> Den retten kan ingen avtale ta fra meg. [10]
-
 > **MAJA**
 > Ingen er ute etter livet ditt, Thomas. Det gjelder oppvasken.
 
@@ -171,7 +171,7 @@ sofaen.
 > Da stemmer vi. Alle som vil avsette husformannen?
 
 **BILDE:** Locke rekker opp hånden. Hobbes har hendene dypt i lommene på
-morgenkåpen.
+strikkejakka.
 
 ## 6. INT. STUA – NATT *(ca. 75 s)*
 
@@ -230,13 +230,13 @@ stueveggen.
 gjør at rommene tømmes.)*
 
 > **MAJA**
-> Hobbes: Uten en felles makt blir det krig, så alle gir makten til én. [1] [4]
+> Hobbes gir all makten til én, for uten en sjef blir det krig. [1] [4]
 
 > **MAJA**
-> Locke: Vi har rettigheter før avtalen. Den som misbruker makten, kan avsettes. [3] [9]
+> Locke sier at vi har rettigheter først. Misbruker sjefen makten, kan hun avsettes. [3] [9]
 
 > **MAJA**
-> Wollstonecraft: Alle har fornuft, så avtalen må gjelde alle i huset. [11] [12]
+> Og Mary har rett: Alle har fornuft, så avtalen må gjelde alle i huset. [11] [12]
 
 > **MAJA**
 > Og husformannen tar oppvasken selv på mandag.
@@ -268,14 +268,13 @@ muren.
 uklart.
 
 > **MAJA** *(V.O.)*
-> Kjøkkenet. Ikke ennå.
+> Kjøkkenet. Aristoteles. *Formen sitter i deigen.* Den skal jeg tenke mer på.
 
-**BILDE (skisse):** Stua. Morgenkåpen på sofaen.
+**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen og blåbærspannet på
+bordet.
 
 > **MAJA** *(V.O.)*
 > Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
-
-**BILDE (skisse):** Stua. Blåbærspannet på sofabordet.
 
 > **MAJA** *(V.O.)*
 > Locke. *Det jeg har plukket og laget selv, er mitt, og en husformann som
@@ -309,8 +308,8 @@ På lokket står det LOCKE.
 
 ## Lengde og produksjon
 
-Ca. 520 ord med replikker og fortellerstemme (talt 2026-11-17, etter
-faktasjekken), fordelt på 51 replikker og 41 BILDE-beskrivelser. Mange
+Ca. 530 ord med replikker og fortellerstemme (talt 2026-12-29), fordelt på
+50 replikker og 41 BILDE-beskrivelser. Mange
 replikker er korte («For fjernkontrollen?», «Det er oppvask.») og trenger
 kortere klipp enn 5–6 sekunder. Til sammen blir
 det rundt 70 klipp, eller ca. 5,5 minutter. Det er nær taket på 6 minutter,
@@ -333,6 +332,20 @@ skrevet med Maja alene, og underskriftene etterpå er delt på to bilder.
 - Yoghurtboksen: en hvit plastboks med lokk. LOCKE legges inn i
   etterarbeidet.
 - *Émile*: en tykk, slitt bok med brun rygg og mange gule lapper.
+
+## Endret 2026-12-29
+
+Gjennomgang før innspilling, etter erfaringene fra episode 2.
+
+| Scene | Endret | Hvorfor |
+|---|---|---|
+| 1 | Hobbes sier hva naturtilstanden er | Ordet ble brukt uten forklaring |
+| 2 | Den lilla døra vises, med lys bak | Wollstonecraft kom ut av ingenting i scene 6. Nå kan seeren ha sett at noen ble glemt |
+| 3 | Lappene er ett stillbilde som fylles opp | Teksten blir lesbar, og tre opptak spares |
+| 5 | Én Hobbes-replikk er strøket | Den gjentok replikken før. Episoden var nær maks lengde |
+| 7 | Maja forklarer i hele setninger | «Hobbes: …» hørtes ut som stikkord lest høyt |
+| Repetisjonen | Hobbes og Locke deler ett bilde, og morgenkåpen er blitt strikkejakke | Hobbes har strikkejakke i episode 1. Ett bilde brukes likt i alle episodene |
+| Repetisjonen | «Kjøkkenet. Ikke ennå.» er byttet med linja fra episode 2 | Det hørtes ut som om hun ikke hadde vært der. Vitsen gjentas til hun forstår ham i episode 5 |
 
 ## Kilder
 

@@ -3,7 +3,7 @@
 *Manus. Mål: 4–6 minutter. Figurer og regler: `docs/tegnefilm/seriebibel.md`.
 Skrevet etter skrivereglene i `docs/tegnefilm/episoder.md`: ett BILDE er én
 handling på 5–6 sekunder, én replikk per bilde, høyst tre figurer i bildet og
-stillestående kamera.*
+stillestående kamera. Rom, klær og gjenstander: `docs/tegnefilm/rom-og-rekvisitter.md`.*
 
 **Hvordan manuset leses:**
 - **BILDE** er det seeren ser. Replikkene står under figurnavnet. *(V.O.)*
@@ -98,7 +98,7 @@ hånden flatt ned mot den.
 linja varer, og de to linjene i stua, på balkongen og på loftet deler bilde.
 Beboerne sier ingenting, men gjør hver sin bevegelse.)*
 
-**BILDE (skisse):** Stua. **HOBBES** i morgenkåpe på sofaen og **LOCKE** med
+**BILDE (skisse):** Stua. **HOBBES** i strikkejakke på sofaen og **LOCKE** med
 blåbærspannet. Hobbes ser engstelig på Locke.
 
 > **MAJA** *(V.O.)*
@@ -170,10 +170,10 @@ rommene lyser, og gull-linjer går mellom dem. Ingen figurer.
 > Jeg husker ikke det jeg har pugget. Jeg husker det jeg har vært med på.
 
 > **MAJA** *(V.O.)*
-> Det var aldri et kollektiv. Det var minnepalasset mitt. [5] [6]
+> Det var aldri et kollektiv. Det var et minnepalass: rom jeg henger idéer i. [5] [6]
 
 > **MAJA** *(V.O.)*
-> Minnepalasset er en teknikk. Anamnese var Platons lære om sjelen. [3] [6]
+> Å huske med steder er en teknikk. Platon snakket om sjelen, ikke om huskeknep. [3] [6]
 
 ## 7. INT. EKSAMENSSALEN – MORGEN *(ca. 35 s)*
 
@@ -224,8 +224,8 @@ Opplevelser.)* [8]
 
 ## Lengde og produksjon
 
-Ca. 350 ord med replikker og fortellerstemme (talt 2026-11-18, etter
-faktasjekken), fordelt på 30 replikker og 24 BILDE-beskrivelser. Det blir rundt
+Ca. 360 ord med replikker og fortellerstemme (talt 2026-12-29), fordelt på
+30 replikker og 23 BILDE-beskrivelser. Det blir rundt
 50 klipp, eller ca. 4,5 minutter. Finalen er kortere enn de andre episodene,
 fordi den fulle repetisjonsscenen (fjorten linjer, ca. 70 sekunder) bærer
 mye av den.
@@ -245,6 +245,15 @@ loftet er det to beboere og ingen Maja. Hun er fortellerstemmen.
   avrivningslapper i en frynse nederst.
 - Huset i snitt: en enkel blyanttegning av sveitservillaen sett fra siden,
   med alle etasjene synlige, fra kjelleren til loftet.
+
+## Endret 2026-12-29
+
+Gjennomgang før innspilling, etter erfaringene fra episode 2.
+
+| Scene | Endret | Hvorfor |
+|---|---|---|
+| 6 | Minnepalass forklares, og «anamnese» er byttet med vanlige ord | Ingen av ordene var brukt i serien før. Oppløsningen må forstås med en gang |
+| 5 | Beboerne hentes fra opptakene i episode 3–7 | De gjør en stum bevegelse i skissestil. Da er de samme personer som seeren kjenner, og ingen nye opptak trengs |
 
 ## Kilder
 

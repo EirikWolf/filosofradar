@@ -47,7 +47,11 @@ episode 2 skrives manusene etter disse reglene:
 Linjene er Majas oppsummeringer og skrives i kursiv. Noen av dem gjengir
 filosofens egne formuleringer. Da står kilden i høyre kolonne, slik at ingen
 tror at et ekte sitat er Majas påfunn, eller omvendt. Linjene er like hver
-gang, så seeren lærer dem utenat.
+gang, så seeren lærer dem utenat. Derfor spilles hver linje inn én gang, og hvert
+skissebilde lages én gang og brukes i alle episodene etter.
+
+Unntaket er Aristoteles. Maja forstår ham først i episode 5. I episode 2–4 sier hun
+*Formen sitter i deigen.* «Den skal jeg tenke mer på.»
 
 | Rom | Beboer | Linje | Egen formulering hos filosofen? |
 |---|---|---|---|
@@ -143,8 +147,8 @@ gang, så seeren lærer dem utenat.
     og så var yoghurten borte. Hume er overbevist om at det var Kant, fordi
     vanen sier det. Men selve årsaken så ingen, og han innrømmer gladelig at
     han ikke kan bevise det med fornuften.
-- **Løsning:** Maja innser at hun spiste yoghurten selv mens hun pugget, og at
-  hun ikke husker det. Det er en vits, og samtidig et frø til slutten: hun
+- **Løsning:** Skja har klirret i veska hennes siden første scene. Maja innser at
+  hun spiste yoghurten selv mens hun pugget, og at hun ikke husker det. Det er en vits, og samtidig et frø til slutten: hun
   husker ikke det hun gjør uten å tenke.
 - **Pensum:** rasjonalisme mot empirisme, metodisk tvil, *cogito*,
   voksstykket, kopiprinsippet (inntrykk og idéer), kritikk av årsaksbegrepet,
@@ -167,10 +171,11 @@ gang, så seeren lærer dem utenat.
   passer en, kan ikke bli lov for alle uten å oppheve seg selv. Aristoteles
   spør ikke hva plikten er, men hva slags person han bør være. Mot ligger midt
   mellom å gjemme seg (feighet) og å storme ut og utfordre naboen til slåsskamp
-  (dumdristighet). Til slutt går han selv ut og tilbyr å betale. Maja nevner i
-  én replikk at Kant i 1797 forsvarte et enda verre tilfelle, en morder ved
-  døren (et eksempel fra Benjamin Constant), så seeren kjenner det igjen fra
-  pensum.
+  (dumdristighet). Til slutt går han selv ut og tilbyr å betale. Etterpå spør Maja
+  Kant hva han ville gjort med en morder ved døren (et eksempel fra Benjamin
+  Constant). Ved vedovnen forklarer Aristoteles at øksa er til for å hogge, og
+  mennesket til for å bruke fornuften godt. Det svarer på «Perfekt til hva?» fra
+  episode 2.
 - **Pensum:** det kategoriske imperativ (universaliserbarhet og
   humanitetsformuleringen), den gode vilje, morderen ved døren, den gylne
   middelvei og *phronesis*. Spørsmålet *hva er min plikt?* mot *hva slags
