@@ -1,7 +1,7 @@
 # Lydkilder til «Kollektivet»
 
-*Skrevet 2026-12-29. Status: forslag. Ingenting på lista er lastet ned, og ingen har
-lyttet på filene ennå. Eirik godkjenner lista før nedlasting.*
+*Skrevet 2026-12-29. Status: Eirik har godkjent lista og lastet ned alle filene, også de
+tre fra Freesound. Lydfilene ligger ikke i dette repoet.*
 
 **Hovedkilden er [BigSoundBank](https://bigsoundbank.com).** Lydene der er merket CC0
 (fri bruk, uten krav om kreditering), og de kan lastes ned uten konto. Nettstedet
@@ -21,8 +21,8 @@ under er også CC0, men Freesound krever innlogging.
 | `vedovn` | knitring, lydteppe | [s1120](https://bigsoundbank.com/log-wood-boiler-s1120.html) | 1 min 5 s | 6,0 MB | ild i en vedkjel, altså inne i metall. Må skjøtes til en loop. Reserve: [s2857](https://bigsoundbank.com/fireplace-5-s2857.html), åpen peis |
 | `papirpose` | full papirpose settes på bordet | [s1251](https://bigsoundbank.com/news-paper-manipulations-s1251.html) | 53 s | 7,4 MB | avispapir, ikke en pose. Dunket mot bordet tas fra `papp` |
 | `kjevle` | kjevle settes mot et trebord | [s1588](https://bigsoundbank.com/gavel-1-blow-s1588.html) | 1 s | 0,05 MB | dommerklubbe, tre mot tre. Bedre treff enn kjevla på marmor fra Freesound |
-| `papp` | pappeske legges på et trebord | [s1410](https://bigsoundbank.com/closed-book-1-s1410.html) | 2 s | 0,2 MB | en bok som lukkes. **Svakt treff.** Freesound har akkurat denne lyden: [491094](https://freesound.org/people/FlirtFM/sounds/491094/) |
-| `ovnsdor` | ovnsdør i støpejern lukkes | [s0053](https://bigsoundbank.com/metal-box-lid-s0053.html) | 6 s | 0,4 MB | lokk på en metallboks, må gjøres dypere. **Svakt treff.** Reserve: [319324](https://freesound.org/people/forseti1121/sounds/319324/) på Freesound |
+| `papp` | pappeske legges på et trebord | [491094](https://freesound.org/people/FlirtFM/sounds/491094/) (Freesound) | 24 s | 4,1 MB | akkurat denne lyden. Reserve: [s1410](https://bigsoundbank.com/closed-book-1-s1410.html), en bok som lukkes |
+| `ovnsdor` | ovnsdør i støpejern lukkes | [319324](https://freesound.org/people/forseti1121/sounds/319324/) (Freesound) | 9 s | 0,8 MB | tung jerndør med fuglesang bak. **Svakt treff.** Reserve: [s0053](https://bigsoundbank.com/metal-box-lid-s0053.html), lokk på en metallboks, svakt opptak |
 | `fest-dempet` | fest gjennom veggen | [s0685](https://bigsoundbank.com/walla-group-strong-discussions-s0685.html) | 1 min 55 s | 21,5 MB | ca. 25 personer som snakker høyt, som om det var musikk der. Fransk. Dempes med et lavpassfilter, og musikken legger vi på selv |
 
 ## Episode 4–6
@@ -38,5 +38,5 @@ under er også CC0, men Freesound krever innlogging.
 
 Episode 3, 7 og 8 har ingen egne lydeffekter i manus.
 
-Ovnsdøra og pappesken kan vi eventuelt ta opp selv med en telefon. Det tar noen
-minutter og gir et bedre treff enn filene over.
+Ovnsdøra kan vi eventuelt ta opp selv med en telefon. Det tar noen minutter og gir et
+bedre treff enn filene over.
