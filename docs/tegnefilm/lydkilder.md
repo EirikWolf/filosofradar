@@ -1,7 +1,8 @@
 # Lydkilder til «Kollektivet»
 
-*Skrevet 2026-12-29. Status: Eirik har godkjent lista og lastet ned alle filene, også de
-fra Freesound. Lydfilene ligger ikke i dette repoet.*
+*Skrevet 2026-12-29. Status: Eirik har godkjent lydene til episode 2 og 4–6 og lastet ned
+filene, også de fra Freesound. Tre lyder til episode 1 venter på godkjenning. Lydfilene
+ligger ikke i dette repoet.*
 
 **Hovedkilden er [BigSoundBank](https://bigsoundbank.com).** Lydene der er merket CC0
 (fri bruk, uten krav om kreditering), og de kan lastes ned uten konto. Nettstedet
@@ -12,6 +13,17 @@ kan spores.
 
 [Freesound](https://freesound.org) er reserve der BigSoundBank ikke har lyden. Filene
 under er også CC0, men Freesound krever innlogging.
+
+## Episode 1
+
+Ringeklokka (s0088), biljardkulene (539854) og vedovnen brukes også her. De er lastet ned
+og står under episode 2 og 4–6. Disse tre er forslag:
+
+| Lyd | Hvor | Forslag | Lengde | WAV | Merknad |
+|---|---|---|---|---|---|
+| kritt på mur | Platon tegner sirkelen | [s0541](https://bigsoundbank.com/chalk-on-blackboard-s0541.html) | 24 s | 2,2 MB | kritt på tavle, flere strøk. Vi klipper ut ett langt |
+| luka åpnes | Platon skyver opp kjellerluka | [s0539](https://bigsoundbank.com/creaking-barn-door-s0539.html) | 28 s | 2,6 MB | en låvedør av tre som knirker |
+| ytterdøra glir opp | Maja har ringt på | [s0306](https://bigsoundbank.com/long-creaking-door-s0306.html) | 7 s | 1,1 MB | ett langt knirk |
 
 ## Episode 2
 

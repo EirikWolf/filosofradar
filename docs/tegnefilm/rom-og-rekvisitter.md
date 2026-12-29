@@ -1,8 +1,8 @@
 # Rom og rekvisitter: «Kollektivet»
 
 *Fasit for hvor ting står, hvordan de ser ut og hvem som har dem på, i alle åtte
-episoder. Episode 1 er ferdig og låst, og romkartet følger den. Status: til ekstern
-revisjon. Lest sammen med `seriebibel.md` og `episoder.md`.*
+episoder. Episode 1 rettes etter dette kartet, og resten av den beholdes. Status: revidert
+2026-12-29. Lest sammen med `seriebibel.md` og `episoder.md`.*
 
 **Slik brukes den:** KI-modellen husker ingenting fra ett klipp til det neste.
 Romteksten og rekvisitt-teksten herfra settes derfor inn ordrett likt i hver
@@ -71,9 +71,12 @@ tegningen. Det er to unntak:
   Er arbeidsbordet med, har det alltid samme beskrivelse: en mellombrun treplate
   med tynne, mørke konturer og to tynne årer i treet.
 
-**Episode 1 er godkjent og endres ikke.** Der er kjøkkenet i scene 4 og scene 8 to
-forskjellige tegninger. Fra episode 2 gjelder scene 4-kjøkkenet, der seeren møter
-Aristoteles.
+**Ett kjøkken.** I den første utgaven av episode 1 var kjøkkenet i scene 4 og scene 8 to
+forskjellige tegninger. Scene 8 lages på nytt i kjøkkenet fra scene 4, der seeren møter
+Aristoteles, og det gjelder i alle episodene.
+
+**Luka i kjelleren er lukket** til Platon åpner den i episode 1, scene 5. Før det er den
+utenfor bildet, eller den ses lukket.
 
 ## Hvor de står når de snakker sammen
 
@@ -82,6 +85,8 @@ kameraet.
 
 | Scene | Venstre, ser mot høyre | Høyre, ser mot venstre |
 |---|---|---|
+| Kjelleren, ep. 1 | Platon, ved lampa | Maja, mot murveggen |
+| Kjøkkenet, ep. 1, scene 8 | Aristoteles, stående | Platon, sittende bak arbeidsbordet |
 | Kjøkkenet, ep. 2 | Maja | Platon. Aristoteles står bak arbeidsbordet, midt i |
 | Hovedtrappa, ep. 2 | Maja | Platon |
 | Stua, ep. 3 | Hobbes | Locke. Maja sitter midt i sofaen |
@@ -133,6 +138,8 @@ Veska er viktig: i episode 4 er det i den yoghurtboksen ligger.
 | Gjenstand | Utseende, alltid likt | Hvor og når |
 |---|---|---|
 | Platons notatbok | tykk, slitt, mørkebrunt skinn, gulnede sider | under armen hans i ep. 1–2, på kjellertrappa fra slutten av ep. 2 |
+| Pappfigurene | en hest og en bok, klipt av brun papp | Platon, ep. 1, scene 5 |
+| Krittsirkelen | én hvit, litt skjev sirkel på murveggen, alltid samme tegning | kjelleren, ep. 1 |
 | Ex.phil-boka | tykk, mørkerød perm, alle sidene gule av tusj | Majas, alle episoder. I ep. 2 ligger den på arbeidsbordet fra scene 3 |
 | Majas veske | lys lerretsveske, gul tusj festet på reima | på skulderen ute og på vei ut. Hjemme står den på gulvet ved døra |
 | Leirbegeret | lite, brunt, uten hank | skohylla, alltid |
@@ -173,7 +180,7 @@ Veska er viktig: i episode 4 er det i den yoghurtboksen ligger.
 | Popper | svart fjær | ep. 7 |
 
 Vedøksa, voksbiten og lommeuret synes i bildene i episode 1, men står ikke i manuset
-til den. Voksbiten ser litt smeltet ut allerede der. Episode 1 er låst, så i episode 4
+til den. Voksbiten ser litt smeltet ut allerede der, og det bildet beholdes. I episode 4
 har Descartes en ny, hel bit.
 
 ## Stjernekartet

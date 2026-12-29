@@ -38,7 +38,7 @@ Krav: nysgjerrighet.*
 ## 2. EKST. SVEITSERVILLA – KVELD *(ca. 10 s)*
 
 **BILDE:** Et for stort, gammelt trehus i en stille gate. Vind i bjørka.
-Ett kjellervindu flakker oransje. Maja står med to IKEA-poser og ringer på.
+Ett kjellervindu flakker oransje. Maja står med to hvite plastposer og ringer på.
 Døra glir opp av seg selv.
 
 ## 3. INT. GANGEN – KVELD *(ca. 70 s)*
@@ -161,14 +161,16 @@ Han løfter en hånd uten å si noe. **NAVN:** *KIERKEGAARD · loftstrappa*
 **MAJAS ROM:** Skråtak, en seng og ingenting annet. Hun legger seg på madrassen
 og ser opp i det mørke, tomme skråtaket.
 
-**BILDE:** Nede i gangen flakker oransje lys opp fra kjellertrappa.
+**BILDE:** Nede i gangen har Sokrates sovnet på skohylla. Oransje lys flakker opp
+fra kjellertrappa og over gulvet.
 
 ## 5. INT. KJELLEREN – TIDLIG MORGEN *(ca. 100 s)*
 
 **BILDE:** Maja går ned den smale kjellertrappa fra gangen. Det er mørkt der
-nede. En lampe står bak en benk. Foran lampa holder **PLATON** figurer av
-papp: en hest, en sirkel, en bok. Skyggene deres danser på murveggen. Ved
-siden av ham ligger en tykk notatbok. **NAVN:** *PLATON · kjelleren*
+nede. En lampe står ved en benk, og **PLATON** sitter til venstre for den. Han holder
+figurer av papp i lyset, først en hest og så en bok. Skyggene deres danser på murveggen.
+Ved siden av ham ligger en tykk notatbok. Luka øverst i den bratte trappa er lukket,
+og vi ser den ikke før Platon åpner den. **NAVN:** *PLATON · kjelleren*
 
 > **MAJA**
 > Hallo? Jeg så lys.
@@ -195,8 +197,14 @@ bok glir fram.
 > **PLATON** *(peker på veggen)*
 > Skygger av skygger.
 
-**BILDE:** Tegnestilen skifter kort til en enkel skisse, som et oppslag i en
-notatbok: fanger i en hule, ilden bak dem og skygger på veggen.
+**BILDE:** Tegnestilen skifter til en enkel skisse, som et oppslag i en notatbok.
+Platon forteller over fire tegninger. Hulen er sett fra siden: veggen er til venstre, og
+utgangen er til høyre.
+1. Fangene sitter lenket med ansiktet mot veggen. Bak dem går en lav mur, og bak muren
+   brenner ilden. Folk bærer figurer langs muren, og skyggene faller på veggen.
+2. Skyggene av en hest og en bok, sett over skuldrene på fangene.
+3. Én fange er løs. Han går opp i dagslyset og holder armen foran øynene.
+4. Han er tilbake og peker mot utgangen. De andre ler.
 
 > **PLATON**
 > Tenk deg folk som har sittet lenket i en hule hele livet, med ryggen mot
@@ -215,7 +223,8 @@ notatbok: fanger i en hule, ilden bak dem og skygger på veggen.
 > **PLATON**
 > Alle begynner der.
 
-**BILDE:** Platon tegner en sirkel på murveggen med kritt. Den er skjev.
+**BILDE:** Platon tegner en sirkel på murveggen med kritt. Den er litt skjev, og den
+ser lik ut i resten av samtalen.
 
 > **PLATON**
 > Er dette en sirkel?
@@ -326,7 +335,7 @@ gyllen stjerne der. Hun gnir seg i øynene, og den er der fortsatt.
 
 **BILDE:** Gangen. Skohylla er tom. Bare leirbegeret står igjen.
 
-**BILDE:** Kjøkkenet. Platon sitter ved bordet og skriver i notatboka. Han ser
+**BILDE:** Kjøkkenet fra scene 4, i morgenlys. Platon sitter bak arbeidsbordet og skriver i notatboka. Han ser
 ikke opp, og ingen sier noe om skohylla. Aristoteles kommer inn og leser over
 skulderen hans.
 
@@ -340,7 +349,7 @@ skulderen hans.
 > Idéene dine henger fortsatt i løse lufta, Platon. Formen sitter i tingene.
 
 **BILDE:** Platon peker oppover. Aristoteles legger hånden flatt ned på
-kjøkkenbenken. De ser på hverandre. Frys. [10]
+arbeidsbordet. De ser på hverandre. Frys. [10]
 
 **SVART. TEKST:** *Neste episode: Den perfekte pizzaen.*
 

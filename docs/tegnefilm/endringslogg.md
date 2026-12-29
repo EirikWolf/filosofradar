@@ -142,6 +142,18 @@ Revisoren leverte 27 funn. Tabellen viser det som er endret. Resten står under
 | Episode 8, scene 7 | *Anamnese* og *hylomorfisme* sies i eksamenssvaret | Det ene står i oppgaven, det andre er et eksamensord i appen |
 | Skriveregel 6 | Bildemodellen kan skrive noen få ord i stillbilder, og de kontrolleres bokstav for bokstav | Regelen stemte ikke med promptene. Den gjaldt videomodellen |
 
+## Oppretting av episode 1
+
+Bildene rettes i 25 av 112 klipp. Ingen replikker er endret.
+
+| Sted | Hva | Hvorfor |
+|---|---|---|
+| Scene 2 | Hvite plastposer, ikke IKEA-poser | Slik er de tegnet, og vi slipper et varemerke |
+| Scene 5 | Luka er lukket og utenfor bildet til Platon åpner den | Den sto åpen, så morgensola kom før Platon åpnet |
+| Scene 5 | Fire skisser under hulelignelsen. Fangene ser mot veggen, og ilden er bak dem | Skissen viste fangene vendt mot ilden, og det er feil etter *Staten* |
+| Scene 5 | Sirkelen er den samme i hele samtalen | Den skiftet form og plass |
+| Scene 8 | Kjøkkenet er det samme som i scene 4, og Aristoteles legger hånden på arbeidsbordet | Det var to forskjellige rom |
+
 ## Vurdert og ikke endret
 
 | Forslag | Hvorfor ikke |
