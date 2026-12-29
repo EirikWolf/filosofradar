@@ -1,7 +1,7 @@
 # Lydkilder til «Kollektivet»
 
 *Skrevet 2026-12-29. Status: Eirik har godkjent lista og lastet ned alle filene, også de
-tre fra Freesound. Lydfilene ligger ikke i dette repoet.*
+fra Freesound. Lydfilene ligger ikke i dette repoet.*
 
 **Hovedkilden er [BigSoundBank](https://bigsoundbank.com).** Lydene der er merket CC0
 (fri bruk, uten krav om kreditering), og de kan lastes ned uten konto. Nettstedet
@@ -22,7 +22,7 @@ under er også CC0, men Freesound krever innlogging.
 | `papirpose` | full papirpose settes på bordet | [s1251](https://bigsoundbank.com/news-paper-manipulations-s1251.html) | 53 s | 7,4 MB | avispapir, ikke en pose. Dunket mot bordet tas fra `papp` |
 | `kjevle` | kjevle settes mot et trebord | [s1588](https://bigsoundbank.com/gavel-1-blow-s1588.html) | 1 s | 0,05 MB | dommerklubbe, tre mot tre. Bedre treff enn kjevla på marmor fra Freesound |
 | `papp` | pappeske legges på et trebord | [491094](https://freesound.org/people/FlirtFM/sounds/491094/) (Freesound) | 24 s | 4,1 MB | akkurat denne lyden. Reserve: [s1410](https://bigsoundbank.com/closed-book-1-s1410.html), en bok som lukkes |
-| `ovnsdor` | ovnsdør i støpejern lukkes | [319324](https://freesound.org/people/forseti1121/sounds/319324/) (Freesound) | 9 s | 0,8 MB | tung jerndør med fuglesang bak. **Svakt treff.** Reserve: [s0053](https://bigsoundbank.com/metal-box-lid-s0053.html), lokk på en metallboks, svakt opptak |
+| `ovnsdor` | ovnsdør i støpejern lukkes | [801840](https://freesound.org/people/Sadiquecat/sounds/801840/) (Freesound) | 22 s | 33,6 MB | ekte vedovn. Vi bruker lukkingen etter 8,5 sekunder. [319324](https://freesound.org/people/forseti1121/sounds/319324/), en tung jerndør, ble prøvd og var for massiv. Reserve: [635748](https://freesound.org/people/kyles/sounds/635748/), dør på en antikk ovn |
 | `fest-dempet` | fest gjennom veggen | [s0685](https://bigsoundbank.com/walla-group-strong-discussions-s0685.html) | 1 min 55 s | 21,5 MB | ca. 25 personer som snakker høyt, som om det var musikk der. Fransk. Dempes med et lavpassfilter, og musikken legger vi på selv |
 
 ## Episode 4–6
@@ -37,6 +37,3 @@ under er også CC0, men Freesound krever innlogging.
 | 6 | raske skritt i trapp | [s3212](https://bigsoundbank.com/step-wooden-staircase-1-s3212.html) | 12 s | 1,6 MB | opp en innvendig tretrapp i lette sko. Må kanskje settes opp i tempo |
 
 Episode 3, 7 og 8 har ingen egne lydeffekter i manus.
-
-Ovnsdøra kan vi eventuelt ta opp selv med en telefon. Det tar noen minutter og gir et
-bedre treff enn filene over.
