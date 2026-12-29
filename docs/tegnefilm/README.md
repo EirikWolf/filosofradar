@@ -5,8 +5,8 @@ Maja flytter inn i et kollektiv der romkameratene er filosofer, og oppdager på
 eksamensdagen at huset har vært hennes eget minnepalass.
 
 **Status 2026-12-29:** Episode 1 er ferdig og låst. Episode 2 er spilt inn én gang
-og skal lages om. Episode 3–8 er bare skrevet. Ingenting nytt spilles inn før den
-eksterne revisjonen er ferdig og funnene er besvart.
+og skal lages om. Episode 3–8 er bare skrevet. Den eksterne
+revisjonen er ferdig, og alle funnene er besvart.
 
 ## Leserekkefølge
 
@@ -18,6 +18,7 @@ eksterne revisjonen er ferdig og funnene er besvart.
 | 4 | `pilot-ep1-manus.md` | episode 1 | bare som bakgrunn, den er låst |
 | 5 | `ep2-manus.md` til `ep8-manus.md` | manusene, med kilder til slutt | ja |
 | 6 | `endringslogg.md` | hva som er endret 2026-12-29, og hvorfor | ved behov |
+| 7 | `lydkilder.md` | hvor lydeffektene hentes, med lisens | nei |
 | – | `design.md`, `plan.md` | historiske notater fra november | nei |
 
 Er to dokumenter uenige, gjelder de i denne rekkefølgen: romkartet for hvor ting
