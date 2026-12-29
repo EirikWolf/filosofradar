@@ -18,7 +18,7 @@ under er også CC0, men Freesound krever innlogging.
 | Navn i `lydeffekter.json` | Lyd | Forslag | Lengde | WAV | Merknad |
 |---|---|---|---|---|---|
 | `glass-mot-tre` | glasskrukke settes på et trebord | [s0215](https://bigsoundbank.com/glass-lying-on-a-table-s0215.html) | 35 s | 2,9 MB | glass på trebord, tolv ganger. Vi klipper ut den tyngste |
-| `vedovn` | knitring, lydteppe | [s1120](https://bigsoundbank.com/log-wood-boiler-s1120.html) | 1 min 5 s | 6,0 MB | ild i en vedkjel, altså inne i metall. Må skjøtes til en loop. Reserve: [s2857](https://bigsoundbank.com/fireplace-5-s2857.html), åpen peis |
+| `vedovn` | knitring, lydteppe | [s1120](https://bigsoundbank.com/log-wood-boiler-s1120.html) | 1 min 5 s | 6,0 MB | ild i en vedkjel, altså inne i metall. Den gir duren. Knitringen kommer fra [s2857](https://bigsoundbank.com/fireplace-5-s2857.html), en åpen peis (46 s, 12,7 MB). De to blandes og skjøtes til en loop |
 | `papirpose` | full papirpose settes på bordet | [s1251](https://bigsoundbank.com/news-paper-manipulations-s1251.html) | 53 s | 7,4 MB | avispapir, ikke en pose. Dunket mot bordet tas fra `papp` |
 | `kjevle` | kjevle settes mot et trebord | [s1588](https://bigsoundbank.com/gavel-1-blow-s1588.html) | 1 s | 0,05 MB | dommerklubbe, tre mot tre. Bedre treff enn kjevla på marmor fra Freesound |
 | `papp` | pappeske legges på et trebord | [491094](https://freesound.org/people/FlirtFM/sounds/491094/) (Freesound) | 24 s | 4,1 MB | akkurat denne lyden. Reserve: [s1410](https://bigsoundbank.com/closed-book-1-s1410.html), en bok som lukkes |
