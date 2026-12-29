@@ -49,7 +49,7 @@ Venstre og høyre er sett fra kameraets faste plass.
 | **Fyrrommet** | nattbord med voksbiten | stor, rund varmtvannsbereder | seng | vinduer |
 | **Spillrommet** | vindusdører | biljardbord under lang lampe, køer på veggen | vindusdører | flere enn to kuler på bordet i episode 4 |
 | **Hovedtrappa** | rekkverk | brede trinn opp til Kants hvite dør med skiltet | rund klokke, rekkverk videre opp | |
-| **Kants rom** | smal seng, stramt redd opp | hvit pult under et vindu, med lommeuret rett inn mot kanten | én hylle med bøker på rad | rot |
+| **Kants rom** | smal seng, stramt redd opp | lys trepult under et vindu, med lommeuret rett inn mot kanten | én hylle med bøker på rad | rot |
 | **Majas rom** | seng med hodeenden mot venstre | skråtak med takvindu | tomt gulv | møbler utenom senga |
 | **Loftstrappa** | trevegg | tre tydelige avsatser over hverandre | rekkverk | |
 | **Arkbalkongen** | rekkverk mot byen | lite, rundt kafébord med tre stoler | balkongdør | |
