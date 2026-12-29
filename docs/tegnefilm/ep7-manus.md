@@ -21,8 +21,8 @@ stillestående kamera. Rom, klær og gjenstander:
   i samme rom og lys som bildet før. Det er ett klipp per replikk.
 - *(Merknad: …)* er til produksjonen og skal ikke inn i bildet.
 - **INT.** er en scene inne, **EKST.** en scene ute.
-- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet nede i hjørnet første
-  gang en beboer er i bildet.
+- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet og rommet nede i
+  hjørnet første gang en beboer som episoden handler om, er i bildet.
 
 **Der vi slapp:** Kierkegaard, Sartre og de Beauvoir er borte. Det er tolv
 stjerner i taket. En hvit fjær dalte ned fra loftet (episode 6).
@@ -44,6 +44,9 @@ ikke en eneste strek.
 
 > **MAJA**
 > Vi sa fra, alle jentene. Nå har han sluttet å si *vennen*.
+
+**BILDE:** Maja legger telefonen i lomma og stiller seg ved siden av Popper ved
+vinduet.
 
 > **MAJA**
 > Hva leter du etter?
@@ -156,7 +159,7 @@ står en modell av solsystemet med sola i midten.
 
 ## 4. INT. LOFTET – KVELD *(ca. 25 s)*
 
-**BILDE:** Maja sitter på en flyttekasse. Popper og Kuhn sitter på hver sin
+**BILDE:** Maja sitter på flyttekassen. Popper og Kuhn sitter på hver sin
 side av teleskopet.
 
 *(Merknad: Her forklarer Maja med egne ord. Det er det som gjør at rommet
@@ -204,8 +207,8 @@ ovnen.
 > Kjøkkenet. Aristoteles. *Formen sitter i tingen, alt har et formål, og dyd
 > er middelveien.*
 
-**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen og blåbærspannet på
-bordet.
+**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen, blåbærspannet på
+bordet og vaskelista på veggen over.
 
 > **MAJA** *(V.O.)*
 > Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
@@ -217,8 +220,8 @@ bordet.
 **BILDE (skisse):** Hybelen. En bokstabel og en blyant.
 
 > **MAJA** *(V.O.)*
-> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så kontrakten må gjelde
-> hele huset.*
+> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så både utdanning og
+> kontrakt må gjelde hele huset.*
 
 **BILDE (skisse):** Fyrrommet. Voksbiten på nattbordet.
 
@@ -242,8 +245,8 @@ hengende på dørhåndtaket.
 **BILDE (skisse):** Loftstrappa. Tre avsatser med et manus på hver.
 
 > **MAJA** *(V.O.)*
-> Loftstrappa. Kierkegaard. *Tre trinn: nytelse, plikt og tro. Angst er
-> frihetens svimmelhet.*
+> Loftstrappa. Kierkegaard. *Tre trinn: nytelse, forpliktelse og tro. Angst
+> er frihetens svimmelhet.*
 
 **BILDE (skisse):** Arkbalkongen. Det lille kafébordet med to kopper.
 
@@ -270,8 +273,8 @@ stjerner.
 **BILDE:** To nye gull-linjer tegner seg, fra Sokrates og Kant til den nye
 stjernen, Popper. [13]
 
-**BILDE:** Kuhn bærer flyttekassene ned loftstrappa. Solsystemmodellen stikker opp
-av den øverste.
+**BILDE:** Kuhn bærer flyttekassen ned loftstrappa. Solsystemmodellen stikker opp
+av den.
 
 **BILDE:** Loftet står tomt. En svart fjær ligger på gulvet, og teleskopet står
 igjen under takvinduet.
@@ -311,7 +314,7 @@ etasjer og kjeller. Hver stjerne står der beboeren bodde.
 Ca. **5 min 10 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
 ut fra antall ord og bilder med taletempoet fra episode 1 og 2 (se `README.md`).
 Det blir først nøyaktig når stemmene er tatt opp. Manuset har
-51 replikker (532 ord) og 33 BILDE-beskrivelser.
+51 replikker (533 ord) og 34 BILDE-beskrivelser.
 
 Repetisjonen har 14 linjer over 11 skissebilder. Der kan en linje være lengre enn 15
 ord, fordi den er fortellerstemme og kan fordeles over to klipp. Alle andre
@@ -328,7 +331,8 @@ Ingen bilder har mer enn tre figurer. På loftet er det Maja, Popper og Kuhn.
 **Rekvisitter som må beskrives konkret i produksjonen:**
 - Svanene: store, hvite svaner med oransje nebb, på rad på en takrenne av
   sink. Den svarte svanen har rødt nebb.
-- Flyttekassene: store, brune pappesker med tape over lokket.
+- Flyttekassen: én stor, brun pappeske. Kuhn har den med opp i scene 3 og ned igjen i
+  scene 6.
 - Teleskopet: et langt messingteleskop på et stativ av mørkt tre.
 - Solsystemmodellen: en messingmodell med kuler på tynne armer, sola som en
   gul kule i midten.
@@ -363,7 +367,8 @@ Ingen bilder har mer enn tre figurer. På loftet er det Maja, Popper og Kuhn.
    på NATO-konferansen i Roma i 1969. Maja sier det med egne ord.
 6. **Sitatet:** «our knowledge can be only finite, while our ignorance must
    necessarily be infinite» (*Conjectures and Refutations*, innledningen,
-   «On the Sources of Knowledge and of Ignorance», avsnitt XVI, tese 10).
+   «On the Sources of Knowledge and of Ignorance», avsnitt XVI, tese 10. I
+   foredraget fra 1960 er det tese 9 i samme avsnitt).
    Oversettelsen er appens, se `popper.json`, feltet `quote`. I avsnitt X av
    samme tekst knytter Popper visdom til Sokrates i *Apologien*: å være klar
    over hvor lite man vet.

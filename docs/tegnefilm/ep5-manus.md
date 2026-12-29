@@ -21,8 +21,8 @@ stillestående kamera. Rom, klær og gjenstander:
   i samme rom og lys som bildet før. Det er ett klipp per replikk.
 - *(Merknad: …)* er til produksjonen og skal ikke inn i bildet.
 - **INT.** er en scene inne, **EKST.** en scene ute.
-- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet nede i hjørnet første
-  gang en beboer er i bildet.
+- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet og rommet nede i
+  hjørnet første gang en beboer som episoden handler om, er i bildet.
 
 **Der vi slapp:** Descartes og Hume er borte. Det er sju stjerner i taket.
 Døra til Kant gikk opp på slaget (episode 4).
@@ -35,6 +35,7 @@ Døra til Kant gikk opp på slaget (episode 4).
 
 **BILDE:** En liten, gjengrodd hage bak huset. **ARISTOTELES** står
 uten forkle med foten på en fotball og ser målbevisst mot hekken.
+*(Navneskilt: Aristoteles · kjøkkenet.)*
 
 **BILDE:** Han sparker. Ballen flyr ut av bildet, oppe til høyre.
 
@@ -63,7 +64,7 @@ servitørforkle henger over stolryggen. Vedøksa står lent mot vedovnen.
 ## 3. INT. GANGEN – ETTERMIDDAG *(ca. 70 s)*
 
 **BILDE:** Det ringer på. **KANT** kommer ned hovedtrappa med rak rygg og et
-lommeur i hånden.
+lommeur i hånden. *(Navneskilt: Kant · andre etasje.)*
 
 **BILDE:** Maja stiller seg mellom Kant og ytterdøra.
 
@@ -86,7 +87,7 @@ strøket over.
 > Da virker ikke løgnen engang. Regelen opphever seg selv. [1]
 
 > **KANT**
-> Følg bare regler som kan bli lov for alle: *det kategoriske imperativ*. [1]
+> Følg bare regler som kan bli lov for alle. Det er *det kategoriske imperativ*. [1]
 
 > **MAJA**
 > Det er bare én liten løgn.
@@ -219,13 +220,14 @@ sin side av henne.
 > **MAJA**
 > Hvorfor står øksa alltid der?
 
-**BILDE:** Aristoteles legger hånden på økseskaftet.
+**BILDE:** Aristoteles har reist seg og står ved vedovnen. Han legger hånden på
+økseskaftet.
 
 > **ARISTOTELES**
 > Den er til for å hogge. En god øks hogger godt. [12]
 
 > **MAJA**
-> Så formen er det den kan. Og den sitter i øksa. [12]
+> Så formen er det som gjør at den kan hogge. Og den sitter i øksa. [12]
 
 > **ARISTOTELES** *(fornøyd)*
 > Endelig.
@@ -253,9 +255,9 @@ tømmes.)*
 
 **BILDE:** Kant holder opp lommeuret og ser på det.
 
-**BILDE:** Aristoteles legger hånden flatt ned på bordet.
+**BILDE:** Aristoteles er tilbake ved bordet og legger hånden flatt ned på det.
 
-## 8. REPETISJONSSCENEN – NATT *(ca. 70 s)*
+## 8. REPETISJONSSCENEN – NATT *(ca. 75 s)*
 
 **BILDE:** Maja ligger i senga med lukkede øyne. Bildet skifter til
 skissestilen med gull-linjer.
@@ -279,8 +281,8 @@ ovnen. Nå er alt rundt hånden skarpt.
 > Kjøkkenet. Aristoteles. *Formen sitter i tingen, alt har et formål, og dyd
 > er middelveien.*
 
-**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen og blåbærspannet på
-bordet.
+**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen, blåbærspannet på
+bordet og vaskelista på veggen over.
 
 > **MAJA** *(V.O.)*
 > Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
@@ -292,8 +294,8 @@ bordet.
 **BILDE (skisse):** Hybelen. En bokstabel og en blyant.
 
 > **MAJA** *(V.O.)*
-> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så kontrakten må gjelde
-> hele huset.*
+> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så både utdanning og
+> kontrakt må gjelde hele huset.*
 
 **BILDE (skisse):** Fyrrommet. Voksbiten på nattbordet.
 
@@ -335,10 +337,10 @@ og sukker.
 
 ## Lengde og produksjon
 
-Ca. **5 min 40 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
+Ca. **5 min 45 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
 ut fra antall ord og bilder med taletempoet fra episode 1 og 2 (se `README.md`).
 Det blir først nøyaktig når stemmene er tatt opp. Manuset har
-57 replikker (556 ord) og 41 BILDE-beskrivelser.
+57 replikker (565 ord) og 41 BILDE-beskrivelser.
 
 Repetisjonen har 9 linjer over 8 skissebilder. Der kan en linje være lengre enn 15
 ord, fordi den er fortellerstemme og kan fordeles over to klipp. Alle andre
@@ -430,8 +432,8 @@ står i et eget bilde.
     4:408–409).
 12. **Øksa og menneskets oppgave:** Hadde øksa vært en naturlig kropp, ville det
     å være øks vært sjelen dens (*Om sjelen* II.1, 412b11–15). Litt lenger ned
-    sammenlignes hoggingen med det å være våken og å se (412b27–413a1). Majas
-    «formen er det den kan» er en forenkling av dette. Menneskets egen oppgave
+    sammenlignes hoggingen med det å være våken og å se (412b27–413a1). Majas «det som
+    gjør at den kan hogge» er en forenkling av dette. Menneskets egen oppgave
     (*ergon*) er sjelens virksomhet i samsvar med fornuften, og den gode utfører
     den godt, slik en god lyrespiller spiller godt (*Den nikomakiske etikk* I.7,
     1097b22–1098a18). Det gjelder gjennom et helt liv (1098a18–20).

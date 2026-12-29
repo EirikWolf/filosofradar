@@ -38,8 +38,10 @@ episode 2 skrives manusene etter disse reglene:
 5. **Rekvisitter beskrives konkret:** materiale, form og størrelse. «Figurer
    av papp» ble en tredimensjonal lekehest. Skriv heller «en flat, papirtynn
    silhuett av brun papp».
-6. **Tekst i bildet holdes kort** (skilt, lapper, overskrifter). Den legges
-   inn i etterarbeidet, fordi modellen skriver tull.
+6. **Tekst i bildet holdes kort** (skilt, lapper, overskrifter). Videomodellen
+   skriver tull, så tekst i bilder med bevegelse legges inn i etterarbeidet. I
+   stillbilder kan bildemodellen skrive noen få ord. De leses bokstav for bokstav
+   før bildet brukes, og er noe feil, legges teksten inn i etterarbeidet.
 7. **Beskriv det som skal være der.** Et bilde som sier hva som *ikke* skal
    vises, får ofte nettopp det med.
 
@@ -61,11 +63,11 @@ Unntaket er Aristoteles. Maja forstår ham først i episode 5. I episode 2–4 s
 | Kjøkkenet | Aristoteles | *Formen sitter i tingen, alt har et formål, og dyd er middelveien.* | Nei |
 | Stua | Hobbes | *Uten husformann blir det alles krig mot alle.* | «Alles krig mot alle» oversetter *bellum omnium contra omnes* (*De Cive*, forordet) |
 | Stua | Locke | *Det jeg har plukket og laget selv, er mitt, og en husformann som misbruker makten, kan avsettes.* | Nei |
-| Hybelen | Wollstonecraft | *Fornuften har ikke kjønn, så kontrakten må gjelde hele huset.* | Nei |
+| Hybelen | Wollstonecraft | *Fornuften har ikke kjønn, så både utdanning og kontrakt må gjelde hele huset.* | Nei |
 | Fyrrommet | Descartes | *Jeg kan tvile på alt, men ikke på at jeg tviler. Altså finnes jeg.* | Siste del gjengir *je pense, donc je suis* (*Discours*, del 4) |
 | Spillrommet | Hume | *Jeg ser kula treffe, men aldri kraften. At den andre ruller, venter jeg av vane.* | Nei. Bygd på *Enquiry* seksjon V og VII. «Kraften», ikke «årsaken»: Hume benekter ikke at årsaker finnes |
 | 2. etasje | Kant | *Følg bare regler du kan ville som lov for alle. Bruk aldri noen bare som et middel.* | Fritt etter *Grunnleggingen* (1785), 4:421 og 4:429 |
-| Loftstrappa | Kierkegaard | *Tre trinn: nytelse, plikt og tro. Angst er frihetens svimmelhet.* | «Frihetens svimmelhet» er Kierkegaards uttrykk (*Begrebet Angest*, 1844) |
+| Loftstrappa | Kierkegaard | *Tre trinn: nytelse, forpliktelse og tro. Angst er frihetens svimmelhet.* | «Frihetens svimmelhet» er Kierkegaards uttrykk (*Begrebet Angest*, 1844) |
 | Arkbalkongen | Sartre | *Vi er dømt til å være frie.* | Sartres eget uttrykk (*Eksistensialismen er en humanisme*, 1946) |
 | Arkbalkongen | de Beauvoir | *Men noen situasjoner gjør friheten trang.* | Nei |
 | Loftet | Popper | *Én svart svane er nok til å motbevise at alle er hvite.* | Nei. Svaneeksempelet er eldre (J. S. Mill, 1843), men Popper gjorde det kjent |
@@ -147,7 +149,7 @@ Unntaket er Aristoteles. Maja forstår ham først i episode 5. I episode 2–4 s
     og så var yoghurten borte. Hume er overbevist om at det var Kant, fordi
     vanen sier det. Men selve årsaken så ingen, og han innrømmer gladelig at
     han ikke kan bevise det med fornuften.
-- **Løsning:** Skja har klirret i veska hennes siden første scene. Maja innser at
+- **Løsning:** Skjea har klirret i veska hennes siden første scene. Maja innser at
   hun spiste yoghurten selv mens hun pugget, og at hun ikke husker det. Det er en vits, og samtidig et frø til slutten: hun
   husker ikke det hun gjør uten å tenke.
 - **Pensum:** rasjonalisme mot empirisme, metodisk tvil, *cogito*,
@@ -219,7 +221,7 @@ Unntaket er Aristoteles. Maja forstår ham først i episode 5. I episode 2–4 s
   utenfor loftet er full av hvite svaner. Han leter hver dag etter en svane som ikke er hvit,
   og blir ellevill når en svart lander i takrenna. Maja kjenner det igjen fra
   informatikken: tester kan vise at programmet har en feil, men aldri bevise at
-  det er feilfritt. Så kommer Kuhn på besøk med flyttekasser. Han bygger ikke
+  det er feilfritt. Så kommer Kuhn på besøk med en flyttekasse. Han bygger ikke
   ut Poppers loft, han gjør det om til et observatorium med teleskop. Etterpå
   kan ingen lenger se loftet slik det var.
 - **Pensum:** falsifikasjon, avgrensning mellom vitenskap og ikke-vitenskap,

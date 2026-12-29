@@ -247,7 +247,7 @@ som fagstoff.
   Popper leter etter den som ikke er hvit. Han teller ikke de hvite.
 - **Popper:** Prøver hele tiden å motbevise sine egne teorier, og blir glad når
   han lykkes.
-- **Kuhn:** Kommer på besøk med flyttekasser og innreder hele loftet på nytt.
+- **Kuhn:** Kommer på besøk med en flyttekasse og innreder hele loftet på nytt.
   Etterpå ser ingen loftet på samme måte lenger. Kuhn finnes ikke som filosof
   i appen, bare i debatten, og er derfor gjest og ikke beboer.
 - **Pensum:** falsifikasjon, avgrensning mellom vitenskap og ikke-vitenskap,

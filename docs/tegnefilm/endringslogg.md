@@ -115,6 +115,32 @@ av manusene: sammenheng, prompter og fag.
 | 6 | Minnepalass forklares, og «anamnese» er byttet med vanlige ord | Ingen av ordene var brukt i serien før |
 | Kilde 7 | Antallet filosofer i appen er strøket | Tallet blir feil hver gang appen vokser |
 
+## Etter den eksterne revisjonen
+
+Revisoren leverte 27 funn. Tabellen viser det som er endret. Resten står under
+«Vurdert og ikke endret».
+
+| Sted | Endret | Hvorfor |
+|---|---|---|
+| Episode 3–8 | Wollstonecraft: «så både utdanning og kontrakt må gjelde hele huset» | Boka hennes handler først og fremst om utdanning, og ordet manglet både her og i Majas forklaring |
+| Episode 6–8 | Kierkegaard: «nytelse, forpliktelse og tro» i stedet for «plikt» | «Plikt» er Kants ord fra episode 5 |
+| Episode 3–7 | Vaskelista er med i repetisjonsbildet av stua | Den er det som blir igjen i rommet |
+| Episode 2–6 | Navneskilt med romnavn på alle beboere i episoden som handler om dem | Seks av dem manglet |
+| Episode 2, scene 3 | «Da trenger likheten mellom skivene og idéen også en idé» | Det må høres første gang hva den nye idéen er til for |
+| Episode 2, scene 4 | Stillbildet av ovnen viser pizzaen med bulken, ikke at den hever seg | Et stillbilde kan ikke vise en bevegelse |
+| Episode 3, scene 1 og 9 | Oppvasken gjøres i en balje på arbeidsbordet | Kjøkkenet har ingen vask |
+| Episode 3, scene 1 | Oppvasken er «fra helga», ikke «fra festen» | Kjøkkenet er ryddig morgenen etter festen |
+| Episode 3, scene 9 | Gull-linja går fra Sokrates til Wollstonecraft, med kilde | Det sto ikke hvilken stjerne det gjaldt |
+| Episode 4, scene 6 | *Rasjonalist* og *empirist* sies høyt | Eksamensordene manglet. Replikkene er ikke blitt lengre |
+| Episode 5, scene 3 | «Det er *det kategoriske imperativ*» som egen setning | Fagordet hang løst på slutten |
+| Episode 5, scene 7 | Aristoteles går bort til øksa | Den står ved vedovnen, ikke ved bordet |
+| Episode 5, scene 7 | «Så formen er det som gjør at den kan hogge» | Den gamle linja kunne blande form og formål |
+| Episode 6, scene 5 | Idéen kommer før fagordet, og Maja kommer ut på balkongen med boka | Uttrykket kom brått, og det gjorde forflytningen også |
+| Episode 7, scene 1 | Maja legger bort telefonen og går til Popper | De to replikkene sto rett etter hverandre |
+| Episode 7 | Kuhn har én flyttekasse i alle scener | Den var én i scene 3 og flere i scene 6 |
+| Episode 8, scene 7 | *Anamnese* og *hylomorfisme* sies i eksamenssvaret | Det ene står i oppgaven, det andre er et eksamensord i appen |
+| Skriveregel 6 | Bildemodellen kan skrive noen få ord i stillbilder, og de kontrolleres bokstav for bokstav | Regelen stemte ikke med promptene. Den gjaldt videomodellen |
+
 ## Vurdert og ikke endret
 
 | Forslag | Hvorfor ikke |
@@ -123,3 +149,6 @@ av manusene: sammenheng, prompter og fag.
 | La Wollstonecrafts dør vises også i scene 3 | Døra og vaskelista henger ikke på samme vegg |
 | La beboerne avbryte Majas forklaring i episode 3–7 | Smak. Forklaringen er det som tømmer rommene, og den må være lett å følge |
 | La Maja svare på «Hva er et hjem?» i episode 8 | Sokrates svarer aldri. Sirkelen er meningen |
+| Flytte Popper-sitatet i episode 7 til avsnitt XVII (ekstern revisor) | I foredraget fra 1960 avslutter sitatet den siste tesen i avsnitt XVI, rett før XVII begynner. Den trykte boka er ikke kontrollert |
+| La Platon beholde notatboka under armen til midt i scene 2, episode 2 (ekstern revisor) | Vi klipper til Maja imellom. Det kontrolleres i montasjen |
+| Korte ned de eldste rommene i repetisjonen i episode 6 og 7 (ekstern revisor) | Ikke avgjort |

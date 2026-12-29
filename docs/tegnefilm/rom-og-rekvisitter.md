@@ -144,6 +144,7 @@ Veska er viktig: i episode 4 er det i den yoghurtboksen ligger.
 | Pizzaen | rund, tomatsaus, ost og pepperoni. Etter steking med **én** bulk på høyre side | ep. 2 |
 | Pizzaesken | flat, brun papp, **tegning av en rund pizza midt på lokket** | ep. 2, scene 2 og 3 |
 | Fjernkontrollen | svart, teip rundt batterilokket | ep. 1 og 3 |
+| Oppvaskbalja | rund, hvit emaljebalje med blå kant. Kjøkkenet har ingen vask | på arbeidsbordet når noen vasker opp, ep. 3 |
 | Vaskelista | hvitt A4-ark, teip i hjørnene | over sofaen, fra ep. 3 |
 | Yoghurtboksen | hvit plast, lokk med LOCKE | ep. 3 og 4 |
 | Voksbiten | gyllen. **Hel og kantet** når scenen begynner, myk og sammensunket når han tar den | ep. 1 og 4 |
@@ -213,7 +214,7 @@ Tolv skissebilder, laget én gang og brukt likt i alle episodene.
 | Kjelleren | notatboka på trappa, skyggen av en sirkel på muren | 2 |
 | Kjøkkenet, uklart | flat hånd på arbeidsbordet, resten uskarpt | 2–4 |
 | Kjøkkenet, skarpt | flat hånd på arbeidsbordet, vedøksa ved ovnen | 5 |
-| Stua | strikkejakka på sofaen, blåbærspannet på bordet | 3 |
+| Stua | strikkejakka på sofaen, blåbærspannet på bordet, vaskelista på veggen over (uten leselig tekst) | 3 |
 | Hybelen | bokstabel og blyant | 3 |
 | Fyrrommet | voksbiten på nattbordet | 4 |
 | Spillrommet | en hvit og en rød kule tett ved hverandre | 4 |
@@ -238,7 +239,7 @@ utsnitt som bare viser skyggen.
 | «Kjelleren har jeg ikke skjønt ennå» | ep. 1 | | ep. 2 |
 | Formen sitter i pizzaen | ep. 2 | ep. 3 og 4: «Den skal jeg tenke mer på» | ep. 5 |
 | Alt har et formål | ep. 1, vispen | ep. 2, «Perfekt til hva?» | ep. 5, øksa |
-| Lockes yoghurt | ep. 3 | ep. 4, skja som klirrer i veska | ep. 4 |
+| Lockes yoghurt | ep. 3 | ep. 4, skjea som klirrer i veska | ep. 4 |
 | Den lilla døra | ep. 3, scene 2 | | ep. 3, Wollstonecraft banker på |
 | Var det Kant? | ep. 4, scene 3 | ep. 4, klokka ti ved kjøleskapet | ep. 4, scene 6 |
 | Hvor blir folk av? | ep. 4, «Locke er borte» | ep. 6, «Hei?», og ep. 7, det tomme huset | ep. 8 |

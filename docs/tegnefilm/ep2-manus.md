@@ -34,7 +34,7 @@ begynt å krangle på kjøkkenet (episode 1, scene 8).
 
 **BILDE:** Hele kjøkkenet: grønt og ryddig, med ild i vedovnen til venstre og et
 mørkt vindu til høyre. **ARISTOTELES** står med ryggen halvt til og setter
-melkrukka tilbake på plassen sin. *(Navneskilt: Aristoteles. Lyd: glass
+melkrukka tilbake på plassen sin. *(Navneskilt: Aristoteles · kjøkkenet. Lyd: glass
 mot tre, ild som knitrer i vedovnen.)*
 
 **BILDE (stillbilde):** Tre krukker på rad på hylla, hver med en kort lapp: MEL,
@@ -67,7 +67,7 @@ arbeidsbordet. *(Lyd: papirpose.)*
 ## 2. INT. KJØKKENET – TORSDAG KVELD *(ca. 50 s)*
 
 **BILDE:** **PLATON** kommer inn fra gangen, fra venstre, med den tykke notatboka
-under venstre arm. *(Navneskilt: Platon.)*
+under venstre arm. *(Navneskilt: Platon · kjelleren.)*
 
 > **PLATON**
 > Du kommer ikke til å klare det.
@@ -185,7 +185,7 @@ videre: fra skivene og sirkelen opp til en ny sirkel, og derfra til enda en, til
 sirklene forsvinner ut av bildet.
 
 > **ARISTOTELES** *(V.O.)*
-> Da trenger vi en ny idé for likheten med idéen. Og enda en. [9]
+> Da trenger likheten mellom skivene og idéen også en idé. Og enda en. [9]
 
 <!-- id: e02-046 -->
 > **MAJA**
@@ -206,8 +206,8 @@ sirklene forsvinner ut av bildet.
 vedovnen.
 *(Lyd: ovnsdør i støpejern.)*
 
-**BILDE (stillbilde):** Den lukkede vedovnen. Bak glassrutene hever pizzaen seg,
-og kanten bulker seg ut på høyre side.
+**BILDE (stillbilde):** Den lukkede vedovnen. Bak glassrutene steker pizzaen i
+varmt ildskjær, med én tydelig bulk på høyre side.
 
 > **MAJA**
 > Den var rund da jeg satte den inn.
@@ -338,8 +338,10 @@ episoden ikke trenger en folkemengde.
 bilder av én figur om gangen. Unntaket er *Skolen i Athen*-bildet i scene 4, som
 er et stillbilde med begge figurene.
 
-**Tekst** legges på i etterarbeidet: krukkelappene, lappen på bordet,
-navneskiltene, bildeteksten og tittelkortet.
+**Tekst:** Krukkelappene, lappen på bordet og tittelkortene er stillbilder, og der
+skriver bildemodellen ordene. De leses bokstav for bokstav før bildet brukes. Er noe
+feil, legges teksten inn i etterarbeidet. Navneskiltene og bildeteksten legges alltid
+inn i etterarbeidet.
 
 ## Kilder
 

@@ -21,8 +21,8 @@ stillestående kamera. Rom, klær og gjenstander:
   i samme rom og lys som bildet før. Det er ett klipp per replikk.
 - *(Merknad: …)* er til produksjonen og skal ikke inn i bildet.
 - **INT.** er en scene inne, **EKST.** en scene ute.
-- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet nede i hjørnet første
-  gang en beboer er i bildet.
+- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet og rommet nede i
+  hjørnet første gang en beboer som episoden handler om, er i bildet.
 
 **Der vi slapp:** Kant og Aristoteles er borte. Det er ni stjerner i taket.
 Kierkegaard sukket alene i loftstrappa (episode 5).
@@ -53,7 +53,8 @@ servitørsmil.
 ## 2. INT. LOFTSTRAPPA – KVELD *(ca. 5 s)*
 
 **BILDE:** **KIERKEGAARD** sitter alene på den midterste avsatsen med et manus på
-fanget. *(Lyd: raske skritt og kopper som klirrer på et brett.)*
+fanget. *(Navneskilt: Kierkegaard · loftstrappa. Lyd: raske skritt og kopper
+som klirrer på et brett.)*
 
 **BILDE:** Kierkegaard løfter blikket fra manuset og ser oppover trappa, etter
 henne.
@@ -192,7 +193,9 @@ etterarbeidet og vises før hun snur telefonen.)*
 > **KIERKEGAARD**
 > Du valgte selv. De fleste lar mengden velge for seg. [11]
 
-## 5. EKST. ARKBALKONGEN – NATT *(ca. 35 s)*
+## 5. EKST. ARKBALKONGEN – NATT *(ca. 40 s)*
+
+**BILDE:** Maja kommer ut balkongdøra med ex.phil-boka under armen.
 
 **BILDE:** Maja sitter ved kafébordet sammen med Sartre og de Beauvoir.
 Forkleet henger over stolryggen hennes, og ex.phil-boka ligger åpen på bordet.
@@ -201,10 +204,10 @@ Forkleet henger over stolryggen hennes, og ex.phil-boka ligger åpen på bordet.
 tømmes.)*
 
 > **MAJA**
-> Sartre sier at eksistensen går forut for essensen. [2]
+> Sartre sier at vi finnes først, og så velger vi hva vi blir. [2]
 
 > **MAJA**
-> Vi finnes først, og så velger vi hva vi blir. [2]
+> Boka kaller det at eksistensen går forut for essensen. [2]
 
 > **MAJA**
 > Å gjemme seg bak en rolle er ond tro. [1]
@@ -247,8 +250,8 @@ ovnen.
 > Kjøkkenet. Aristoteles. *Formen sitter i tingen, alt har et formål, og dyd
 > er middelveien.*
 
-**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen og blåbærspannet på
-bordet.
+**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen, blåbærspannet på
+bordet og vaskelista på veggen over.
 
 > **MAJA** *(V.O.)*
 > Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
@@ -260,8 +263,8 @@ bordet.
 **BILDE (skisse):** Hybelen. En bokstabel og en blyant.
 
 > **MAJA** *(V.O.)*
-> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så kontrakten må gjelde
-> hele huset.*
+> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så både utdanning og
+> kontrakt må gjelde hele huset.*
 
 **BILDE (skisse):** Fyrrommet. Voksbiten på nattbordet.
 
@@ -285,8 +288,8 @@ hengende på dørhåndtaket.
 **BILDE (skisse):** Loftstrappa. Tre avsatser med et manus på hver.
 
 > **MAJA** *(V.O.)*
-> Loftstrappa. Kierkegaard. *Tre trinn: nytelse, plikt og tro. Angst er
-> frihetens svimmelhet.*
+> Loftstrappa. Kierkegaard. *Tre trinn: nytelse, forpliktelse og tro. Angst
+> er frihetens svimmelhet.*
 
 **BILDE (skisse):** Arkbalkongen. Det lille kafébordet med to kopper.
 
@@ -316,10 +319,10 @@ stjernene: Kierkegaard, Sartre og de Beauvoir. [12]
 
 ## Lengde og produksjon
 
-Ca. **5 min 10 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
+Ca. **5 min 15 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
 ut fra antall ord og bilder med taletempoet fra episode 1 og 2 (se `README.md`).
 Det blir først nøyaktig når stemmene er tatt opp. Manuset har
-53 replikker (525 ord) og 36 BILDE-beskrivelser.
+53 replikker (532 ord) og 37 BILDE-beskrivelser.
 
 Repetisjonen har 12 linjer over 10 skissebilder. Der kan en linje være lengre enn 15
 ord, fordi den er fortellerstemme og kan fordeles over to klipp. Alle andre

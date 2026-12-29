@@ -20,8 +20,8 @@ stillestående kamera. Rom, klær og gjenstander:
 - En replikk uten eget BILDE vises som et nærbilde av den som snakker, alene,
   i samme rom og lys som bildet før. Det er ett klipp per replikk.
 - **INT.** er en scene inne, **EKST.** en scene ute.
-- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet nede i hjørnet første
-  gang en beboer er i bildet.
+- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet og rommet nede i
+  hjørnet første gang en beboer som episoden handler om, er i bildet.
 
 **Der vi slapp:** Sokrates og Platon er borte. Aristoteles bor fortsatt på
 kjøkkenet. Det er to stjerner i taket (episode 2).
@@ -33,14 +33,14 @@ kjøkkenet. Det er to stjerner i taket (episode 2).
 **TITTELKORT:** *Kollektivet. Vaskelista.*
 
 **BILDE:** Benken er full av skitne tallerkener og tomme pizzafat fra
-festen. Øverst står en kjele med brent grøt.
+helga. Øverst står en kjele med brent grøt.
 
 **BILDE:** Maja åpner det grønne skapet under benken. Det er tomt.
 
-**BILDE:** Maja skyller et krus hun har fisket opp av oppvasken.
+**BILDE:** Maja skyller et krus i oppvaskbalja på arbeidsbordet.
 
 **BILDE:** **HOBBES** står i døråpningen i beige strikkejakke. Han holder et
-krus tett inntil brystet og ser seg over skulderen.
+krus tett inntil brystet og ser seg over skulderen. *(Navneskilt: Hobbes · stua.)*
 
 > **HOBBES**
 > Ser du? Slik blir det når ingen bestemmer. Naturtilstanden. [1]
@@ -55,7 +55,7 @@ krus tett inntil brystet og ser seg over skulderen.
 
 **BILDE:** En rødbrun stue. Maja, Hobbes og **LOCKE** sitter rundt
 sofabordet. På stueveggen bak dem henger et tomt ark med overskriften
-VASKELISTA.
+VASKELISTA. *(Navneskilt: Locke · stua.)*
 
 > **HOBBES**
 > Vi er like nok til å skade hverandre. Selv den svakeste kan felle den sterkeste. [2]
@@ -259,7 +259,7 @@ gjør at rommene tømmes.)*
 > Locke sier at vi har rettigheter først. Misbruker sjefen makten, kan hun avsettes. [3] [9]
 
 > **MAJA**
-> Og Mary har rett: Alle har fornuft, så avtalen må gjelde alle i huset. [11] [12]
+> Mary har rett: Alle har fornuft, så alle skal ha utdanning og plass i avtalen. [11] [12]
 
 > **MAJA**
 > Og jeg tar oppvasken på mandag.
@@ -270,7 +270,7 @@ med tusjen. Locke skriver pent.
 **BILDE:** Wollstonecraft skriver navnet sitt øverst på arket med store
 bokstaver. Maja skriver sitt nederst.
 
-## 8. REPETISJONSSCENEN – NATT *(ca. 40 s)*
+## 8. REPETISJONSSCENEN – NATT *(ca. 45 s)*
 
 **BILDE:** Maja ligger i senga med lukkede øyne. Bildet skifter til
 skissestilen med gull-linjer.
@@ -293,8 +293,8 @@ er uklart.
 > **MAJA** *(V.O.)*
 > Kjøkkenet. Aristoteles. *Formen sitter i pizzaen.* Den skal jeg tenke mer på.
 
-**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen og blåbærspannet på
-bordet.
+**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen, blåbærspannet på
+bordet og vaskelista på veggen over.
 
 > **MAJA** *(V.O.)*
 > Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
@@ -306,21 +306,22 @@ bordet.
 **BILDE (skisse):** Hybelen. En bokstabel og en blyant.
 
 > **MAJA** *(V.O.)*
-> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så kontrakten må gjelde
-> hele huset.*
+> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så både utdanning og
+> kontrakt må gjelde hele huset.*
 
 ## 9. INT. HUSET – MORGEN *(ca. 15 s)*
 
 **BILDE:** Maja våkner og ser opp i skråtaket. Der er det nå fem gylne
-stjerner. En ny tynn gull-linje går fra den første stjernen til en av de nye.
+stjerner. En ny, tynn
+gull-linje går fra stjernen til Sokrates til stjernen til Wollstonecraft. [15]
 
 **BILDE:** Stua står tom. På stueveggen henger vaskelista med fire
 underskrifter.
 
 **BILDE:** Hybelen står tom. På pulten ligger en stabel bøker.
 
-**BILDE:** Kjøkkenet. Aristoteles vasker opp og setter hvert krus tilbake på
-plassen sin.
+**BILDE:** Kjøkkenet. Aristoteles står ved oppvaskbalja på arbeidsbordet og tørker
+et krus.
 
 **BILDE:** Kjøleskapet står åpent. Bak melka står en boks med blåbæryoghurt.
 På lokket står det LOCKE.
@@ -331,10 +332,10 @@ På lokket står det LOCKE.
 
 ## Lengde og produksjon
 
-Ca. **5 min 35 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
+Ca. **5 min 40 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
 ut fra antall ord og bilder med taletempoet fra episode 1 og 2 (se `README.md`).
 Det blir først nøyaktig når stemmene er tatt opp. Manuset har
-52 replikker (539 ord) og 44 BILDE-beskrivelser.
+52 replikker (543 ord) og 44 BILDE-beskrivelser.
 
 Repetisjonen har 6 linjer over 5 skissebilder. Der kan en linje være lengre enn 15
 ord, fordi den er fortellerstemme og kan fordeles over to klipp. Alle andre
@@ -344,6 +345,8 @@ Ingen bilder har mer enn tre figurer. Derfor er Majas forklaring i scene 7
 skrevet med Maja alene, og underskriftene etterpå er delt på to bilder.
 
 **Rekvisitter som må beskrives konkret i produksjonen:**
+- Oppvaskbalja: en rund, hvit emaljebalje med blå kant. Den står på arbeidsbordet,
+  fordi kjøkkenet ikke har vask.
 - Vaskelista: ett hvitt A4-ark med teip i hjørnene. Overskriften VASKELISTA og
   navnene legges inn i etterarbeidet.
 - Lappene på veggen: små gule lapper. Teksten legges inn i etterarbeidet.
@@ -432,3 +435,8 @@ skrevet med Maja alene, og underskriftene etterpå er delt på to bilder.
     svaret hennes på Rousseau, som skrev at jo mer kvinner lignet menn, desto
     mindre makt ville de ha over dem. Derfor kommer den rett etter
     Rousseau-replikkene.
+15. **Gull-linja:** Følger `influencedBy` i `wollstonecraft.json`: Sokrates,
+    Descartes og Rousseau. Bare Sokrates har fått stjerne ennå. Linja fra
+    Descartes kommer i episode 4, og Rousseau bor ikke i huset. Det går ingen linje
+    mellom Hobbes og Locke, fordi appen ikke oppgir at Locke var påvirket av ham.
+    Hobbes står med Aristoteles, som først får stjerne i episode 5.

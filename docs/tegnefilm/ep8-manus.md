@@ -20,8 +20,8 @@ stillestående kamera. Rom, klær og gjenstander:
   i samme rom og lys som bildet før. Det er ett klipp per replikk.
 - *(Merknad: …)* er til produksjonen og skal ikke inn i bildet.
 - **INT.** er en scene inne, **EKST.** en scene ute.
-- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet nede i hjørnet første
-  gang en beboer er i bildet.
+- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet og rommet nede i
+  hjørnet første gang en beboer som episoden handler om, er i bildet.
 
 **Der vi slapp:** Huset er tomt, og det er kvelden før eksamen. En ny strek
 rundt de tretten stjernene i taket viser omrisset av huset (episode 7).
@@ -108,7 +108,7 @@ linja varer, og de to linjene i stua, på balkongen og på loftet deler bilde.
 Beboerne sier ingenting, men gjør hver sin bevegelse.)*
 
 **BILDE (skisse):** Stua. **HOBBES** i strikkejakke på sofaen og **LOCKE** med
-blåbærspannet. Hobbes ser engstelig på Locke.
+blåbærspannet. Vaskelista henger på veggen over dem. Hobbes ser engstelig på Locke.
 
 > **MAJA** *(V.O.)*
 > Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
@@ -121,8 +121,8 @@ blåbærspannet. Hobbes ser engstelig på Locke.
 bokstabelen.
 
 > **MAJA** *(V.O.)*
-> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så kontrakten må gjelde
-> hele huset.*
+> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så både utdanning og
+> kontrakt må gjelde hele huset.*
 
 **BILDE (skisse):** Fyrrommet. **DESCARTES** ligger i senga og ser på
 voksbiten på nattbordet.
@@ -149,8 +149,8 @@ ser på lommeuret.
 avsatsen og løfter en hånd.
 
 > **MAJA** *(V.O.)*
-> Loftstrappa. Kierkegaard. *Tre trinn: nytelse, plikt og tro. Angst er
-> frihetens svimmelhet.*
+> Loftstrappa. Kierkegaard. *Tre trinn: nytelse, forpliktelse og tro. Angst
+> er frihetens svimmelhet.*
 
 **BILDE (skisse):** Arkbalkongen. **SARTRE** og **DE BEAUVOIR** skåler med
 kaffekoppene ved kafébordet.
@@ -195,10 +195,10 @@ nærbilder av hendene på tastaturet og av ansiktet hennes.)*
 > Platon peker opp: Idéene er det virkelige, sansetingene er bare kopier. [2]
 
 > **MAJA** *(V.O.)*
-> Å lære er å minnes idéene sjelen så før fødselen. [3]
+> Å lære er *anamnese*: å minnes idéene sjelen så før fødselen. [3]
 
 > **MAJA** *(V.O.)*
-> Aristoteles holder hånden flatt: Formen finnes i tingen, sammen med stoffet. [2]
+> Aristoteles holder hånden flatt: Formen finnes i tingen, sammen med stoffet. *Hylomorfisme.* [2]
 
 > **MAJA** *(V.O.)*
 > Kunnskap bygges opp fra sansning og erfaring. [4]
@@ -236,7 +236,7 @@ Opplevelser.)* [8]
 Ca. **3 min 35 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
 ut fra antall ord og bilder med taletempoet fra episode 1 og 2 (se `README.md`).
 Det blir først nøyaktig når stemmene er tatt opp. Manuset har
-30 replikker (359 ord) og 23 BILDE-beskrivelser.
+30 replikker (364 ord) og 23 BILDE-beskrivelser.
 
 Repetisjonen har 14 linjer over 11 skissebilder. De elleve siste linjene
 ligger i scene 5, de tre første i scene 2–4. Der kan en linje være lengre enn 15

@@ -51,8 +51,8 @@ funn får et svar: rettet, eller ikke rettet med grunn.
 |---|---|---|
 | Episode 4 er ca. 6 min 10 s, målet er 4–6 | Descartes og Hume trenger begge plass, og krimhistorien bærer det | Den har 66 replikker, flest i serien. Kuttforslag står i manuset |
 | Episode 8 er ca. 3 min 35 s | Finalen gjentar mer enn den forklarer | Den er kortere enn målet |
-| Repetisjonen sier hele linja for alle rom, hver gang | Gjentakelsen er selve metoden | I episode 6 og 7 tar den ca. 90 sekunder |
-| Fagordene *samfunnskontrakt*, *kategorisk imperativ*, *induksjonsproblemet*, *falsifisere* og *normalvitenskap* sies høyt | Studenten trenger dem på eksamen | De gjør enkelte replikker mindre muntlige |
+| Repetisjonen sier hele linja for alle rom, hver gang | Gjentakelsen er selve metoden | I episode 6 og 7 tar den 85–100 sekunder. Den eksterne revisoren foreslår å korte ned de eldste rommene. Ikke avgjort |
+| Fagordene *samfunnskontrakt*, *rasjonalist*, *empirist*, *kategorisk imperativ*, *induksjonsproblemet*, *falsifisere*, *normalvitenskap*, *anamnese* og *hylomorfisme* sies høyt | Studenten trenger dem på eksamen | De gjør enkelte replikker mindre muntlige |
 | Maja sier *induksjonsproblemet*, ikke Hume | Navnet er yngre enn ham | |
 | Kuhn er gjest og får ingen stjerne | Han finnes ikke som filosof i appen | Han kan virke mindre viktig enn Popper |
 | Beboerne sier aldri noe om at folk forsvinner | Det skal være en gåte, ikke skummelt | Maja reagerer bare to ganger |
@@ -76,7 +76,8 @@ dem riktige. Disse gjenstår, og her er en ekstern kontroll mest verdt:
   *Efterskriften*.
 - **Sartre:** kelneren og blekkhuset i *Væren og intet*, og de franske titlene.
 - **De Beauvoir:** de franske sitatene, plasseringen i bind II og *La Force de l'âge*.
-- **Popper:** *Conjectures and Refutations*, avsnittet for sitatet i episode 7,
+- **Popper:** *Conjectures and Refutations*, avsnittet for sitatet i episode 7 (kontrollert
+  i foredraget fra 1960, der det står i avsnitt XVI, men ikke i den trykte boka),
   astrologien, «the conventionalist twist» og kap. 10.
 - **Kuhn:** kapitlene i *Structure*.
 - **Annet:** at Sorabjis lesning av *Om hukommelse* 452a er omstridt, årstallene for
@@ -94,12 +95,12 @@ av overskriftene.
 | Episode | Lengde | Replikker | Ord |
 |---|---|---|---|
 | 2 | 4 min 35 s | 47 | 440 |
-| 3 | 5 min 35 s | 52 | 539 |
-| 4 | 6 min 10 s | 66 | 600 |
-| 5 | 5 min 40 s | 57 | 556 |
-| 6 | 5 min 10 s | 53 | 525 |
-| 7 | 5 min 10 s | 51 | 532 |
-| 8 | 3 min 35 s | 30 | 359 |
+| 3 | 5 min 40 s | 52 | 543 |
+| 4 | 6 min 10 s | 66 | 603 |
+| 5 | 5 min 45 s | 57 | 565 |
+| 6 | 5 min 15 s | 53 | 532 |
+| 7 | 5 min 10 s | 51 | 533 |
+| 8 | 3 min 35 s | 30 | 364 |
 
 ## Ordliste
 
@@ -111,7 +112,7 @@ av overskriftene.
 | **V.O.** | fortellerstemme. Den som snakker, er ikke i bildet |
 | **INT. / EKST.** | scenen er inne / ute |
 | **repetisjonsscenen** | slutten av hver episode, der Maja går gjennom huset i hodet |
-| **navneskilt** | navnet nede i hjørnet første gang en beboer er i bildet |
+| **navneskilt** | navnet og rommet nede i hjørnet første gang en beboer som episoden handler om, er i bildet |
 | **appen** | Filosofradaren. Kildene viser til filer og felter i den |
 | **ex.phil** | examen philosophicum, innføringsfaget i filosofi på norske universiteter |
 | **Ex.phil-huben** | eksamensdelen av appen |

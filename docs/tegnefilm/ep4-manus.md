@@ -21,8 +21,8 @@ stillestående kamera. Rom, klær og gjenstander:
   i samme rom og lys som bildet før. Det er ett klipp per replikk.
 - *(Merknad: …)* er til produksjonen og skal ikke inn i bildet.
 - **INT.** er en scene inne, **EKST.** en scene ute.
-- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet nede i hjørnet første
-  gang en beboer er i bildet.
+- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet og rommet nede i
+  hjørnet første gang en beboer som episoden handler om, er i bildet.
 
 **Der vi slapp:** Hobbes, Locke og Wollstonecraft er borte. Lockes
 blåbæryoghurt står igjen i kjøleskapet. Det er fem stjerner i taket
@@ -55,6 +55,7 @@ i veska. Hun hører det ikke.)*
 
 **BILDE:** Et lite rom i glødende rødt. Varmtvannsberederen summer. **DESCARTES**
 ligger i senga under dyna. På nattbordet ligger en hel, kantet bit bivoks.
+*(Navneskilt: Descartes · fyrrommet.)*
 
 > **MAJA**
 > Noen har spist yoghurten.
@@ -129,7 +130,7 @@ skarpe kanter, og den samme biten som en myk, rund klump.
 ## 3. INT. SPILLROMMET – ETTERMIDDAG *(ca. 90 s)*
 
 **BILDE:** Et rom med filtgrønt biljardbord. **HUME** står ved bordet med en
-kø i den ene hånden og en kanelbolle i den andre.
+kø i den ene hånden og en kanelbolle i den andre. *(Navneskilt: Hume · spillrommet.)*
 
 > **HUME**
 > Maja! Vil du ha en bolle?
@@ -290,10 +291,10 @@ tømmes.)*
 > Descartes sier at sansene kan lure meg, men tvilen beviser at jeg finnes. [2]
 
 > **MAJA**
-> Det er forstanden, ikke sansene, som vet at voksen er den samme. [3]
+> Han er *rasjonalist*: Forstanden, ikke sansene, vet at voksen er den samme. [3]
 
 > **MAJA**
-> Hume sier at alt vi vet om verden, begynner med inntrykk. [7]
+> Hume er *empirist*: Alt vi vet om verden, begynner med inntrykk. [7]
 
 > **MAJA**
 > Kraften ser vi aldri. Det er vanen som sier at det skjer igjen. [5] [6]
@@ -333,8 +334,8 @@ er uklart.
 > **MAJA** *(V.O.)*
 > Kjøkkenet. Aristoteles. *Formen sitter i pizzaen.* Den skal jeg tenke mer på.
 
-**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen og blåbærspannet på
-bordet.
+**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen, blåbærspannet på
+bordet og vaskelista på veggen over.
 
 > **MAJA** *(V.O.)*
 > Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
@@ -346,8 +347,8 @@ bordet.
 **BILDE (skisse):** Hybelen. En bokstabel og en blyant.
 
 > **MAJA** *(V.O.)*
-> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så kontrakten må gjelde
-> hele huset.*
+> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så både utdanning og
+> kontrakt må gjelde hele huset.*
 
 **BILDE (skisse):** Fyrrommet. Voksbiten på nattbordet.
 
@@ -386,15 +387,15 @@ biljardkule.
 Ca. **6 min 10 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
 ut fra antall ord og bilder med taletempoet fra episode 1 og 2 (se `README.md`).
 Det blir først nøyaktig når stemmene er tatt opp. Manuset har
-66 replikker (600 ord) og 45 BILDE-beskrivelser.
+66 replikker (603 ord) og 45 BILDE-beskrivelser.
 
 Repetisjonen har 8 linjer over 7 skissebilder. Der kan en linje være lengre enn 15
 ord, fordi den er fortellerstemme og kan fordeles over to klipp. Alle andre
 replikker har høyst 15 ord.
 
 Episoden er den lengste i serien og ligger så vidt over målet på seks minutter.
-Må den kortes, er kandidatene «Flott. Men yoghurten?» med
-svaret i scene 2, og de to siste replikkene i scene 4.
+Må den kortes, er kandidaten «Flott. Men yoghurten?» med svaret i scene 2. De to
+siste replikkene i scene 4 blir stående, fordi de setter fornuften mot vanen.
 
 Ingen bilder har mer enn tre figurer. Kant er bare med i scene 4 og sier
 ingenting, slik at han kan bli presentert ordentlig i episode 5.
