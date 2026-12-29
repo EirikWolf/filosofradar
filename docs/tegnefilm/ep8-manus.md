@@ -3,7 +3,11 @@
 *Manus. Mål: 4–6 minutter. Figurer og regler: `docs/tegnefilm/seriebibel.md`.
 Skrevet etter skrivereglene i `docs/tegnefilm/episoder.md`: ett BILDE er én
 handling på 5–6 sekunder, én replikk per bilde, høyst tre figurer i bildet og
-stillestående kamera.*
+stillestående kamera. Rom, klær og gjenstander:
+`docs/tegnefilm/rom-og-rekvisitter.md`.*
+
+*(Status: til ekstern revisjon. Hva som er endret og hvorfor, står i
+`docs/tegnefilm/endringslogg.md`.)*
 
 **Hvordan manuset leses:**
 - **BILDE** er det seeren ser. Replikkene står under figurnavnet. *(V.O.)*
@@ -15,17 +19,22 @@ stillestående kamera.*
 - En replikk uten eget BILDE vises som et nærbilde av den som snakker, alene,
   i samme rom og lys som bildet før. Det er ett klipp per replikk.
 - *(Merknad: …)* er til produksjonen og skal ikke inn i bildet.
+- **INT.** er en scene inne, **EKST.** en scene ute.
+- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet og rommet nede i
+  hjørnet første gang en beboer som episoden handler om, er i bildet.
 
-**Der vi slapp:** Huset er tomt, og det er kvelden før eksamen. Tretten
-stjerner i taket danner omrisset av huset (episode 7).
+**Der vi slapp:** Huset er tomt, og det er kvelden før eksamen. En ny strek
+rundt de tretten stjernene i taket viser omrisset av huset (episode 7).
 
-**Stilen i denne episoden:** Scene 1 og 7 er i vanlig stil. Scene 2–6 foregår
+**Stilen i denne episoden:** Scene 1, 7 og 8 er i vanlig stil. Scene 2–6 foregår
 i Majas hukommelse og er i skissestilen med gull-linjer. Der er beboerne
 tilbake, tegnet med blyant.
 
 ---
 
-## 1. INT. EKSAMENSSALEN – MORGEN *(ca. 35 s)*
+## 1. INT. EKSAMENSSALEN – MORGEN *(ca. 15 s)*
+
+**TITTELKORT:** *Kollektivet. Eksamen.*
 
 **BILDE:** Maja sitter alene ved pulten sin med en bærbar PC. Over tavla
 henger en stor, rund veggklokke.
@@ -42,7 +51,7 @@ etterarbeidet.)* [1]
 **BILDE:** Maja lukker øynene. Bildet skifter til skissestilen med
 gull-linjer.
 
-## 2. GANGEN – I HUKOMMELSEN *(ca. 30 s)*
+## 2. GANGEN – I HUKOMMELSEN *(ca. 15 s)*
 
 **BILDE (skisse):** Gangen. **SOKRATES** sitter barbeint på skohylla ved siden
 av leirbegeret. Maja står foran ham.
@@ -59,7 +68,7 @@ forbi.
 > **MAJA** *(V.O.)*
 > Gangen. Sokrates. *Innrøm at du ikke vet, og spør hva ordene betyr.*
 
-## 3. KJELLEREN – I HUKOMMELSEN *(ca. 25 s)*
+## 3. KJELLEREN – I HUKOMMELSEN *(ca. 15 s)*
 
 **BILDE (skisse):** Kjelleren. **PLATON** står ved lampa og peker opp mot
 kjellerluka.
@@ -69,12 +78,12 @@ kjellerluka.
 > å minnes.*
 
 > **PLATON**
-> Å lære er å minnes. Sjelen din så idéene før du ble født. [3]
+> Sjelen din så idéene før du ble født. Nå husker den dem. [3]
 
-## 4. KJØKKENET – I HUKOMMELSEN *(ca. 45 s)*
+## 4. KJØKKENET – I HUKOMMELSEN *(ca. 30 s)*
 
-**BILDE (skisse):** Kjøkkenet. **ARISTOTELES** står ved benken og holder
-hånden flatt ned mot den.
+**BILDE (skisse):** Kjøkkenet. **ARISTOTELES** står bak arbeidsbordet og
+holder hånden flatt ned mot det.
 
 > **MAJA** *(V.O.)*
 > Kjøkkenet. Aristoteles. *Formen sitter i tingen, alt har et formål, og dyd
@@ -92,14 +101,14 @@ hånden flatt ned mot den.
 > **ARISTOTELES**
 > Men stedene er et huskeknep. De forklarer ikke hvor kunnskapen kommer fra. [5] [6]
 
-## 5. RESTEN AV RUTEN – I HUKOMMELSEN *(ca. 70 s)*
+## 5. RESTEN AV RUTEN – I HUKOMMELSEN *(ca. 75 s)*
 
-*(Merknad: Raskt tempo, som i episode 7. Hvert skissebilde står bare så lenge
-linja varer, og de to linjene i stua, på balkongen og på loftet deler bilde.
-Beboerne sier ingenting, men gjør hver sin bevegelse.)*
+*(Merknad: Raskt tempo, men her sies hele linja for alle rom igjen. Hvert
+skissebilde står bare så lenge linja varer, og de to linjene i stua, på balkongen og
+på loftet deler bilde. Beboerne sier ingenting, men gjør hver sin bevegelse.)*
 
-**BILDE (skisse):** Stua. **HOBBES** i morgenkåpe på sofaen og **LOCKE** med
-blåbærspannet. Hobbes ser engstelig på Locke.
+**BILDE (skisse):** Stua. **HOBBES** i strikkejakke på sofaen og **LOCKE** med
+blåbærspannet. Vaskelista henger på veggen over dem. Hobbes ser engstelig på Locke.
 
 > **MAJA** *(V.O.)*
 > Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
@@ -112,8 +121,8 @@ blåbærspannet. Hobbes ser engstelig på Locke.
 bokstabelen.
 
 > **MAJA** *(V.O.)*
-> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så kontrakten må gjelde
-> hele huset.*
+> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så både utdanning og
+> kontrakt må gjelde hele huset.*
 
 **BILDE (skisse):** Fyrrommet. **DESCARTES** ligger i senga og ser på
 voksbiten på nattbordet.
@@ -126,22 +135,22 @@ voksbiten på nattbordet.
 vinker.
 
 > **MAJA** *(V.O.)*
-> Spillrommet. Hume. *Jeg ser kula treffe, men aldri årsaken. Årsak er en
-> vane i hodet.*
+> Spillrommet. Hume. *Jeg ser kula treffe, men aldri kraften. At den
+> andre ruller, venter jeg av vane.*
 
-**BILDE (skisse):** Andre etasje. **KANT** står under skiltet på døra og ser på
-lommeuret.
+**BILDE (skisse):** Andre etasje. **KANT** står ved den hvite døra med skiltet og
+ser på lommeuret.
 
 > **MAJA** *(V.O.)*
-> Andre etasje. Kant. *Gjør bare det du kan ville at alle gjorde, og bruk
-> aldri noen bare som et middel.*
+> Andre etasje. Kant. *Følg bare regler du kan ville som lov for alle.
+> Bruk aldri noen bare som et middel.*
 
 **BILDE (skisse):** Loftstrappa. **KIERKEGAARD** sitter på den midterste
 avsatsen og løfter en hånd.
 
 > **MAJA** *(V.O.)*
-> Loftstrappa. Kierkegaard. *Tre trinn: nytelse, plikt og tro. Angst er
-> frihetens svimmelhet.*
+> Loftstrappa. Kierkegaard. *Tre trinn: nytelse, forpliktelse og tro. Angst
+> er frihetens svimmelhet.*
 
 **BILDE (skisse):** Arkbalkongen. **SARTRE** og **DE BEAUVOIR** skåler med
 kaffekoppene ved kafébordet.
@@ -170,12 +179,12 @@ rommene lyser, og gull-linjer går mellom dem. Ingen figurer.
 > Jeg husker ikke det jeg har pugget. Jeg husker det jeg har vært med på.
 
 > **MAJA** *(V.O.)*
-> Det var aldri et kollektiv. Det var minnepalasset mitt. [5] [6]
+> Huset var et minnepalass hele tiden: rom jeg henger idéer i. [5] [6]
 
 > **MAJA** *(V.O.)*
-> Minnepalasset er en teknikk. Anamnese var Platons lære om sjelen. [3] [6]
+> Å huske med steder er en teknikk. Platon snakket om sjelen, ikke om huskeknep. [3] [6]
 
-## 7. INT. EKSAMENSSALEN – MORGEN *(ca. 35 s)*
+## 7. INT. EKSAMENSSALEN – MORGEN *(ca. 30 s)*
 
 **BILDE:** Vanlig stil. Maja åpner øynene og begynner å skrive.
 
@@ -186,10 +195,10 @@ nærbilder av hendene på tastaturet og av ansiktet hennes.)*
 > Platon peker opp: Idéene er det virkelige, sansetingene er bare kopier. [2]
 
 > **MAJA** *(V.O.)*
-> Å lære er å minnes idéene sjelen så før fødselen. [3]
+> Å lære er *anamnese*: å minnes idéene sjelen så før fødselen. [3]
 
 > **MAJA** *(V.O.)*
-> Aristoteles holder hånden flatt: Formen finnes i tingen, sammen med stoffet. [2]
+> Aristoteles holder hånden flatt: Formen finnes i tingen, sammen med stoffet. *Hylomorfisme.* [2]
 
 > **MAJA** *(V.O.)*
 > Kunnskap bygges opp fra sansning og erfaring. [4]
@@ -200,7 +209,7 @@ nærbilder av hendene på tastaturet og av ansiktet hennes.)*
 **BILDE:** Maja skriver fort. Ved siden av PC-en ligger den gule
 overstrykningstusjen med korken på.
 
-## 8. EPILOG *(ca. 40 s)*
+## 8. EPILOG *(ca. 15 s)*
 
 **BILDE:** Majas rom, kveld. Maja ligger i senga og ser opp på de tretten
 gylne stjernene og gull-linjene mellom dem.
@@ -224,15 +233,18 @@ Opplevelser.)* [8]
 
 ## Lengde og produksjon
 
-Ca. 350 ord med replikker og fortellerstemme (talt 2026-11-18, etter
-faktasjekken), fordelt på 30 replikker og 24 BILDE-beskrivelser. Det blir rundt
-50 klipp, eller ca. 4,5 minutter. Finalen er kortere enn de andre episodene,
-fordi den fulle repetisjonsscenen (fjorten linjer, ca. 70 sekunder) bærer
-mye av den.
+Ca. **3 min 35 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
+ut fra antall ord og bilder med taletempoet fra episode 1 og 2 (se `README.md`).
+Det blir først nøyaktig når stemmene er tatt opp. Manuset har
+30 replikker (364 ord) og 23 BILDE-beskrivelser.
 
-Tre repetisjonslinjer er fortsatt lengre enn 15 ord: Locke (18), Descartes (16)
-og Kant (20). De står fast i tabellen i `episoder.md` og endres ikke i
-finalen alene. Vanlige replikker har høyst 15 ord.
+Repetisjonen har 14 linjer over 11 skissebilder. De elleve siste linjene
+ligger i scene 5, de tre første i scene 2–4. Der kan en linje være lengre enn 15
+ord, fordi den er fortellerstemme og kan fordeles over to klipp. Alle andre
+replikker har høyst 15 ord.
+
+Finalen er kortere enn de andre episodene med vilje. Den gjentar mer enn den
+forklarer.
 
 Ingen bilder har mer enn tre figurer. I skissebildene fra stua, balkongen og
 loftet er det to beboere og ingen Maja. Hun er fortellerstemmen.
@@ -257,10 +269,10 @@ loftet er det to beboere og ingen Maja. Hun er fortellerstemmen.
 2. **Majas svar:** Bygger på episode 2. Idéene og sansetingene som kopier
    (*Staten* VI–VII og X, 596a–598b), form og stoff (*Metafysikken* VII.3 og
    VII.8; *Fysikken* II.3, 194b23–26), kritikken av atskilte idéer
-   (*Metafysikken* I.9, 990a33–991b9), akt og potens (*Metafysikken* IX.6) og gestusene fra Raffaels *Skolen i Athen*. Se
-   kildene i `ep2-manus.md`. Appen anbefaler å bruke gestusene som ramme, men
-   å forklare form og stoff og akt og potens presist (debatten
-   `platon-vs-aristoteles`, `gradingAdvice`).
+   (*Metafysikken* I.9, 990a33–991b9), akt og potens (*Metafysikken* IX.6) og
+   gestusene fra Raffaels *Skolen i Athen*. Se kildene i `ep2-manus.md`. Appen
+   anbefaler å bruke gestusene som ramme, men å forklare form og stoff og akt og
+   potens presist (debatten `platon-vs-aristoteles`, `gradingAdvice`).
 3. **Anamnese:** Sjelen har sett idéene før fødselen, og å lære er å minnes
    dem (Platon, *Menon* 81c–d og 85c–86b; *Faidon* 72e–77a, særlig 75c–e for
    idéene). I *Menon* har sjelen sett «alle ting». Platons replikk i scene 3
@@ -289,10 +301,9 @@ loftet er det to beboere og ingen Maja. Hun er fortellerstemmen.
 6. **Skillet:** Minnepalasset er en teknikk. Anamnese er en lære om sjelen.
    At serien leker med likheten mellom dem, men skiller dem her, står i
    `seriebibel.md` og `design.md`.
-7. **Filosofradaren:** Appen har 80 filosofer (`content/philosophers/`, talt
-   2026-11-18). De tretten beboerne er blant dem. Kuhn er gjest og finnes
-   ikke i appen. Ingen nye stjerner kommer
-   til i denne episoden.
-8. **Appen:** Ex.phil-huben («Ex.phil & Studie» i menyen) og quizen
-   «Hvilken filosof ligner du på?» under «Opplevelser & Quiz» (`src/App.tsx`).
-   Huben lenker ikke selv til quizen.
+7. **Filosofradaren:** De tretten beboerne er blant filosofene i appen
+   (`content/philosophers/`). Kuhn er gjest og finnes ikke i appen. Ingen nye
+   stjerner kommer til i denne episoden.
+8. **Appen:** Ex.phil-huben («Ex.phil & Studie» i menyen) og quizen «Hvilken
+   filosof ligner du på?» under «Opplevelser & Quiz» (`src/App.tsx`). Huben
+   lenker ikke selv til quizen.

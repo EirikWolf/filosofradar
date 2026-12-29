@@ -3,7 +3,11 @@
 *Manus. Mål: 4–6 minutter. Figurer og regler: `docs/tegnefilm/seriebibel.md`.
 Skrevet etter skrivereglene i `docs/tegnefilm/episoder.md`: ett BILDE er én
 handling på 5–6 sekunder, én replikk per bilde, høyst tre figurer i bildet og
-stillestående kamera.*
+stillestående kamera. Rom, klær og gjenstander:
+`docs/tegnefilm/rom-og-rekvisitter.md`.*
+
+*(Status: til ekstern revisjon. Hva som er endret og hvorfor, står i
+`docs/tegnefilm/endringslogg.md`.)*
 
 **Hvordan manuset leses:**
 - **BILDE** er det seeren ser. Replikkene står under figurnavnet. *(V.O.)*
@@ -16,6 +20,9 @@ stillestående kamera.*
 - En replikk uten eget BILDE vises som et nærbilde av den som snakker, alene,
   i samme rom og lys som bildet før. Det er ett klipp per replikk.
 - *(Merknad: …)* er til produksjonen og skal ikke inn i bildet.
+- **INT.** er en scene inne, **EKST.** en scene ute.
+- *(Lyd: …)* er en lydeffekt. *(Navneskilt: …)* er navnet og rommet nede i
+  hjørnet første gang en beboer som episoden handler om, er i bildet.
 
 **Der vi slapp:** Kierkegaard, Sartre og de Beauvoir er borte. Det er tolv
 stjerner i taket. En hvit fjær dalte ned fra loftet (episode 6).
@@ -24,17 +31,28 @@ stjerner i taket. En hvit fjær dalte ned fra loftet (episode 6).
 
 ## 1. INT. LOFTET – MORGEN *(ca. 55 s)*
 
-**BILDE:** Et støvete, gult loft med skråtak og et stort takvindu. **POPPER**
-står ved vinduet med en notatblokk og setter en strek for hver svane som
-lander på takrenna utenfor. Alle er hvite.
+**TITTELKORT:** *Kollektivet. Loftet.*
 
-**BILDE:** Maja klatrer opp gjennom loftsluka.
+**BILDE:** Et støvete, gult loft med skråtak og et stort takvindu. **POPPER**
+står ved vinduet med en liten kikkert for øynene og ser på svanene på takrenna utenfor.
+Alle er hvite. *(Navneskilt: Popper · loftet.)*
+
+**BILDE (stillbilde):** En notatblokk med overskriften IKKE HVIT. Under er det
+ikke en eneste strek.
+
+**BILDE:** Maja klatrer opp gjennom loftsluka med telefonen mot øret.
 
 > **MAJA**
-> Hvorfor teller du svaner?
+> Vi sa fra, alle jentene. Nå har han sluttet å si *vennen*.
+
+**BILDE:** Maja legger telefonen i lomma og stiller seg ved siden av Popper ved
+vinduet.
+
+> **MAJA**
+> Hva leter du etter?
 
 > **POPPER**
-> Teorien min er at alle svaner er hvite. [1]
+> En som ikke er hvit. Teorien min er at alle svaner er hvite. [1] [2]
 
 > **MAJA**
 > Du har sett hundrevis. Da er den vel bevist?
@@ -43,7 +61,7 @@ lander på takrenna utenfor. Alle er hvite.
 > Nei. Ingen mengde hvite svaner kan bevise det. Den neste kan være svart. [1]
 
 > **POPPER**
-> Hver strek er et forsøk på å motbevise den. Ingen har lyktes ennå. [2] [4]
+> Derfor leter jeg. Jeg har ikke funnet noen ennå. [2] [4]
 
 > **MAJA**
 > Du prøver å motbevise din egen teori?
@@ -57,14 +75,15 @@ lander på takrenna utenfor. Alle er hvite.
 > **POPPER**
 > Nettopp. Det forbyr ingenting, så det kan aldri slå feil. [3]
 
-## 2. INT. LOFTET – MORGEN *(ca. 45 s)*
+## 2. INT. LOFTET – MORGEN *(ca. 30 s)*
 
 **BILDE:** En svart svane lander på takrenna mellom de hvite.
 
-**BILDE:** Popper slipper notatblokken og kaster armene i været.
+**BILDE:** Popper slipper kikkerten, så den henger i snora, og kaster armene i
+været.
 
 > **POPPER**
-> En svart! Teorien er motbevist!
+> En svart! Teorien er falsifisert! [2]
 
 > **MAJA**
 > Og det er du glad for?
@@ -73,7 +92,7 @@ lander på takrenna utenfor. Alle er hvite.
 > Nå vet jeg noe jeg ikke visste i går. Vi lærer av feilene. [4]
 
 > **MAJA**
-> Som tester i informatikken. De kan finne feil, aldri bevise at det ikke finnes flere. [5]
+> Som når vi tester kode. Testene finner feil, men beviser aldri at den er feilfri. [5]
 
 > **POPPER**
 > «Vår kunnskap kan bare være endelig, mens vår uvitenhet nødvendigvis må være uendelig.» [6]
@@ -81,19 +100,19 @@ lander på takrenna utenfor. Alle er hvite.
 > **MAJA**
 > Det kunne Sokrates ha sagt.
 
-## 3. INT. LOFTET – FORMIDDAG *(ca. 80 s)*
+## 3. INT. LOFTET – FORMIDDAG *(ca. 70 s)*
 
 **BILDE:** **KUHN** kommer opp gjennom loftsluka med en stor flyttekasse i
-armene.
+armene. *(Navneskilt: Kuhn · på besøk.)*
 
 > **KUHN**
 > Jeg låner loftet en stund. Én svart svane, sier du?
 
 > **KUHN**
-> Ute i laboratoriene ville de først trodd at målingen var feil. [7]
+> Ute i laboratoriene ville de først trodd at du så feil. [7]
 
 > **POPPER**
-> Klart. Mål igjen. Men bortforklarer de svanen, driver de dårlig vitenskap. [7]
+> Klart. Se en gang til. Men bortforklarer de svanen, driver de dårlig vitenskap. [7]
 
 > **KUHN**
 > Du sier hvordan forskere bør jobbe. Jeg ser på hvordan de faktisk jobber. [8]
@@ -101,16 +120,22 @@ armene.
 **BILDE:** Kuhn åpner flyttekassen og løfter ut et messingteleskop.
 
 > **KUHN**
-> Mesteparten av tiden løser de puslespill innenfor ett felles bilde. Et paradigme. [9]
+> Mesteparten av tiden løser de puslespill. Det er *normalvitenskap*. [9]
 
 > **KUHN**
+> Alle ser på verden med det samme bildet. Et *paradigme*. [9]
+
+**BILDE (stillbilde):** Et nesten ferdig puslespill av en stjernehimmel. Én brikke
+passer ikke i det siste hullet.
+
+> **KUHN** *(V.O.)*
 > Så hoper avvikene seg opp. Det blir krise. [10]
 
 > **KUHN**
 > Og når et nytt bilde står klart, bytter man ut det gamle. [10]
 
-**BILDE:** Kuhn har stilt teleskopet på et stativ midt på loftet. Over det
-henger en modell av solsystemet med sola i midten.
+**BILDE:** Teleskopet står på et stativ under takvinduet. Til høyre for det
+står en modell av solsystemet med sola i midten.
 
 > **KUHN**
 > Før sto jorda i midten. Etter Kopernikus står sola der. [11]
@@ -132,33 +157,34 @@ henger en modell av solsystemet med sola i midten.
 > **KUHN**
 > Den løser flere gåter. Men nærmere sannheten? Der er vi uenige. [12]
 
-## 4. INT. LOFTET – KVELD *(ca. 35 s)*
+## 4. INT. LOFTET – KVELD *(ca. 25 s)*
 
-**BILDE:** Maja sitter på en flyttekasse. Popper og Kuhn sitter på hver sin
+**BILDE:** Maja sitter på flyttekassen. Popper og Kuhn sitter på hver sin
 side av teleskopet.
 
 *(Merknad: Her forklarer Maja med egne ord. Det er det som gjør at rommet
 tømmes.)*
 
 > **MAJA**
-> Popper: En teori må kunne motbevises. Tusen hvite svaner beviser ingenting, én svart motbeviser. [1] [2] [3]
+> Popper sier at en teori må kunne falsifiseres. Én svart svane er nok. [1] [2] [3]
 
 > **MAJA**
 > Han sier hvordan vitenskap bør drives. [8]
 
 > **MAJA**
-> Kuhn: Til vanlig løser forskerne puslespill i et paradigme. [9]
+> Kuhn sier hva forskerne faktisk gjør. De løser puslespill i et paradigme. [8] [9]
 
 > **MAJA**
-> Hoper avvikene seg opp, kommer krise og paradigmeskifte. Han beskriver hvordan det faktisk skjer. [8] [10]
+> Helt til avvikene hoper seg opp. Da kommer krisen, og så et paradigmeskifte. [10]
 
 **BILDE:** Popper rekker Kuhn hånden. Kuhn tar den.
 
-## 5. REPETISJONSSCENEN – NATT *(ca. 85 s)*
+## 5. REPETISJONSSCENEN – NATT *(ca. 60 s)*
 
-*(Merknad: Fra denne episoden går scenen i raskere tempo. Hvert skissebilde
-står bare så lenge linja varer, og de to linjene i stua og på loftet deler
-bilde.)*
+*(Merknad: Rommene fra episode 1–5 sies i kortform, som i episode 6: rommet og navnet,
+og så halvannet sekund stille mens bildet står. Loftstrappa, balkongen og loftet har hele
+linja. Skissebildene står bare så lenge linja og pausen varer. De to linjene i stua, på
+balkongen og på loftet deler bilde.)*
 
 **BILDE:** Maja ligger i senga med lukkede øyne. Bildet skifter til
 skissestilen med gull-linjer.
@@ -166,59 +192,55 @@ skissestilen med gull-linjer.
 **BILDE (skisse):** Gangen. Skohylla med leirbegeret.
 
 > **MAJA** *(V.O., rolig)*
-> Gangen. Sokrates. *Innrøm at du ikke vet, og spør hva ordene betyr.*
+> Gangen. Sokrates.
 
 **BILDE (skisse):** Kjelleren. Notatboka på trappa og skyggen av en sirkel på
 muren.
 
 > **MAJA** *(V.O.)*
-> Kjelleren. Platon. *Skyggene er kopier, idéene er det virkelige. Å lære er
-> å minnes.*
+> Kjelleren. Platon.
 
-**BILDE (skisse):** Kjøkkenet. Vedøksa ved ovnen.
-
-> **MAJA** *(V.O.)*
-> Kjøkkenet. Aristoteles. *Formen sitter i tingen, alt har et formål, og dyd
-> er middelveien.*
-
-**BILDE (skisse):** Stua. Morgenkåpen på sofaen og blåbærspannet på bordet.
+**BILDE (skisse):** Kjøkkenet. En flat hånd på arbeidsbordet og vedøksa ved
+ovnen.
 
 > **MAJA** *(V.O.)*
-> Stua. Hobbes. *Uten husformann blir det alles krig mot alle.*
+> Kjøkkenet. Aristoteles.
+
+**BILDE (skisse):** Stua. Den beige strikkejakka på sofaen, blåbærspannet på
+bordet og vaskelista på veggen over.
 
 > **MAJA** *(V.O.)*
-> Locke. *Det jeg har plukket og laget selv, er mitt, og en husformann som
-> misbruker makten, kan avsettes.*
+> Stua. Hobbes.
+
+> **MAJA** *(V.O.)*
+> Locke.
 
 **BILDE (skisse):** Hybelen. En bokstabel og en blyant.
 
 > **MAJA** *(V.O.)*
-> Hybelen. Wollstonecraft. *Fornuften har ikke kjønn, så kontrakten må gjelde
-> hele huset.*
+> Hybelen. Wollstonecraft.
 
 **BILDE (skisse):** Fyrrommet. Voksbiten på nattbordet.
 
 > **MAJA** *(V.O.)*
-> Fyrrommet. Descartes. *Jeg kan tvile på alt, men ikke på at jeg tviler.
-> Altså finnes jeg.*
+> Fyrrommet. Descartes.
 
 **BILDE (skisse):** Spillrommet. To biljardkuler like ved hverandre.
 
 > **MAJA** *(V.O.)*
-> Spillrommet. Hume. *Jeg ser kula treffe, men aldri årsaken. Årsak er en
-> vane i hodet.*
+> Spillrommet. Hume.
 
-**BILDE (skisse):** Andre etasje. Skiltet på døra og lommeuret på pulten.
+**BILDE (skisse):** Andre etasje. Skiltet på den hvite døra, og lommeuret
+hengende på dørhåndtaket.
 
 > **MAJA** *(V.O.)*
-> Andre etasje. Kant. *Gjør bare det du kan ville at alle gjorde, og bruk
-> aldri noen bare som et middel.*
+> Andre etasje. Kant.
 
 **BILDE (skisse):** Loftstrappa. Tre avsatser med et manus på hver.
 
 > **MAJA** *(V.O.)*
-> Loftstrappa. Kierkegaard. *Tre trinn: nytelse, plikt og tro. Angst er
-> frihetens svimmelhet.*
+> Loftstrappa. Kierkegaard. *Tre trinn: nytelse, forpliktelse og tro. Angst
+> er frihetens svimmelhet.*
 
 **BILDE (skisse):** Arkbalkongen. Det lille kafébordet med to kopper.
 
@@ -237,7 +259,7 @@ takvinduet.
 > **MAJA** *(V.O.)*
 > Kuhn. *Til slutt bytter man ut hele loftet: paradigmeskifte.*
 
-## 6. INT. HUSET – MORGEN *(ca. 30 s)*
+## 6. INT. HUSET – MORGEN *(ca. 10 s)*
 
 **BILDE:** Maja våkner og ser opp i skråtaket. Der er det nå tretten gylne
 stjerner.
@@ -245,12 +267,13 @@ stjerner.
 **BILDE:** To nye gull-linjer tegner seg, fra Sokrates og Kant til den nye
 stjernen, Popper. [13]
 
-**BILDE:** Loftet står tomt. En svart fjær ligger på gulvet under takvinduet.
+**BILDE:** Kuhn bærer flyttekassen ned loftstrappa. Solsystemmodellen stikker opp
+av den.
 
-**BILDE:** Kuhn bærer flyttekassene ned loftstrappa. Teleskopet blir stående
-igjen på loftet.
+**BILDE:** Loftet står tomt. En svart fjær ligger på gulvet, og teleskopet står
+igjen under takvinduet.
 
-## 7. INT. HUSET – KVELD *(ca. 40 s)*
+## 7. INT. HUSET – KVELD *(ca. 20 s)*
 
 **BILDE:** Gangen. Maja kommer inn ytterdøra. Skohylla er tom, bortsett fra
 leirbegeret.
@@ -272,8 +295,9 @@ overstrykningstusj.
 **BILDE:** Maja ligger i senga og ser opp i skråtaket. De tretten stjernene
 lyser.
 
-**BILDE:** Gull-linjene lyser sterkere. Stjernene og linjene danner sammen
-omrisset av huset: taket, etasjene og kjellertrappa.
+**BILDE (tegnes i etterarbeidet):** Gull-linjene lyser sterkere. Så tegner en ny,
+tynn strek seg rundt de tretten stjernene, og vi ser omrisset av huset med tak,
+etasjer og kjeller. Hver stjerne står der beboeren bodde.
 
 **SVART. TEKST:** *Siste episode: Eksamen.*
 
@@ -281,38 +305,35 @@ omrisset av huset: taket, etasjene og kjellertrappa.
 
 ## Lengde og produksjon
 
-Ca. 505 ord med replikker og fortellerstemme (talt 2026-11-18, etter
-faktasjekken), fordelt på 49 replikker og 32 BILDE-beskrivelser. Det blir rundt
-70 klipp, eller ca. 5,5–6 minutter. Repetisjonsscenen har fjorten linjer og
-elleve skissebilder (elleve rom, der stua, balkongen og loftet har to linjer
-hver på samme bilde). I raskere tempo tar den ca. 85 sekunder.
+Ca. **4 min 30 s**, som er summen av sceneoverskriftene. Tallet er et anslag, regnet
+ut fra antall ord og bilder med taletempoet fra episode 1 og 2 (se `README.md`).
+Det blir først nøyaktig når stemmene er tatt opp. Manuset har
+51 replikker (415 ord) og 34 BILDE-beskrivelser.
 
-Tre repetisjonslinjer er fortsatt lengre enn 15 ord: Locke (18), Descartes (16)
-og Kant (20). Alle står fast i tabellen i `episoder.md`. Vanlige replikker har
-høyst 15 ord.
-
-Poppers repetisjonslinje er utvidet til *Én svart svane er nok til å motbevise
-at alle er hvite.* Linja sier nå hva som motbevises. Den er rettet i tabellen
-i `episoder.md`, siden dette er første gang den brukes.
+Repetisjonen har 14 linjer over 11 skissebilder. Der kan en linje være lengre enn 15
+ord, fordi den er fortellerstemme og kan fordeles over to klipp. Alle andre
+replikker har høyst 15 ord.
 
 Ingen bilder har mer enn tre figurer. På loftet er det Maja, Popper og Kuhn.
 
 **Nye figurer som trenger figurark:**
 - **Popper:** eldre, slank mann med høy panne, runde briller og tynt grått
-  hår. Grå strikkevest over skjorte, og en liten notatblokk med blyant.
+  hår. Grå strikkevest over skjorte, og en liten, svart kikkert.
 - **Kuhn:** mann i førtiårene, kraftig bygd, briller med mørk innfatning,
   lys skjorte med oppbrettede ermer.
 
 **Rekvisitter som må beskrives konkret i produksjonen:**
 - Svanene: store, hvite svaner med oransje nebb, på rad på en takrenne av
   sink. Den svarte svanen har rødt nebb.
-- Flyttekassene: store, brune pappesker med tape over lokket.
+- Flyttekassen: én stor, brun pappeske. Kuhn har den med opp i scene 3 og ned igjen i
+  scene 6.
 - Teleskopet: et langt messingteleskop på et stativ av mørkt tre.
 - Solsystemmodellen: en messingmodell med kuler på tynne armer, sola som en
   gul kule i midten.
 - Den svarte fjæra: én lang, blanksvart svanefjær.
-- Stjernene i siste bilde: de tretten stjernene står der rommene ligger i
-  huset, slik at gull-linjene tegner husets omriss.
+- Kikkerten til Popper: liten og svart, i en snor rundt halsen.
+- Stjernene i siste bilde: de tretten stjernene står etter stjernekartet i
+  `rom-og-rekvisitter.md`. Omrisset er en egen strek, ikke gull-linjene.
 
 ## Kilder
 
@@ -321,16 +342,17 @@ Ingen bilder har mer enn tre figurer. På loftet er det Maja, Popper og Kuhn.
    Logic of Scientific Discovery*, 1934/1959, kap. 1, § 1). Appen:
    `popper.json`, «Falsifikasjon».
 2. **Asymmetrien:** Allmenne påstander kan aldri verifiseres, men de kan
-   falsifiseres. Én motforekomst er nok, logisk sett (*Logic*, § 6). Som
-   metode krever Popper likevel en reproduserbar effekt før en teori regnes
-   som falsifisert (§ 22). Appen:
-   debatten `popper-vs-kuhn`, `keyArguments`, og flervalgsspørsmålet om
+   falsifiseres. Én motforekomst er nok, logisk sett (*Logic*, § 6). Popper
+   leter derfor etter motforekomsten. Han teller ikke de hvite svanene, for å
+   samle bekreftelser er nettopp det han advarer mot. Som metode krever Popper
+   likevel en reproduserbar effekt før en teori regnes som falsifisert (§ 22).
+   Appen: debatten `popper-vs-kuhn`, `keyArguments`, og flervalgsspørsmålet om
    asymmetrien.
-3. **Demarkasjon:** En teori som ingen tenkelig hendelse kan motbevise, er
-   ikke vitenskapelig. En god teori *forbyr* noe. Astrologien er Poppers eget
-   eksempel på det motsatte (*Conjectures and Refutations*, 1963, kap. 1).
-   Teorien må være *falsifiserbar*, ikke falsk. Det er appens eksamensfelle
-   (`exphilData.ts`, Popper, `commonPitfall`).
+3. **Demarkasjon (avgrensning):** En teori som ingen tenkelig hendelse kan
+   motbevise, er ikke vitenskapelig. En god teori *forbyr* noe. Astrologien er
+   Poppers eget eksempel på det motsatte (*Conjectures and Refutations*, 1963,
+   kap. 1). Teorien må være *falsifiserbar*, ikke falsk. Det er appens
+   eksamensfelle (`exphilData.ts`, Popper, `commonPitfall`).
 4. **Å lære av feil:** Kunnskap vokser gjennom formodninger og forsøk på å
    gjendrive dem (*Conjectures and Refutations*, forordet og kap. 1).
 5. **Testing:** «Program testing can be used to show the presence of bugs,
@@ -339,7 +361,8 @@ Ingen bilder har mer enn tre figurer. På loftet er det Maja, Popper og Kuhn.
    på NATO-konferansen i Roma i 1969. Maja sier det med egne ord.
 6. **Sitatet:** «our knowledge can be only finite, while our ignorance must
    necessarily be infinite» (*Conjectures and Refutations*, innledningen,
-   «On the Sources of Knowledge and of Ignorance», avsnitt XVI, tese 10).
+   «On the Sources of Knowledge and of Ignorance», avsnitt XVI, tese 10. I
+   foredraget fra 1960 er det tese 9 i samme avsnitt).
    Oversettelsen er appens, se `popper.json`, feltet `quote`. I avsnitt X av
    samme tekst knytter Popper visdom til Sokrates i *Apologien*: å være klar
    over hvor lite man vet.
@@ -369,13 +392,14 @@ Ingen bilder har mer enn tre figurer. På loftet er det Maja, Popper og Kuhn.
     og *Structure* kap. X: Etter en revolusjon arbeider forskerne i en annen
     verden. Appen: debatten `popper-vs-kuhn`, `classicExample`. Teleskopet er
     vårt bilde. Kopernikus (1543) hadde ikke teleskop.
-12. **Uenigheten om sannhet:** Popper mente at vitenskapen nærmer seg
-    sannheten (*sannhetsnærhet*, *Conjectures* kap. 10). Kuhn mente at
-    vitenskapen gjør fremskritt ved å løse stadig flere gåter, men tvilte på
-    at fremskrittet kan måles mot en sannhet utenfor paradigmene (*Structure*, kap. XIII og etterordet; Lakatos og
-    Musgrave (red.), *Criticism and the Growth of Knowledge*, 1970). Appen:
-    debatten `popper-vs-kuhn`, Kuhns `vulnerabilities`.
-13. **Gull-linjene:** Følger `influencedBy` i `popper.json`: Kant og
-    Sokrates. Ingen av de andre i huset har Popper i lista. Det blir to
-    linjer. Kuhn får ingen stjerne, fordi han ikke finnes som filosof i appen
-    (se `seriebibel.md`).
+12. **Uenigheten om sannhet:** Popper mente at vitenskapen nærmer seg sannheten
+    (*sannhetsnærhet*, *Conjectures* kap. 10). Kuhn mente at vitenskapen gjør
+    fremskritt ved å løse stadig flere gåter, men tvilte på at fremskrittet kan
+    måles mot en sannhet utenfor paradigmene (*Structure*, kap. XIII og
+    etterordet; Lakatos og Musgrave (red.), *Criticism and the Growth of
+    Knowledge*, 1970). Appen: debatten `popper-vs-kuhn`, Kuhns
+    `vulnerabilities`.
+13. **Gull-linjene:** Følger `influencedBy` i `popper.json`: Kant og Sokrates.
+    Ingen av de andre i huset har Popper i lista. Det blir to linjer. Kuhn får
+    ingen stjerne, fordi han ikke finnes som filosof i appen (se
+    `seriebibel.md`).

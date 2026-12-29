@@ -1,7 +1,8 @@
 # Episodeoversikt: «Kollektivet»
 
-*8 episoder à 4–6 minutter. Figurer, rom og regler står i
-`docs/tegnefilm/seriebibel.md`.*
+*8 episoder à 4–6 minutter. Figurer og regler står i
+`docs/tegnefilm/seriebibel.md`, rom og gjenstander i
+`docs/tegnefilm/rom-og-rekvisitter.md`.*
 
 Hver episode har samme oppbygning:
 
@@ -9,8 +10,8 @@ Hver episode har samme oppbygning:
    sammen.
 2. **Maja forklarer** (ca. 30 s): hun sier idéen med egne ord. Det er det som
    gjør at rommet tømmes.
-3. **Repetisjonsscenen** (ca. 20 s i episode 1, og vokser til drøye ett
-   minutt i episode 8): Maja går ruten gjennom huset med lukkede øyne og sier
+3. **Repetisjonsscenen** (ca. 20 s i episode 1, og vokser til ca. 75 s
+   i episode 5): Maja går ruten gjennom huset med lukkede øyne og sier
    én linje per rom.
 4. **Morgenen etter** (ca. 15 s): rommet står tomt med én ting igjen, og det
    har kommet en ny stjerne i taket.
@@ -37,8 +38,10 @@ episode 2 skrives manusene etter disse reglene:
 5. **Rekvisitter beskrives konkret:** materiale, form og størrelse. «Figurer
    av papp» ble en tredimensjonal lekehest. Skriv heller «en flat, papirtynn
    silhuett av brun papp».
-6. **Tekst i bildet holdes kort** (skilt, lapper, overskrifter). Den legges
-   inn i etterarbeidet, fordi modellen skriver tull.
+6. **Tekst i bildet holdes kort** (skilt, lapper, overskrifter). Videomodellen
+   skriver tull, så tekst i bilder med bevegelse legges inn i etterarbeidet. I
+   stillbilder kan bildemodellen skrive noen få ord. De leses bokstav for bokstav
+   før bildet brukes, og er noe feil, legges teksten inn i etterarbeidet.
 7. **Beskriv det som skal være der.** Et bilde som sier hva som *ikke* skal
    vises, får ofte nettopp det med.
 
@@ -47,7 +50,18 @@ episode 2 skrives manusene etter disse reglene:
 Linjene er Majas oppsummeringer og skrives i kursiv. Noen av dem gjengir
 filosofens egne formuleringer. Da står kilden i høyre kolonne, slik at ingen
 tror at et ekte sitat er Majas påfunn, eller omvendt. Linjene er like hver
-gang, så seeren lærer dem utenat.
+gang, så seeren lærer dem utenat. Derfor spilles hver linje inn én gang, og hvert
+skissebilde lages én gang og brukes i alle episodene etter.
+
+**Kortform i episode 6 og 7.** Der sier Maja bare rommet og navnet for de eldste
+rommene, for eksempel *Gangen. Sokrates.* Så er det stille i halvannet sekund, og seeren kan
+svare selv. Hele linja sies for rommene fra episoden og den forrige: i episode 6 fra
+kjøkkenet, andre etasje, loftstrappa og balkongen, og i episode 7 fra loftstrappa,
+balkongen og loftet. I episode 8 sies alle linjene helt ut. Kortformene spilles
+også inn én gang.
+
+Unntaket er Aristoteles. Maja forstår ham først i episode 5. I episode 2–4 sier hun
+*Formen sitter i pizzaen.* «Den skal jeg tenke mer på.»
 
 | Rom | Beboer | Linje | Egen formulering hos filosofen? |
 |---|---|---|---|
@@ -56,11 +70,11 @@ gang, så seeren lærer dem utenat.
 | Kjøkkenet | Aristoteles | *Formen sitter i tingen, alt har et formål, og dyd er middelveien.* | Nei |
 | Stua | Hobbes | *Uten husformann blir det alles krig mot alle.* | «Alles krig mot alle» oversetter *bellum omnium contra omnes* (*De Cive*, forordet) |
 | Stua | Locke | *Det jeg har plukket og laget selv, er mitt, og en husformann som misbruker makten, kan avsettes.* | Nei |
-| Hybelen | Wollstonecraft | *Fornuften har ikke kjønn, så kontrakten må gjelde hele huset.* | Nei |
+| Hybelen | Wollstonecraft | *Fornuften har ikke kjønn, så både utdanning og kontrakt må gjelde hele huset.* | Nei |
 | Fyrrommet | Descartes | *Jeg kan tvile på alt, men ikke på at jeg tviler. Altså finnes jeg.* | Siste del gjengir *je pense, donc je suis* (*Discours*, del 4) |
-| Spillrommet | Hume | *Jeg ser kula treffe, men aldri årsaken. Årsak er en vane i hodet.* | Nei |
-| 2. etasje | Kant | *Gjør bare det du kan ville at alle gjorde, og bruk aldri noen bare som et middel.* | Fritt etter *Grunnleggingen* (1785), 4:421 og 4:429 |
-| Loftstrappa | Kierkegaard | *Tre trinn: nytelse, plikt og tro. Angst er frihetens svimmelhet.* | «Frihetens svimmelhet» er Kierkegaards uttrykk (*Begrebet Angest*, 1844) |
+| Spillrommet | Hume | *Jeg ser kula treffe, men aldri kraften. At den andre ruller, venter jeg av vane.* | Nei. Bygd på *Enquiry* seksjon V og VII. «Kraften», ikke «årsaken»: Hume benekter ikke at årsaker finnes |
+| 2. etasje | Kant | *Følg bare regler du kan ville som lov for alle. Bruk aldri noen bare som et middel.* | Fritt etter *Grunnleggingen* (1785), 4:421 og 4:429 |
+| Loftstrappa | Kierkegaard | *Tre trinn: nytelse, forpliktelse og tro. Angst er frihetens svimmelhet.* | «Frihetens svimmelhet» er Kierkegaards uttrykk (*Begrebet Angest*, 1844) |
 | Arkbalkongen | Sartre | *Vi er dømt til å være frie.* | Sartres eget uttrykk (*Eksistensialismen er en humanisme*, 1946) |
 | Arkbalkongen | de Beauvoir | *Men noen situasjoner gjør friheten trang.* | Nei |
 | Loftet | Popper | *Én svart svane er nok til å motbevise at alle er hvite.* | Nei. Svaneeksempelet er eldre (J. S. Mill, 1843), men Popper gjorde det kjent |
@@ -88,10 +102,9 @@ gang, så seeren lærer dem utenat.
 - **Rom:** kjelleren og kjøkkenet. **Beboere:** Platon og Aristoteles.
 - **Konflikt:** Maja skal lage pizza til innflyttingsfesten. Platon mener den
   perfekte pizzaen ikke kan bakes, fordi ingen pizza er en perfekt sirkel og
-  den perfekte sirkelen bare finnes som idé. Aristoteles mener at formen sitter
-  i deigen: en deigklump er en pizza *i potens*, og den blir det når den
-  realiseres. Gjennom hele episoden peker Platon opp kjellertrappa, og
-  Aristoteles holder hånden flatt ned mot kjøkkenbenken. Til slutt ser Maja
+  den perfekte sirkelen bare finnes som idé. Aristoteles mener at formen sitter i pizzaen selv: en
+  deigklump er en pizza *i potens*, og den blir det når den realiseres. Gjennom hele episoden peker Platon opp kjellertrappa, og
+  Aristoteles holder hånden flatt ned mot arbeidsbordet. Til slutt ser Maja
   gestusene fra Raffaels *Skolen i Athen* framfor seg.
 - **Pensum:** to-verdenslæren mot hylomorfisme, form og stoff, akt og
   potens, sirkelen som eksempel og marmorstatuen (her: deigen).
@@ -111,9 +124,10 @@ gang, så seeren lærer dem utenat.
   husmøte. En husformann som krenker beboernes rettigheter, har brutt
   kontrakten og kan avsettes. Hobbes protesterer: ingen kan avsette
   husformannen, men han vil gjerne forsvare seg selv hvis hun går løs på ham.
-  Midt i avstemningen banker Wollstonecraft på. Hun sto ikke på listen over
-  dem som fikk stemme, og påpeker at en kontrakt som utelater halve huset,
-  ikke kan være rettferdig.
+  Midt i avstemningen banker Wollstonecraft på. Til slutt avsettes
+  Maja med tre mot én, og hun stemmer selv for. Wollstonecraft
+  sto ikke på vaskelista, og hun sier at et hus som holder noen utenfor på grunn
+  av kjønn, ikke er rettferdig.
 - **Lockes yoghurt:** Han har plukket blåbær i Marka, der ingen eier bærene,
   og laget sin egen yoghurt. Arbeidet hans gjorde bærene til hans, og han
   skriver navnet sitt på boksen.
@@ -122,8 +136,7 @@ gang, så seeren lærer dem utenat.
   opprørsrett og Wollstonecrafts krav om lik fornuft og lik utdanning.
 - **Eksamensfelle:** Hobbes avviser retten til å avsette suverenen, men ikke
   retten til å forsvare sitt eget liv. Locke ser opprørsretten som en
-  nødventil. Appen sa tidligere at Hobbes avviser opprørsrett «totalt». Det er
-  rettet 17.11.2026 (se `design.md`).
+  nødventil.
 - **Forsvinner:** Hobbes, Locke og Wollstonecraft. Igjen blir vaskelista med
   underskriftene og bokstabelen på hybelpulten.
 - **I appen:** Ex.phil-debatten «Hobbes vs. Locke: Hvorfor trenger vi en stat?».
@@ -143,8 +156,8 @@ gang, så seeren lærer dem utenat.
     og så var yoghurten borte. Hume er overbevist om at det var Kant, fordi
     vanen sier det. Men selve årsaken så ingen, og han innrømmer gladelig at
     han ikke kan bevise det med fornuften.
-- **Løsning:** Maja innser at hun spiste yoghurten selv mens hun pugget, og at
-  hun ikke husker det. Det er en vits, og samtidig et frø til slutten: hun
+- **Løsning:** Skjea har klirret i veska hennes siden første scene. Maja innser at
+  hun spiste yoghurten selv mens hun pugget, og at hun ikke husker det. Det er en vits, og samtidig et frø til slutten: hun
   husker ikke det hun gjør uten å tenke.
 - **Pensum:** rasjonalisme mot empirisme, metodisk tvil, *cogito*,
   voksstykket, kopiprinsippet (inntrykk og idéer), kritikk av årsaksbegrepet,
@@ -167,10 +180,11 @@ gang, så seeren lærer dem utenat.
   passer en, kan ikke bli lov for alle uten å oppheve seg selv. Aristoteles
   spør ikke hva plikten er, men hva slags person han bør være. Mot ligger midt
   mellom å gjemme seg (feighet) og å storme ut og utfordre naboen til slåsskamp
-  (dumdristighet). Til slutt går han selv ut og tilbyr å betale. Maja nevner i
-  én replikk at Kant i 1797 forsvarte et enda verre tilfelle, en morder ved
-  døren (et eksempel fra Benjamin Constant), så seeren kjenner det igjen fra
-  pensum.
+  (dumdristighet). Til slutt går han selv ut og tilbyr å betale. Etterpå spør Maja
+  Kant hva han ville gjort med en morder ved døren (et eksempel fra Benjamin
+  Constant). Ved vedovnen forklarer Aristoteles at øksa er til for å hogge, og
+  mennesket til for å bruke fornuften godt. Det svarer på «Perfekt til hva?» fra
+  episode 2.
 - **Pensum:** det kategoriske imperativ (universaliserbarhet og
   humanitetsformuleringen), den gode vilje, morderen ved døren, den gylne
   middelvei og *phronesis*. Spørsmålet *hva er min plikt?* mot *hva slags
@@ -193,8 +207,8 @@ gang, så seeren lærer dem utenat.
     situasjon, og situasjonen kan gjøre den trang, og ulikt for ulike
     mennesker. Sjefen på kafeen kaller bare jentene «vennen».
   - **Kierkegaard** sitter i loftstrappa og ser Maja velge mellom fest
-    (nederste avsats), eksamenslesing (midterste) og noe hun ikke kan bevise,
-    men må velge selv (øverste). Når hun ser ned trappa, blir hun svimmel. Det
+    (nederste avsats), eksamenslesing, som hun har lovet seg selv (midterste), og
+    noe hun ikke kan bevise (øverste). Hun velger lesingen. Når hun ser ned trappa, blir hun svimmel. Det
     er ikke avsatsen som gjør det, men at hun ser alt hun kan velge. Det er
     angsten.
 - **Pensum:** eksistensen går forut for essensen, ond tro, kelneren, situert
@@ -211,10 +225,10 @@ gang, så seeren lærer dem utenat.
 
 - **Rom:** loftet. **Beboer:** Popper, med Kuhn som gjest.
 - **Konflikt:** Popper har teorien om at alle svaner er hvite, og takrenna
-  utenfor loftet er full av hvite svaner. Han prøver å motbevise teorien hver dag, og
-  blir ellevill når en svart svane lander i takrenna. Maja kjenner det igjen fra
+  utenfor loftet er full av hvite svaner. Han leter hver dag etter en svane som ikke er hvit,
+  og blir ellevill når en svart lander i takrenna. Maja kjenner det igjen fra
   informatikken: tester kan vise at programmet har en feil, men aldri bevise at
-  det er feilfritt. Så kommer Kuhn på besøk med flyttekasser. Han bygger ikke
+  det er feilfritt. Så kommer Kuhn på besøk med en flyttekasse. Han bygger ikke
   ut Poppers loft, han gjør det om til et observatorium med teleskop. Etterpå
   kan ingen lenger se loftet slik det var.
 - **Pensum:** falsifikasjon, avgrensning mellom vitenskap og ikke-vitenskap,
@@ -225,8 +239,8 @@ gang, så seeren lærer dem utenat.
 - **Forsvinner:** Popper. Igjen ligger en svart fjær. Kuhn drar med kassene
   sine, men teleskopet blir stående.
 - **Cliffhanger:** Huset er tomt. Det er kvelden før eksamen, og Maja får
-  panikk. Hun ligger i senga og ser opp. Stjernene i taket danner et mønster
-  hun ikke har sett før: omrisset av huset. Kutt.
+  panikk. Hun ligger i senga og ser opp. En ny strek tegner seg rundt
+  stjernene i taket: omrisset av huset. Kutt.
 - **I appen:** Ex.phil-debatten «Popper vs. Kuhn».
 - Fullt manus: `docs/tegnefilm/ep7-manus.md`.
 
@@ -239,8 +253,8 @@ gang, så seeren lærer dem utenat.
   ruten. Alle beboerne er tilbake, nå med skissepreg og gull-linjer fordi de er
   hukommelse.
 - **Skillet:** I kjelleren sier Platon at å lære er å minnes. På kjøkkenet
-  retter Aristoteles ham. Platon mente at sjelen husker idéene den så før
-  fødselen. Det Maja gjør nå, er noe annet: hun husker fordi hun har *steder* å
+  sier Aristoteles ham imot: Maja er født med evnen til å lære, ikke med
+  kunnskapen. Det hun gjør nå, er noe annet enn Platons minne fra før fødselen: hun husker fordi hun har *steder* å
   henge idéene på. Det er en teknikk, og Aristoteles skrev selv om den.
 - **Vendingen:** Huset var hennes eget minnepalass. Hun åpner øynene og
   skriver.
