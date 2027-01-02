@@ -60,7 +60,7 @@ ligger i senga under dyna. På nattbordet ligger en hel, kantet bit bivoks.
 > **MAJA**
 > Noen har spist yoghurten.
 
-> **DESCARTES**
+> **DESCARTES** *(undrende)*
 > Har noen spist den? Var det noen yoghurt? Finnes kjøleskapet?
 
 > **MAJA**
@@ -77,7 +77,7 @@ ligger i senga under dyna. På nattbordet ligger en hel, kantet bit bivoks.
 > **DESCARTES**
 > Kanskje du drømmer nå. Drømmer føles like ekte. [1]
 
-> **DESCARTES**
+> **DESCARTES** *(engstelig)*
 > Kanskje en ond ånd lurer oss begge, hele tiden. [1]
 
 **BILDE (skisse, stillbilde):** Et hus viskes ut, fra taket og nedover. Til slutt
@@ -124,7 +124,7 @@ skarpe kanter, og den samme biten som en myk, rund klump.
 
 **BILDE:** Descartes legger seg ned igjen og trekker dyna over hodet.
 
-> **DESCARTES**
+> **DESCARTES** *(tørt)*
 > Kom tilbake når du har et fundament.
 
 ## 3. INT. SPILLROMMET – ETTERMIDDAG *(ca. 90 s)*
@@ -132,7 +132,7 @@ skarpe kanter, og den samme biten som en myk, rund klump.
 **BILDE:** Et rom med filtgrønt biljardbord. **HUME** står ved bordet med en
 kø i den ene hånden og en kanelbolle i den andre. *(Navneskilt: Hume · spillrommet.)*
 
-> **HUME**
+> **HUME** *(glad)*
 > Maja! Vil du ha en bolle?
 
 > **MAJA**
@@ -237,7 +237,7 @@ skuldrene og voksbiten i hånden.
 > **DESCARTES**
 > Jeg stoler på fornuften. [8]
 
-> **HUME**
+> **HUME** *(lite smil)*
 > Og den har ikke funnet yoghurten ennå. [8]
 
 ## 5. INT. MAJAS ROM – KVELD *(ca. 15 s)*
@@ -305,10 +305,10 @@ tømmes.)*
 
 **BILDE:** Descartes tar bollen.
 
-> **DESCARTES**
+> **DESCARTES** *(tørt)*
 > Jeg tviler på at den er god.
 
-> **HUME**
+> **HUME** *(glad)*
 > Smak, så får du et inntrykk.
 
 ## 7. REPETISJONSSCENEN – NATT *(ca. 60 s)*
