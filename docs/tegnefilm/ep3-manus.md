@@ -42,13 +42,13 @@ helga. Øverst står en kjele med brent grøt.
 **BILDE:** **HOBBES** står i døråpningen i beige strikkejakke. Han holder et
 krus tett inntil brystet og ser seg over skulderen. *(Navneskilt: Hobbes · stua.)*
 
-> **HOBBES**
+> **HOBBES** *(engstelig)*
 > Ser du? Slik blir det når ingen bestemmer. Naturtilstanden. [1]
 
 > **MAJA**
 > Det er oppvask.
 
-> **HOBBES**
+> **HOBBES** *(engstelig)*
 > Det begynner alltid med oppvask. Uten en husformann blir det alles krig mot alle. [1]
 
 ## 2. INT. STUA – FORMIDDAG – HUSMØTE *(ca. 60 s)*
@@ -60,19 +60,19 @@ VASKELISTA. *(Navneskilt: Locke · stua.)*
 > **HOBBES**
 > Vi er like nok til å skade hverandre. Selv den svakeste kan felle den sterkeste. [2]
 
-> **HOBBES**
+> **HOBBES** *(engstelig)*
 > Derfor stoler ingen på noen. Alle prøver å slå til først. [2]
 
 > **HOBBES**
 > Uten en felles makt blir livet «ensomt, fattig, ekkelt, brutalt og kort». [2]
 
-> **LOCKE**
+> **LOCKE** *(tørt)*
 > Thomas. Det er en kjele med grøt.
 
 > **LOCKE**
 > Fornuften gjelder uten husformann også. Ingen skal skade andres liv, frihet eller eiendom. [3]
 
-> **HOBBES**
+> **HOBBES** *(tørt)*
 > Fornuften vasker ikke opp.
 
 **BILDE (stillbilde):** Den lilla døra ved siden av sofaen står på gløtt. Det
@@ -99,7 +99,7 @@ lyser bak den, og en skygge beveger seg. Ingen i stua ser dit.
 > **HOBBES**
 > Du skriver ikke under. Husformannen står utenfor avtalen. [5]
 
-> **HOBBES**
+> **HOBBES** *(fornøyd)*
 > Da kan du heller aldri bryte den. [5]
 
 ## 3. MONTASJE – STUA – UKA ETTER *(ca. 10 s)*
@@ -171,7 +171,7 @@ sofaen.
 
 **BILDE:** Hobbes spretter opp fra sofaen.
 
-> **HOBBES**
+> **HOBBES** *(redd)*
 > Ingen kan avsette husformannen! Da er vi tilbake i krigen. [5]
 
 **BILDE:** Hobbes holder opp én finger.

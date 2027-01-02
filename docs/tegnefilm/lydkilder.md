@@ -37,6 +37,15 @@ og står under episode 2 og 4–6. Disse tre er forslag:
 | `ovnsdor` | ovnsdør i støpejern lukkes | [801840](https://freesound.org/people/Sadiquecat/sounds/801840/) (Freesound) | 22 s | 33,6 MB | ekte vedovn. Vi bruker lukkingen etter 8,5 sekunder. [319324](https://freesound.org/people/forseti1121/sounds/319324/), en tung jerndør, ble prøvd og var for massiv. Reserve: [635748](https://freesound.org/people/kyles/sounds/635748/), dør på en antikk ovn |
 | `fest-dempet` | fest gjennom veggen | [s0685](https://bigsoundbank.com/walla-group-strong-discussions-s0685.html) | 1 min 55 s | 21,5 MB | ca. 25 personer som snakker høyt, som om det var musikk der. Fransk. Dempes med et lavpassfilter, og musikken legger vi på selv |
 
+## Episode 3
+
+Begge er CC0. De er valgt ut fra beskrivelsen og er ikke lyttet til ennå.
+
+| Lyd | Hva | Forslag | Merknad |
+|---|---|---|---|
+| bank på den lilla døra | tre bank på en lett innvendig dør | [0015](https://bigsoundbank.com/detail-0015-door.html) | fem enkle bank og ett trippelt, ca. 5 s. Vi bruker det triple |
+| teskje mot glass | Locke ber om ordet | [206066](https://freesound.org/people/Eneasz/sounds/206066/) (Freesound) | ca. 17 s. Vi bruker to slag. Reserve: [s2886](https://bigsoundbank.com/clink-of-glass-toast-1-s2886.html), 3 s |
+
 ## Episode 4–6
 
 | Episode | Lyd | Forslag | Lengde | WAV | Merknad |
@@ -48,4 +57,4 @@ og står under episode 2 og 4–6. Disse tre er forslag:
 | 6 | kopper på et brett | [s1199](https://bigsoundbank.com/stack-of-shaking-plates-s1199.html) | 11 s | 1,0 MB | tallerkener som skrangler. Reserve: [472741](https://freesound.org/people/Nickh69/sounds/472741/) på Freesound, tekopper på et brett |
 | 6 | raske skritt i trapp | [s3212](https://bigsoundbank.com/step-wooden-staircase-1-s3212.html) | 12 s | 1,6 MB | opp en innvendig tretrapp i lette sko. Må kanskje settes opp i tempo |
 
-Episode 3, 7 og 8 har ingen egne lydeffekter i manus.
+Episode 7 og 8 har ingen egne lydeffekter i manus.
